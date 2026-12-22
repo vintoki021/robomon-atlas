@@ -1,0 +1,8669 @@
+[
+  {
+    "id": "g1",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "unitree",
+    "name": {
+      "en": "Unitree G1",
+      "zh": "G1"
+    },
+    "maker": {
+      "en": "Unitree Robotics",
+      "zh": "宇树科技"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Motion control",
+      "zh": "运动控制"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": 2024,
+    "serial": 68,
+    "specs": [
+      {
+        "label": {
+          "en": "Standing height",
+          "zh": "站立高度"
+        },
+        "value": {
+          "en": "132 cm",
+          "zh": "132 cm"
+        },
+        "url": "https://www.unitree.com/g1/"
+      },
+      {
+        "label": {
+          "en": "Weight with battery",
+          "zh": "含电池重量"
+        },
+        "value": {
+          "en": "Approx. 35 kg",
+          "zh": "约 35 kg"
+        },
+        "url": "https://www.unitree.com/g1/"
+      },
+      {
+        "label": {
+          "en": "Rated runtime",
+          "zh": "标称续航"
+        },
+        "value": {
+          "en": "Approx. 2 h",
+          "zh": "约 2 小时"
+        },
+        "url": "https://www.unitree.com/g1/"
+      }
+    ],
+    "url": "https://www.unitree.com/g1/"
+  },
+  {
+    "id": "spot",
+    "type": "quadruped",
+    "forms": [
+      "quadruped"
+    ],
+    "makerId": "boston-dynamics",
+    "name": {
+      "en": "Boston Dynamics Spot",
+      "zh": "Spot"
+    },
+    "maker": {
+      "en": "Boston Dynamics",
+      "zh": "波士顿动力"
+    },
+    "country": {
+      "en": "United States",
+      "zh": "美国"
+    },
+    "role": {
+      "en": "Industrial inspection",
+      "zh": "工业巡检"
+    },
+    "body": {
+      "en": "Quadruped",
+      "zh": "四足"
+    },
+    "year": 2019,
+    "serial": 23,
+    "specs": [
+      {
+        "label": {
+          "en": "Listed maximum payload",
+          "zh": "官网最大负载"
+        },
+        "value": {
+          "en": "20.43 kg (payload mount)",
+          "zh": "20.43 kg（载荷安装位）"
+        },
+        "url": "https://bostondynamics.com/products/spot/"
+      },
+      {
+        "label": {
+          "en": "Weight with battery",
+          "zh": "含电池重量"
+        },
+        "value": {
+          "en": "33.8 kg",
+          "zh": "33.8 kg"
+        },
+        "url": "https://bostondynamics.com/products/spot/"
+      },
+      {
+        "label": {
+          "en": "Average runtime",
+          "zh": "平均续航"
+        },
+        "value": {
+          "en": "90 min",
+          "zh": "90 分钟"
+        },
+        "url": "https://bostondynamics.com/products/spot/"
+      }
+    ],
+    "url": "https://bostondynamics.com/products/spot/"
+  },
+  {
+    "id": "figure02",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "figure",
+    "name": {
+      "en": "Figure 02",
+      "zh": "Figure 02"
+    },
+    "maker": {
+      "en": "Figure AI",
+      "zh": "Figure AI"
+    },
+    "country": {
+      "en": "United States",
+      "zh": "美国"
+    },
+    "role": {
+      "en": "Workpiece loading",
+      "zh": "工件上料"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": 2024,
+    "serial": 70,
+    "specs": [
+      {
+        "label": {
+          "en": "Degrees of freedom per hand",
+          "zh": "单手自由度"
+        },
+        "value": {
+          "en": "16",
+          "zh": "16"
+        },
+        "url": "https://newsroom.bmwgroup.com/americas/successful-test-of-humanoid-robots-at-bmw-group-plant-spartanburg/"
+      },
+      {
+        "label": {
+          "en": "Forearm degrees of freedom",
+          "zh": "前臂自由度"
+        },
+        "value": {
+          "en": "3",
+          "zh": "3"
+        },
+        "url": "https://www.figure.ai/news/production-at-bmw"
+      }
+    ],
+    "url": "https://www.figure.ai/company"
+  },
+  {
+    "id": "h1",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "unitree",
+    "name": {
+      "en": "Unitree H1",
+      "zh": "H1"
+    },
+    "maker": {
+      "en": "Unitree Robotics",
+      "zh": "宇树科技"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Motion control",
+      "zh": "运动控制"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": 2023,
+    "serial": 53,
+    "specs": [
+      {
+        "label": {
+          "en": "Body height",
+          "zh": "机身高度"
+        },
+        "value": {
+          "en": "Approx. 180 cm",
+          "zh": "约 180 cm"
+        },
+        "url": "https://www.unitree.com/h1/"
+      },
+      {
+        "label": {
+          "en": "Total weight",
+          "zh": "整机重量"
+        },
+        "value": {
+          "en": "Approx. 47 kg",
+          "zh": "约 47 kg"
+        },
+        "url": "https://www.unitree.com/h1/"
+      },
+      {
+        "label": {
+          "en": "Rated travel speed",
+          "zh": "标称移动速度"
+        },
+        "value": {
+          "en": "3.3 m/s",
+          "zh": "3.3 m/s"
+        },
+        "url": "https://www.unitree.com/h1/"
+      }
+    ],
+    "url": "https://www.unitree.com/h1/"
+  },
+  {
+    "id": "stretch",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "boston-dynamics",
+    "name": {
+      "en": "Boston Dynamics Stretch",
+      "zh": "Stretch"
+    },
+    "maker": {
+      "en": "Boston Dynamics",
+      "zh": "波士顿动力"
+    },
+    "country": {
+      "en": "United States",
+      "zh": "美国"
+    },
+    "role": {
+      "en": "Carton unloading",
+      "zh": "纸箱卸货"
+    },
+    "body": {
+      "en": "Mobile manipulator",
+      "zh": "移动操作平台"
+    },
+    "year": 2021,
+    "serial": 31,
+    "specs": [
+      {
+        "label": {
+          "en": "Gen 2 rated peak throughput",
+          "zh": "二代标称峰值"
+        },
+        "value": {
+          "en": "1,000 boxes/h (multi-box picking)",
+          "zh": "1,000 箱/小时（多箱抓取）"
+        },
+        "url": "https://bostondynamics.com/news/boston-dynamics-launches-next-generation-stretch-robot"
+      },
+      {
+        "label": {
+          "en": "Gen 2 rated runtime",
+          "zh": "二代标称续航"
+        },
+        "value": {
+          "en": "2 shifts",
+          "zh": "2 个班次"
+        },
+        "url": "https://bostondynamics.com/news/boston-dynamics-launches-next-generation-stretch-robot"
+      }
+    ],
+    "url": "https://bostondynamics.com/products/stretch/"
+  },
+  {
+    "id": "go2",
+    "type": "quadruped",
+    "forms": [
+      "quadruped"
+    ],
+    "makerId": "unitree",
+    "name": {
+      "en": "Unitree Go2",
+      "zh": "Go2"
+    },
+    "maker": {
+      "en": "Unitree Robotics",
+      "zh": "宇树科技"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Consumer entertainment",
+      "zh": "消费娱乐"
+    },
+    "body": {
+      "en": "Quadruped",
+      "zh": "四足"
+    },
+    "year": 2023,
+    "serial": 50,
+    "specs": [
+      {
+        "label": {
+          "en": "Weight with battery",
+          "zh": "含电池重量"
+        },
+        "value": {
+          "en": "Approx. 15 kg",
+          "zh": "约 15 kg"
+        },
+        "url": "https://www.unitree.com/go2/"
+      },
+      {
+        "label": {
+          "en": "Standing dimensions",
+          "zh": "站立尺寸"
+        },
+        "value": {
+          "en": "70 × 31 × 40 cm",
+          "zh": "70 × 31 × 40 cm"
+        },
+        "url": "https://www.unitree.com/go2/"
+      }
+    ],
+    "url": "https://www.unitree.com/go2/"
+  },
+  {
+    "id": "digit",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "agility",
+    "name": {
+      "en": "Agility Robotics Digit",
+      "zh": "Digit"
+    },
+    "maker": {
+      "en": "Agility Robotics",
+      "zh": "Agility Robotics"
+    },
+    "country": {
+      "en": "United States",
+      "zh": "美国"
+    },
+    "role": {
+      "en": "Tote handling",
+      "zh": "料箱搬运"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": 2019,
+    "serial": 22,
+    "specs": [
+      {
+        "label": {
+          "en": "Gen 5 height",
+          "zh": "五代身高"
+        },
+        "value": {
+          "en": "Estimated 1.81 m",
+          "zh": "预计 1.81 m"
+        },
+        "url": "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale"
+      },
+      {
+        "label": {
+          "en": "Gen 5 weight",
+          "zh": "五代重量"
+        },
+        "value": {
+          "en": "Estimated 129 kg",
+          "zh": "预计 129 kg"
+        },
+        "url": "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale"
+      },
+      {
+        "label": {
+          "en": "Gen 5 payload",
+          "zh": "五代负载"
+        },
+        "value": {
+          "en": "Estimated ~23 kg (50 lb)",
+          "zh": "预计约 23 kg（50 磅）"
+        },
+        "url": "https://www.agilityrobotics.com/solutions/digit-5"
+      }
+    ],
+    "url": "https://www.agilityrobotics.com/solutions/digit-5"
+  },
+  {
+    "id": "stretch3",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "hello-robot",
+    "name": {
+      "en": "Hello Robot Stretch 3",
+      "zh": "Stretch 3"
+    },
+    "maker": {
+      "en": "Hello Robot",
+      "zh": "Hello Robot"
+    },
+    "country": {
+      "en": "United States",
+      "zh": "美国"
+    },
+    "role": {
+      "en": "Teleoperation",
+      "zh": "远程操控"
+    },
+    "body": {
+      "en": "Mobile manipulator",
+      "zh": "移动操作平台"
+    },
+    "year": 2024,
+    "serial": 64,
+    "specs": [
+      {
+        "label": {
+          "en": "Total weight",
+          "zh": "整机重量"
+        },
+        "value": {
+          "en": "24.5 kg",
+          "zh": "24.5 kg"
+        },
+        "url": "https://hello-stretch3.com/stretch-3-product"
+      },
+      {
+        "label": {
+          "en": "Rated payload",
+          "zh": "标称负载"
+        },
+        "value": {
+          "en": "2 kg",
+          "zh": "2 kg"
+        },
+        "url": "https://hello-stretch3.com/stretch-3-product"
+      },
+      {
+        "label": {
+          "en": "Rated runtime",
+          "zh": "标称续航"
+        },
+        "value": {
+          "en": "2–5 h",
+          "zh": "2–5 小时"
+        },
+        "url": "https://hello-stretch3.com/stretch-3-product"
+      }
+    ],
+    "url": "https://hello-stretch3.com/stretch-3-product"
+  },
+  {
+    "id": "h2",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "unitree",
+    "name": {
+      "en": "Unitree H2",
+      "zh": "H2"
+    },
+    "maker": {
+      "en": "Unitree Robotics",
+      "zh": "宇树科技"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Motion control",
+      "zh": "运动控制"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": 2025,
+    "serial": 87,
+    "specs": [
+      {
+        "label": {
+          "en": "Standing height",
+          "zh": "站立高度"
+        },
+        "value": {
+          "en": "182 cm",
+          "zh": "182 cm"
+        },
+        "url": "https://www.unitree.com/H2/"
+      },
+      {
+        "label": {
+          "en": "Weight with battery",
+          "zh": "含电池重量"
+        },
+        "value": {
+          "en": "Approx. 70 kg",
+          "zh": "约 70 kg"
+        },
+        "url": "https://www.unitree.com/H2/"
+      },
+      {
+        "label": {
+          "en": "Rated runtime",
+          "zh": "标称续航"
+        },
+        "value": {
+          "en": "Approx. 3 h",
+          "zh": "约 3 小时"
+        },
+        "url": "https://www.unitree.com/H2/"
+      }
+    ],
+    "url": "https://www.unitree.com/H2/"
+  },
+  {
+    "id": "r1",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "unitree",
+    "name": {
+      "en": "Unitree R1",
+      "zh": "R1"
+    },
+    "maker": {
+      "en": "Unitree Robotics",
+      "zh": "宇树科技"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Motion control",
+      "zh": "运动控制"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": 2025,
+    "serial": 80,
+    "specs": [
+      {
+        "label": {
+          "en": "Standing height",
+          "zh": "站立高度"
+        },
+        "value": {
+          "en": "123 cm",
+          "zh": "123 cm"
+        },
+        "url": "https://www.unitree.com/R1/"
+      },
+      {
+        "label": {
+          "en": "Weight with battery",
+          "zh": "含电池重量"
+        },
+        "value": {
+          "en": "Approx. 29 kg",
+          "zh": "约 29 kg"
+        },
+        "url": "https://www.unitree.com/R1/"
+      },
+      {
+        "label": {
+          "en": "Rated runtime",
+          "zh": "标称续航"
+        },
+        "value": {
+          "en": "Approx. 1 h",
+          "zh": "约 1 小时"
+        },
+        "url": "https://www.unitree.com/R1/"
+      }
+    ],
+    "url": "https://www.unitree.com/R1/"
+  },
+  {
+    "id": "agibot-g2",
+    "type": "wheeled",
+    "forms": [
+      "humanoid",
+      "wheeled"
+    ],
+    "makerId": "agibot",
+    "name": {
+      "en": "AGIBOT G2",
+      "zh": "G2"
+    },
+    "maker": {
+      "en": "AGIBOT",
+      "zh": "智元机器人"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Production line sorting",
+      "zh": "产线分拣"
+    },
+    "body": {
+      "en": "Wheeled humanoid",
+      "zh": "轮式人形"
+    },
+    "year": 2025,
+    "serial": 86,
+    "specs": [
+      {
+        "label": {
+          "en": "Combined arm payload",
+          "zh": "双臂负载"
+        },
+        "value": {
+          "en": "10 kg rated, 15 kg peak",
+          "zh": "额定 10 kg，峰值 15 kg"
+        },
+        "url": "https://agibot.com/DOCS/OS/g2-user-manual"
+      },
+      {
+        "label": {
+          "en": "Total weight",
+          "zh": "整机重量"
+        },
+        "value": {
+          "en": "185 kg",
+          "zh": "185 kg"
+        },
+        "url": "https://agibot.com/DOCS/OS/g2-user-manual"
+      },
+      {
+        "label": {
+          "en": "Rated runtime",
+          "zh": "标称续航"
+        },
+        "value": {
+          "en": "Approx. 4 h",
+          "zh": "约 4 小时"
+        },
+        "url": "https://agibot.com/DOCS/OS/g2-user-manual"
+      }
+    ],
+    "url": "https://store.agibot.com/products/g2"
+  },
+  {
+    "id": "agibot-x2-neo",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "agibot",
+    "name": {
+      "en": "AGIBOT X2 Neo",
+      "zh": "X2 Neo"
+    },
+    "maker": {
+      "en": "AGIBOT",
+      "zh": "智元机器人"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Stage performance",
+      "zh": "舞台表演"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Standing height",
+          "zh": "站立高度"
+        },
+        "value": {
+          "en": "Approx. 1.31 m",
+          "zh": "约 1.31 m"
+        },
+        "url": "https://store.agibot.com/products/x2"
+      },
+      {
+        "label": {
+          "en": "Weight",
+          "zh": "重量"
+        },
+        "value": {
+          "en": "Approx. 35 kg",
+          "zh": "约 35 kg"
+        },
+        "url": "https://store.agibot.com/products/x2"
+      },
+      {
+        "label": {
+          "en": "Body degrees of freedom",
+          "zh": "本体自由度"
+        },
+        "value": {
+          "en": "30",
+          "zh": "30"
+        },
+        "url": "https://store.agibot.com/products/x2"
+      }
+    ],
+    "url": "https://store.agibot.com/products/x2"
+  },
+  {
+    "id": "agibot-a2-ultra",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "agibot",
+    "name": {
+      "en": "AGIBOT A2 Ultra",
+      "zh": "A2 Ultra"
+    },
+    "maker": {
+      "en": "AGIBOT",
+      "zh": "智元机器人"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Commercial services",
+      "zh": "商业服务"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Height",
+          "zh": "高度"
+        },
+        "value": {
+          "en": "169 cm",
+          "zh": "169 cm"
+        },
+        "url": "https://store.agibot.com/products/a2-ultra"
+      },
+      {
+        "label": {
+          "en": "Net weight",
+          "zh": "净重"
+        },
+        "value": {
+          "en": "Approx. 69 kg",
+          "zh": "约 69 kg"
+        },
+        "url": "https://store.agibot.com/products/a2-ultra"
+      },
+      {
+        "label": {
+          "en": "Rated payload per arm",
+          "zh": "单臂额定负载"
+        },
+        "value": {
+          "en": "2 kg",
+          "zh": "2 kg"
+        },
+        "url": "https://store.agibot.com/products/a2-ultra"
+      }
+    ],
+    "url": "https://store.agibot.com/products/a2-ultra"
+  },
+  {
+    "id": "agibot-d1-pro",
+    "type": "quadruped",
+    "forms": [
+      "quadruped"
+    ],
+    "makerId": "agibot",
+    "name": {
+      "en": "AGIBOT D1 Pro",
+      "zh": "D1 Pro"
+    },
+    "maker": {
+      "en": "AGIBOT",
+      "zh": "智元机器人"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Motion control",
+      "zh": "运动控制"
+    },
+    "body": {
+      "en": "Quadruped",
+      "zh": "四足"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Payload",
+          "zh": "有效负载"
+        },
+        "value": {
+          "en": "5 kg",
+          "zh": "5 kg"
+        },
+        "url": "https://store.agibot.com/products/d1-pro"
+      },
+      {
+        "label": {
+          "en": "Weight with battery",
+          "zh": "含电池重量"
+        },
+        "value": {
+          "en": "15.5 kg",
+          "zh": "15.5 kg"
+        },
+        "url": "https://store.agibot.com/products/d1-pro"
+      },
+      {
+        "label": {
+          "en": "Rated runtime",
+          "zh": "标称运行时间"
+        },
+        "value": {
+          "en": "1–2 h",
+          "zh": "1–2 小时"
+        },
+        "url": "https://store.agibot.com/products/d1-pro"
+      }
+    ],
+    "url": "https://store.agibot.com/products/d1-pro"
+  },
+  {
+    "id": "agibot-c2",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "agibot",
+    "name": {
+      "en": "AGIBOT C2",
+      "zh": "C2"
+    },
+    "maker": {
+      "en": "AGIBOT",
+      "zh": "智元机器人"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Commercial cleaning",
+      "zh": "商业清洁"
+    },
+    "body": {
+      "en": "Wheeled cleaning robot",
+      "zh": "轮式清洁机"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Recommended floor area",
+          "zh": "适用场地"
+        },
+        "value": {
+          "en": "500–1,000 m²",
+          "zh": "500–1,000 m²"
+        },
+        "url": "https://store.agibot.com/products/c2"
+      },
+      {
+        "label": {
+          "en": "Cleaning rate",
+          "zh": "清洁效率"
+        },
+        "value": {
+          "en": "300–700 m²/h",
+          "zh": "300–700 m²/h"
+        },
+        "url": "https://store.agibot.com/products/c2"
+      },
+      {
+        "label": {
+          "en": "Scrubbing runtime",
+          "zh": "洗地续航"
+        },
+        "value": {
+          "en": "4 h",
+          "zh": "4 小时"
+        },
+        "url": "https://store.agibot.com/products/c2"
+      }
+    ],
+    "url": "https://store.agibot.com/products/c2"
+  },
+  {
+    "id": "ubtech-walker-s2",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "ubtech",
+    "name": {
+      "en": "UBTECH Robotics Walker S2",
+      "zh": "Walker S2"
+    },
+    "maker": {
+      "en": "UBTECH Robotics",
+      "zh": "优必选"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Industrial material handling",
+      "zh": "工业搬运"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": 2025,
+    "serial": 90,
+    "specs": [
+      {
+        "label": {
+          "en": "Autonomous battery swap",
+          "zh": "自主换电"
+        },
+        "value": {
+          "en": "Within 3 min",
+          "zh": "3 分钟内"
+        },
+        "url": "https://www.ubtrobot.com/en/humanoid/products/walker-s2"
+      },
+      {
+        "label": {
+          "en": "Carrying capacity",
+          "zh": "搬运负载"
+        },
+        "value": {
+          "en": "15 kg",
+          "zh": "15 kg"
+        },
+        "url": "https://www.ubtrobot.com/en/humanoid/products/walker-s2"
+      },
+      {
+        "label": {
+          "en": "Handling height",
+          "zh": "搬运作业高度"
+        },
+        "value": {
+          "en": "0–1.8 m",
+          "zh": "0–1.8 m"
+        },
+        "url": "https://www.ubtrobot.com/en/humanoid/products/walker-s2"
+      }
+    ],
+    "url": "https://www.ubtrobot.com/en/humanoid/products/walker-s2"
+  },
+  {
+    "id": "ubtech-walker-s1",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "ubtech",
+    "name": {
+      "en": "UBTECH Robotics Walker S1",
+      "zh": "Walker S1"
+    },
+    "maker": {
+      "en": "UBTECH Robotics",
+      "zh": "优必选"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Production line handling",
+      "zh": "产线搬运"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": 2024,
+    "serial": 76,
+    "specs": [
+      {
+        "label": {
+          "en": "Navigation",
+          "zh": "导航方式"
+        },
+        "value": {
+          "en": "Semantic visual SLAM",
+          "zh": "语义视觉 SLAM"
+        },
+        "url": "https://www.ubtrobot.com/en/humanoid/products/walker-s1/"
+      },
+      {
+        "label": {
+          "en": "Task planning",
+          "zh": "任务规划"
+        },
+        "value": {
+          "en": "Large language model",
+          "zh": "大语言模型"
+        },
+        "url": "https://www.ubtrobot.com/en/humanoid/products/walker-s1/"
+      },
+      {
+        "label": {
+          "en": "Compatible systems",
+          "zh": "协作系统"
+        },
+        "value": {
+          "en": "AMR / AGV",
+          "zh": "AMR / AGV"
+        },
+        "url": "https://www.ubtrobot.com/en/humanoid/products/walker-s1/"
+      }
+    ],
+    "url": "https://www.ubtrobot.com/en/humanoid/products/walker-s1/"
+  },
+  {
+    "id": "ubtech-walker-s",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "ubtech",
+    "name": {
+      "en": "UBTECH Robotics Walker S",
+      "zh": "Walker S"
+    },
+    "maker": {
+      "en": "UBTECH Robotics",
+      "zh": "优必选"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Assembly inspection",
+      "zh": "装配质检"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": 2023,
+    "serial": 59,
+    "specs": [
+      {
+        "label": {
+          "en": "Height",
+          "zh": "高度"
+        },
+        "value": {
+          "en": "1.7 m",
+          "zh": "1.7 m"
+        },
+        "url": "https://www.ubtrobot.com/en/humanoid/products/walker-s"
+      },
+      {
+        "label": {
+          "en": "Force-feedback servo joints",
+          "zh": "力反馈伺服关节"
+        },
+        "value": {
+          "en": "41",
+          "zh": "41 个"
+        },
+        "url": "https://www.ubtrobot.com/en/humanoid/products/walker-s"
+      },
+      {
+        "label": {
+          "en": "Navigation",
+          "zh": "导航方式"
+        },
+        "value": {
+          "en": "U-SLAM and 3D point clouds",
+          "zh": "U-SLAM 与三维点云"
+        },
+        "url": "https://www.ubtrobot.com/en/humanoid/products/walker-s"
+      }
+    ],
+    "url": "https://www.ubtrobot.com/en/humanoid/products/walker-s"
+  },
+  {
+    "id": "ubtech-walker-c1",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "ubtech",
+    "name": {
+      "en": "UBTECH Robotics Walker C1",
+      "zh": "Walker C1"
+    },
+    "maker": {
+      "en": "UBTECH Robotics",
+      "zh": "优必选"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Commercial services",
+      "zh": "商业服务"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": 2026,
+    "serial": 99,
+    "specs": [
+      {
+        "label": {
+          "en": "Motion control",
+          "zh": "动作控制"
+        },
+        "value": {
+          "en": "Customizable built-in motion library",
+          "zh": "内置动作库，可定制"
+        },
+        "url": "https://www.ubtrobot.com/en/humanoid/products/walker-c1"
+      },
+      {
+        "label": {
+          "en": "Environmental perception",
+          "zh": "环境感知"
+        },
+        "value": {
+          "en": "Omnidirectional sensing",
+          "zh": "全向感知"
+        },
+        "url": "https://www.ubtrobot.com/en/humanoid/products/walker-c1"
+      }
+    ],
+    "url": "https://www.ubtrobot.com/en/humanoid/products/walker-c1"
+  },
+  {
+    "id": "fourier-gr2",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "fourier",
+    "name": {
+      "en": "Fourier GR-2",
+      "zh": "GR-2"
+    },
+    "maker": {
+      "en": "Fourier",
+      "zh": "傅利叶"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Grasping research",
+      "zh": "抓取研究"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": 2024,
+    "serial": 72,
+    "specs": [
+      {
+        "label": {
+          "en": "Net weight",
+          "zh": "净重"
+        },
+        "value": {
+          "en": "Approx. 63 kg",
+          "zh": "约 63 kg"
+        },
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR2/GR-2_Introduction/"
+      },
+      {
+        "label": {
+          "en": "Payload per hand",
+          "zh": "单手载荷"
+        },
+        "value": {
+          "en": "Approx. 3 kg",
+          "zh": "约 3 kg"
+        },
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR2/GR-2_Introduction/"
+      },
+      {
+        "label": {
+          "en": "Walking speed",
+          "zh": "步行速度"
+        },
+        "value": {
+          "en": "5 km/h",
+          "zh": "5 km/h"
+        },
+        "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR2/GR-2_Introduction/"
+      }
+    ],
+    "url": "https://support-old.fftai.com/docs/GR-X-Humanoid-Robot/GR2/GR-2_Introduction/"
+  },
+  {
+    "id": "fourier-gr3",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "fourier",
+    "name": {
+      "en": "Fourier GR-3",
+      "zh": "GR-3"
+    },
+    "maker": {
+      "en": "Fourier",
+      "zh": "傅利叶"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Companionship and care",
+      "zh": "陪伴照护"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": 2025,
+    "serial": 81,
+    "specs": [
+      {
+        "label": {
+          "en": "Height",
+          "zh": "高度"
+        },
+        "value": {
+          "en": "165 cm",
+          "zh": "165 cm"
+        },
+        "url": "https://support.fftai.com/en/gr3/getting-started/general-information"
+      },
+      {
+        "label": {
+          "en": "Weight",
+          "zh": "重量"
+        },
+        "value": {
+          "en": "71 kg",
+          "zh": "71 kg"
+        },
+        "url": "https://support.fftai.com/en/gr3/getting-started/general-information"
+      },
+      {
+        "label": {
+          "en": "Maximum payload per arm",
+          "zh": "单臂负载上限"
+        },
+        "value": {
+          "en": "3 kg",
+          "zh": "3 kg"
+        },
+        "url": "https://support.fftai.com/en/gr3/getting-started/general-information"
+      }
+    ],
+    "url": "https://support.fftai.com/en/gr3/getting-started/general-information"
+  },
+  {
+    "id": "limx-oli",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "limx",
+    "name": {
+      "en": "LimX Oli",
+      "zh": "Oli"
+    },
+    "maker": {
+      "en": "LimX Dynamics",
+      "zh": "逐际动力"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Research and education",
+      "zh": "科研教育"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": 2025,
+    "serial": 82,
+    "specs": [
+      {
+        "label": {
+          "en": "Height",
+          "zh": "高度"
+        },
+        "value": {
+          "en": "165 cm",
+          "zh": "165 cm"
+        },
+        "url": "https://www.limxdynamics.com/en/faq"
+      },
+      {
+        "label": {
+          "en": "Weight",
+          "zh": "重量"
+        },
+        "value": {
+          "en": "≤ 55 kg",
+          "zh": "≤ 55 kg"
+        },
+        "url": "https://www.limxdynamics.com/en/faq"
+      },
+      {
+        "label": {
+          "en": "Degrees of freedom",
+          "zh": "自由度"
+        },
+        "value": {
+          "en": "31 (active, excluding end effectors)",
+          "zh": "31（主动自由度，不含末端执行器）"
+        },
+        "url": "https://www.limxdynamics.com/zh/news/BK000043"
+      }
+    ],
+    "url": "https://www.limxdynamics.com/en/faq"
+  },
+  {
+    "id": "limx-luna",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "limx",
+    "name": {
+      "en": "LimX Luna",
+      "zh": "Luna"
+    },
+    "maker": {
+      "en": "LimX Dynamics",
+      "zh": "逐际动力"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Stage performance",
+      "zh": "舞台表演"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": 2026,
+    "serial": 95,
+    "specs": [
+      {
+        "label": {
+          "en": "Height",
+          "zh": "高度"
+        },
+        "value": {
+          "en": "160 cm",
+          "zh": "160 cm"
+        },
+        "url": "https://www.limxdynamics.com/en/faq"
+      },
+      {
+        "label": {
+          "en": "Weight",
+          "zh": "重量"
+        },
+        "value": {
+          "en": "54 kg",
+          "zh": "54 kg"
+        },
+        "url": "https://www.limxdynamics.com/en/faq"
+      },
+      {
+        "label": {
+          "en": "Degrees of freedom",
+          "zh": "自由度"
+        },
+        "value": {
+          "en": "27",
+          "zh": "27"
+        },
+        "url": "https://www.limxdynamics.com/en/faq"
+      }
+    ],
+    "url": "https://www.limxdynamics.com/en/faq"
+  },
+  {
+    "id": "galbot-g1",
+    "type": "wheeled",
+    "forms": [
+      "humanoid",
+      "wheeled"
+    ],
+    "makerId": "galbot",
+    "name": {
+      "en": "Galbot G1",
+      "zh": "Galbot G1"
+    },
+    "maker": {
+      "en": "Galbot",
+      "zh": "银河通用"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Picking and placing goods",
+      "zh": "商品取放"
+    },
+    "body": {
+      "en": "Wheeled humanoid",
+      "zh": "轮式人形"
+    },
+    "year": 2024,
+    "serial": 69,
+    "specs": [
+      {
+        "label": {
+          "en": "Maximum height",
+          "zh": "最大高度"
+        },
+        "value": {
+          "en": "1,730 mm",
+          "zh": "1,730 mm"
+        },
+        "url": "https://developer.galbot.com/docs/g1/2.2.4/en/g1/"
+      },
+      {
+        "label": {
+          "en": "Robot weight",
+          "zh": "机体重量"
+        },
+        "value": {
+          "en": "92.5 kg",
+          "zh": "92.5 kg"
+        },
+        "url": "https://developer.galbot.com/docs/g1/2.2.4/en/g1/"
+      },
+      {
+        "label": {
+          "en": "Top speed",
+          "zh": "最高速度"
+        },
+        "value": {
+          "en": "1.5 m/s",
+          "zh": "1.5 m/s"
+        },
+        "url": "https://developer.galbot.com/docs/g1/2.2.4/en/g1/"
+      }
+    ],
+    "url": "https://developer.galbot.com/docs/g1/2.2.4/en/g1/"
+  },
+  {
+    "id": "deep-x30",
+    "type": "quadruped",
+    "forms": [
+      "quadruped"
+    ],
+    "makerId": "deep-robotics",
+    "name": {
+      "en": "DEEP Robotics X30",
+      "zh": "绝影 X30"
+    },
+    "maker": {
+      "en": "DEEP Robotics",
+      "zh": "云深处科技"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Industrial inspection",
+      "zh": "工业巡检"
+    },
+    "body": {
+      "en": "Quadruped",
+      "zh": "四足"
+    },
+    "year": 2023,
+    "serial": 58,
+    "specs": [
+      {
+        "label": {
+          "en": "Payload",
+          "zh": "有效负载"
+        },
+        "value": {
+          "en": "20 kg",
+          "zh": "20 kg"
+        },
+        "url": "https://developer.deeprobotics.cn/docs/x30/guide/product-introduction/"
+      },
+      {
+        "label": {
+          "en": "Total weight",
+          "zh": "整机重量"
+        },
+        "value": {
+          "en": "56 kg",
+          "zh": "56 kg"
+        },
+        "url": "https://developer.deeprobotics.cn/docs/x30/guide/product-introduction/"
+      },
+      {
+        "label": {
+          "en": "Body ingress protection",
+          "zh": "机体防护"
+        },
+        "value": {
+          "en": "IP67",
+          "zh": "IP67"
+        },
+        "url": "https://developer.deeprobotics.cn/docs/x30/guide/product-introduction/"
+      }
+    ],
+    "url": "https://developer.deeprobotics.cn/docs/x30/guide/product-introduction/"
+  },
+  {
+    "id": "deep-lite3",
+    "type": "quadruped",
+    "forms": [
+      "quadruped"
+    ],
+    "makerId": "deep-robotics",
+    "name": {
+      "en": "DEEP Robotics Lite3",
+      "zh": "绝影 Lite3"
+    },
+    "maker": {
+      "en": "DEEP Robotics",
+      "zh": "云深处科技"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Research and education",
+      "zh": "科研教育"
+    },
+    "body": {
+      "en": "Quadruped",
+      "zh": "四足"
+    },
+    "year": 2023,
+    "serial": 46,
+    "specs": [
+      {
+        "label": {
+          "en": "Body degrees of freedom",
+          "zh": "本体自由度"
+        },
+        "value": {
+          "en": "12",
+          "zh": "12"
+        },
+        "url": "https://developer.deeprobotics.cn/docs/lite3/guide/product-introduction/"
+      },
+      {
+        "label": {
+          "en": "Unloaded runtime",
+          "zh": "空载续航"
+        },
+        "value": {
+          "en": "1.5–2 h in motion",
+          "zh": "运动状态下 1.5–2 小时"
+        },
+        "url": "https://developer.deeprobotics.cn/docs/lite3/guide/product-introduction/"
+      },
+      {
+        "label": {
+          "en": "Charging time",
+          "zh": "充电时间"
+        },
+        "value": {
+          "en": "40–60 min",
+          "zh": "40–60 分钟"
+        },
+        "url": "https://developer.deeprobotics.cn/docs/lite3/guide/product-introduction/"
+      }
+    ],
+    "url": "https://developer.deeprobotics.cn/docs/lite3/guide/product-introduction/"
+  },
+  {
+    "id": "deep-m20",
+    "type": "quadruped",
+    "forms": [
+      "quadruped",
+      "wheeled"
+    ],
+    "makerId": "deep-robotics",
+    "name": {
+      "en": "DEEP Robotics LYNX M20",
+      "zh": "山猫 M20"
+    },
+    "maker": {
+      "en": "DEEP Robotics",
+      "zh": "云深处科技"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Rough-terrain inspection",
+      "zh": "越障巡检"
+    },
+    "body": {
+      "en": "Wheeled quadruped",
+      "zh": "轮足式四足机器人"
+    },
+    "year": 2025,
+    "serial": 79,
+    "specs": [
+      {
+        "label": {
+          "en": "Continuous payload",
+          "zh": "持续运行负载"
+        },
+        "value": {
+          "en": "15 kg",
+          "zh": "15 kg"
+        },
+        "url": "https://www.deeprobotics.cn/products/detail/1.html"
+      },
+      {
+        "label": {
+          "en": "Weight with battery",
+          "zh": "含电池重量"
+        },
+        "value": {
+          "en": "Approx. 35 kg",
+          "zh": "约 35 kg"
+        },
+        "url": "https://www.deeprobotics.cn/products/detail/1.html"
+      },
+      {
+        "label": {
+          "en": "Rated runtime under load",
+          "zh": "标称负载续航"
+        },
+        "value": {
+          "en": "Approx. 2.5 h",
+          "zh": "约 2.5 小时"
+        },
+        "url": "https://www.deeprobotics.cn/products/detail/1.html"
+      }
+    ],
+    "url": "https://www.deeprobotics.cn/products/detail/1.html"
+  },
+  {
+    "id": "dobot-atom",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "dobot",
+    "name": {
+      "en": "DOBOT ATOM",
+      "zh": "ATOM"
+    },
+    "maker": {
+      "en": "DOBOT",
+      "zh": "越疆科技"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Precision manipulation",
+      "zh": "精细操作"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": 2025,
+    "serial": 77,
+    "specs": [
+      {
+        "label": {
+          "en": "Gait",
+          "zh": "步态"
+        },
+        "value": {
+          "en": "Straight-knee walking",
+          "zh": "直膝行走"
+        },
+        "url": "https://www.dobot-robots.com/products/humanoid-robots/atom.html?lang=cn"
+      },
+      {
+        "label": {
+          "en": "Fine motion control rate",
+          "zh": "精细动作控制频率"
+        },
+        "value": {
+          "en": "200 Hz",
+          "zh": "200 Hz"
+        },
+        "url": "https://www.dobot-robots.com/products/humanoid-robots/atom.html?lang=cn"
+      }
+    ],
+    "url": "https://www.dobot-robots.com/products/humanoid-robots/atom.html?lang=cn"
+  },
+  {
+    "id": "robotera-l7",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "robotera",
+    "name": {
+      "en": "ROBOTERA L7",
+      "zh": "L7"
+    },
+    "maker": {
+      "en": "ROBOTERA",
+      "zh": "星动纪元"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Logistics sorting",
+      "zh": "物流分拣"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": 2025,
+    "serial": 83,
+    "specs": [
+      {
+        "label": {
+          "en": "Height",
+          "zh": "高度"
+        },
+        "value": {
+          "en": "171 cm",
+          "zh": "171 cm"
+        },
+        "url": "https://www.robotera.com/application.html"
+      },
+      {
+        "label": {
+          "en": "Degrees of freedom",
+          "zh": "自由度"
+        },
+        "value": {
+          "en": "55",
+          "zh": "55"
+        },
+        "url": "https://www.robotera.com/application.html"
+      },
+      {
+        "label": {
+          "en": "Combined arm payload",
+          "zh": "双臂负载"
+        },
+        "value": {
+          "en": "20 kg",
+          "zh": "20 kg"
+        },
+        "url": "https://www.robotera.com/application.html"
+      }
+    ],
+    "url": "https://www.robotera.com/application.html"
+  },
+  {
+    "id": "figure03",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "figure",
+    "name": {
+      "en": "Figure 03",
+      "zh": "Figure 03"
+    },
+    "maker": {
+      "en": "Figure AI",
+      "zh": "Figure AI"
+    },
+    "country": {
+      "en": "United States",
+      "zh": "美国"
+    },
+    "role": {
+      "en": "Household tasks",
+      "zh": "家务操作"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": 2025,
+    "serial": 85,
+    "specs": [
+      {
+        "label": {
+          "en": "Robot height",
+          "zh": "机体高度"
+        },
+        "value": {
+          "en": "5 ft 8 in",
+          "zh": "5 英尺 8 英寸"
+        },
+        "url": "https://www.figure.ai/figure"
+      },
+      {
+        "label": {
+          "en": "Weight",
+          "zh": "重量"
+        },
+        "value": {
+          "en": "61 kg",
+          "zh": "61 kg"
+        },
+        "url": "https://www.figure.ai/figure"
+      },
+      {
+        "label": {
+          "en": "Rated runtime",
+          "zh": "标称续航"
+        },
+        "value": {
+          "en": "5 h",
+          "zh": "5 小时"
+        },
+        "url": "https://www.figure.ai/figure"
+      }
+    ],
+    "url": "https://www.figure.ai/news/introducing-figure-03"
+  },
+  {
+    "id": "atlas",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "boston-dynamics",
+    "name": {
+      "en": "Boston Dynamics Atlas (Electric)",
+      "zh": "Atlas"
+    },
+    "maker": {
+      "en": "Boston Dynamics",
+      "zh": "波士顿动力"
+    },
+    "country": {
+      "en": "United States",
+      "zh": "美国"
+    },
+    "role": {
+      "en": "Industrial material handling",
+      "zh": "工业搬运"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": 2026,
+    "serial": 91,
+    "specs": [
+      {
+        "label": {
+          "en": "Height",
+          "zh": "高度"
+        },
+        "value": {
+          "en": "1.9 m",
+          "zh": "1.9 m"
+        },
+        "url": "https://bostondynamics.com/products/atlas/"
+      },
+      {
+        "label": {
+          "en": "Weight",
+          "zh": "重量"
+        },
+        "value": {
+          "en": "90 kg",
+          "zh": "90 kg"
+        },
+        "url": "https://bostondynamics.com/products/atlas/"
+      },
+      {
+        "label": {
+          "en": "Continuous payload",
+          "zh": "持续负载"
+        },
+        "value": {
+          "en": "30 kg",
+          "zh": "30 kg"
+        },
+        "url": "https://bostondynamics.com/products/atlas/"
+      }
+    ],
+    "url": "https://bostondynamics.com/products/atlas/"
+  },
+  {
+    "id": "apollo",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "apptronik",
+    "name": {
+      "en": "Apptronik Apollo",
+      "zh": "Apollo"
+    },
+    "maker": {
+      "en": "Apptronik",
+      "zh": "Apptronik"
+    },
+    "country": {
+      "en": "United States",
+      "zh": "美国"
+    },
+    "role": {
+      "en": "Material handling",
+      "zh": "物料搬运"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": 2023,
+    "serial": 54,
+    "specs": [
+      {
+        "label": {
+          "en": "Height at launch",
+          "zh": "发布版身高"
+        },
+        "value": {
+          "en": "5 ft 8 in",
+          "zh": "5 英尺 8 英寸"
+        },
+        "url": "https://apptronik.com/news-collection/apptronik-unveils-apollo"
+      },
+      {
+        "label": {
+          "en": "Weight at launch",
+          "zh": "发布版重量"
+        },
+        "value": {
+          "en": "160 lb",
+          "zh": "160 磅"
+        },
+        "url": "https://apptronik.com/news-collection/apptronik-unveils-apollo"
+      },
+      {
+        "label": {
+          "en": "Lifting capacity at launch",
+          "zh": "发布版举升能力"
+        },
+        "value": {
+          "en": "55 lb",
+          "zh": "55 磅"
+        },
+        "url": "https://apptronik.com/news-collection/apptronik-unveils-apollo"
+      }
+    ],
+    "url": "https://apptronik.com/news-collection/apptronik-unveils-apollo"
+  },
+  {
+    "id": "apollo-2",
+    "type": "humanoid",
+    "forms": [
+      "humanoid",
+      "wheeled"
+    ],
+    "makerId": "apptronik",
+    "name": {
+      "en": "Apptronik Apollo 2",
+      "zh": "Apollo 2"
+    },
+    "maker": {
+      "en": "Apptronik",
+      "zh": "Apptronik"
+    },
+    "country": {
+      "en": "United States",
+      "zh": "美国"
+    },
+    "role": {
+      "en": "Workpiece loading",
+      "zh": "工件上料"
+    },
+    "body": {
+      "en": "Humanoid with multiple base options",
+      "zh": "多底盘人形"
+    },
+    "year": 2026,
+    "serial": 96,
+    "specs": [
+      {
+        "label": {
+          "en": "Mobility options",
+          "zh": "移动配置"
+        },
+        "value": {
+          "en": "Bipedal or wheeled base",
+          "zh": "双足或轮式底座"
+        },
+        "url": "https://apptronik.com/news-collection/welcome-to-robot-park-where-apptroniks-apollo-goes-to-work"
+      },
+      {
+        "label": {
+          "en": "Battery replacement",
+          "zh": "电池更换"
+        },
+        "value": {
+          "en": "Replaceable battery pack",
+          "zh": "支持更换电池包"
+        },
+        "url": "https://apptronik.com/apollo/apollo-2"
+      }
+    ],
+    "url": "https://apptronik.com/news-collection/welcome-to-robot-park-where-apptroniks-apollo-goes-to-work"
+  },
+  {
+    "id": "neo",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "1x",
+    "name": {
+      "en": "1X NEO",
+      "zh": "NEO"
+    },
+    "maker": {
+      "en": "1X Technologies",
+      "zh": "1X"
+    },
+    "country": {
+      "en": "United States",
+      "zh": "美国"
+    },
+    "role": {
+      "en": "Household assistance",
+      "zh": "家务服务"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": 2025,
+    "serial": 89,
+    "specs": [
+      {
+        "label": {
+          "en": "Height",
+          "zh": "身高"
+        },
+        "value": {
+          "en": "5 ft 6 in",
+          "zh": "5 英尺 6 英寸"
+        },
+        "url": "https://www.1x.tech/neo"
+      },
+      {
+        "label": {
+          "en": "Weight",
+          "zh": "重量"
+        },
+        "value": {
+          "en": "66 lb",
+          "zh": "66 磅"
+        },
+        "url": "https://www.1x.tech/neo"
+      },
+      {
+        "label": {
+          "en": "Carrying capacity",
+          "zh": "搬运能力"
+        },
+        "value": {
+          "en": "55 lb",
+          "zh": "55 磅"
+        },
+        "url": "https://www.1x.tech/neo"
+      }
+    ],
+    "url": "https://www.1x.tech/neo"
+  },
+  {
+    "id": "phoenix",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "sanctuary-ai",
+    "name": {
+      "en": "Sanctuary AI Phoenix",
+      "zh": "Phoenix"
+    },
+    "maker": {
+      "en": "Sanctuary AI",
+      "zh": "Sanctuary AI"
+    },
+    "country": {
+      "en": "Canada",
+      "zh": "加拿大"
+    },
+    "role": {
+      "en": "Dexterous manipulation",
+      "zh": "灵巧操作"
+    },
+    "body": {
+      "en": "Humanoid",
+      "zh": "人形"
+    },
+    "year": 2023,
+    "serial": 47,
+    "specs": [
+      {
+        "label": {
+          "en": "Height at launch",
+          "zh": "首发版身高"
+        },
+        "value": {
+          "en": "5 ft 7 in",
+          "zh": "5 英尺 7 英寸"
+        },
+        "url": "https://sanctuary.ai/news/sanctuary-ai-unveils-phoenix-a-humanoid-general-purpose-robot-designed-for-work/"
+      },
+      {
+        "label": {
+          "en": "Weight at launch",
+          "zh": "首发版重量"
+        },
+        "value": {
+          "en": "155 lb",
+          "zh": "155 磅"
+        },
+        "url": "https://sanctuary.ai/news/sanctuary-ai-unveils-phoenix-a-humanoid-general-purpose-robot-designed-for-work/"
+      },
+      {
+        "label": {
+          "en": "Maximum payload at launch",
+          "zh": "首发版最大负载"
+        },
+        "value": {
+          "en": "55 lb",
+          "zh": "55 磅"
+        },
+        "url": "https://sanctuary.ai/news/sanctuary-ai-unveils-phoenix-a-humanoid-general-purpose-robot-designed-for-work/"
+      }
+    ],
+    "url": "https://sanctuary.ai/news/sanctuary-ai-unveils-phoenix-a-humanoid-general-purpose-robot-designed-for-work/"
+  },
+  {
+    "id": "optimus",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "tesla",
+    "name": {
+      "en": "Tesla Optimus",
+      "zh": "Optimus"
+    },
+    "maker": {
+      "en": "Tesla",
+      "zh": "特斯拉"
+    },
+    "country": {
+      "en": "United States",
+      "zh": "美国"
+    },
+    "role": {
+      "en": "Repetitive tasks",
+      "zh": "重复作业"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": 2022,
+    "serial": 41,
+    "specs": [
+      {
+        "label": {
+          "en": "Control objective",
+          "zh": "控制目标"
+        },
+        "value": {
+          "en": "Autonomous operation",
+          "zh": "自主作业"
+        },
+        "url": "https://www.tesla.com/SI"
+      }
+    ],
+    "url": "https://www.tesla.com/SI"
+  },
+  {
+    "id": "locus-origin",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "locus-robotics",
+    "name": {
+      "en": "Locus Origin",
+      "zh": "Locus Origin"
+    },
+    "maker": {
+      "en": "Locus Robotics",
+      "zh": "Locus Robotics"
+    },
+    "country": {
+      "en": "United States",
+      "zh": "美国"
+    },
+    "role": {
+      "en": "Order picking",
+      "zh": "订单拣选"
+    },
+    "body": {
+      "en": "Wheeled transport platform",
+      "zh": "轮式搬运平台"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Maximum payload",
+          "zh": "最大负载"
+        },
+        "value": {
+          "en": "36 kg",
+          "zh": "36 kg"
+        },
+        "url": "https://locusrobotics.com/platform/locus-origin/"
+      },
+      {
+        "label": {
+          "en": "Runtime per charge",
+          "zh": "单次运行"
+        },
+        "value": {
+          "en": "Up to 14 h",
+          "zh": "最长 14 小时"
+        },
+        "url": "https://locusrobotics.com/platform/locus-origin/"
+      },
+      {
+        "label": {
+          "en": "Charging time",
+          "zh": "充电时间"
+        },
+        "value": {
+          "en": "Approx. 50 min",
+          "zh": "约 50 分钟"
+        },
+        "url": "https://locusrobotics.com/platform/locus-origin/"
+      }
+    ],
+    "url": "https://locusrobotics.com/platform/locus-origin/"
+  },
+  {
+    "id": "locus-vector",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "locus-robotics",
+    "name": {
+      "en": "Locus Vector",
+      "zh": "Locus Vector"
+    },
+    "maker": {
+      "en": "Locus Robotics",
+      "zh": "Locus Robotics"
+    },
+    "country": {
+      "en": "United States",
+      "zh": "美国"
+    },
+    "role": {
+      "en": "Full-case picking",
+      "zh": "整箱拣选"
+    },
+    "body": {
+      "en": "Wheeled transport platform",
+      "zh": "轮式搬运平台"
+    },
+    "year": 2022,
+    "serial": 40,
+    "specs": [
+      {
+        "label": {
+          "en": "Maximum payload",
+          "zh": "最大负载"
+        },
+        "value": {
+          "en": "272 kg",
+          "zh": "272 kg"
+        },
+        "url": "https://locusrobotics.com/platform/locus-vector/"
+      },
+      {
+        "label": {
+          "en": "Runtime per charge",
+          "zh": "单次运行"
+        },
+        "value": {
+          "en": "Up to 14 h",
+          "zh": "最长 14 小时"
+        },
+        "url": "https://locusrobotics.com/platform/locus-vector/"
+      },
+      {
+        "label": {
+          "en": "Charging time",
+          "zh": "充电时间"
+        },
+        "value": {
+          "en": "Approx. 50 min",
+          "zh": "约 50 分钟"
+        },
+        "url": "https://locusrobotics.com/platform/locus-vector/"
+      }
+    ],
+    "url": "https://locusrobotics.com/platform/locus-vector/"
+  },
+  {
+    "id": "locus-array",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "locus-robotics",
+    "name": {
+      "en": "Locus Array",
+      "zh": "Locus Array"
+    },
+    "maker": {
+      "en": "Locus Robotics",
+      "zh": "Locus Robotics"
+    },
+    "country": {
+      "en": "United States",
+      "zh": "美国"
+    },
+    "role": {
+      "en": "Order picking",
+      "zh": "订单拣选"
+    },
+    "body": {
+      "en": "Mobile manipulator",
+      "zh": "移动操作平台"
+    },
+    "year": 2025,
+    "serial": 78,
+    "specs": [
+      {
+        "label": {
+          "en": "Fleet management",
+          "zh": "车队调度"
+        },
+        "value": {
+          "en": "LocusONE",
+          "zh": "LocusONE"
+        },
+        "url": "https://locusrobotics.com/platform/locus-array/"
+      },
+      {
+        "label": {
+          "en": "Storage compatibility",
+          "zh": "货位适配"
+        },
+        "value": {
+          "en": "Standard shelving and general-purpose totes",
+          "zh": "标准货架与通用周转箱"
+        },
+        "url": "https://locusrobotics.com/platform/locus-array/"
+      }
+    ],
+    "url": "https://locusrobotics.com/platform/locus-array/"
+  },
+  {
+    "id": "moxi",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "diligent-robotics",
+    "name": {
+      "en": "Diligent Robotics Moxi",
+      "zh": "Moxi"
+    },
+    "maker": {
+      "en": "Diligent Robotics",
+      "zh": "Diligent Robotics"
+    },
+    "country": {
+      "en": "United States",
+      "zh": "美国"
+    },
+    "role": {
+      "en": "Medical supply delivery",
+      "zh": "医疗配送"
+    },
+    "body": {
+      "en": "Mobile manipulator",
+      "zh": "移动操作平台"
+    },
+    "year": 2018,
+    "serial": 20,
+    "specs": [
+      {
+        "label": {
+          "en": "Manipulator",
+          "zh": "操作机构"
+        },
+        "value": {
+          "en": "Compliant arm and robotic hand",
+          "zh": "柔顺机械臂与机械手"
+        },
+        "url": "https://www.diligentrobots.com/moxi"
+      },
+      {
+        "label": {
+          "en": "Task scope",
+          "zh": "任务范围"
+        },
+        "value": {
+          "en": "Hospital supply delivery",
+          "zh": "院内物资配送"
+        },
+        "url": "https://www.diligentrobots.com/moxi"
+      }
+    ],
+    "url": "https://www.diligentrobots.com/moxi"
+  },
+  {
+    "id": "moxi-2",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "diligent-robotics",
+    "name": {
+      "en": "Diligent Robotics Moxi 2.0",
+      "zh": "Moxi 2.0"
+    },
+    "maker": {
+      "en": "Diligent Robotics",
+      "zh": "Diligent Robotics"
+    },
+    "country": {
+      "en": "United States",
+      "zh": "美国"
+    },
+    "role": {
+      "en": "Medical supply delivery",
+      "zh": "医疗配送"
+    },
+    "body": {
+      "en": "Mobile manipulator",
+      "zh": "移动操作平台"
+    },
+    "year": 2025,
+    "serial": 88,
+    "specs": [
+      {
+        "label": {
+          "en": "Runtime per charge",
+          "zh": "单次运行"
+        },
+        "value": {
+          "en": "Up to 9 h",
+          "zh": "最长 9 小时"
+        },
+        "url": "https://www.diligentrobots.com/blog/diligent-robotics-a-serve-robotics-company-begins-rolling-out-moxi-20"
+      },
+      {
+        "label": {
+          "en": "Daily operating time",
+          "zh": "每日工作时间"
+        },
+        "value": {
+          "en": "Up to 18 h",
+          "zh": "最长 18 小时"
+        },
+        "url": "https://www.diligentrobots.com/blog/diligent-robotics-a-serve-robotics-company-begins-rolling-out-moxi-20"
+      },
+      {
+        "label": {
+          "en": "Onboard computing",
+          "zh": "平台计算硬件"
+        },
+        "value": {
+          "en": "NVIDIA Thor",
+          "zh": "NVIDIA Thor"
+        },
+        "url": "https://www.diligentrobots.com/blog/moxi2-0"
+      }
+    ],
+    "url": "https://www.diligentrobots.com/blog/diligent-robotics-a-serve-robotics-company-begins-rolling-out-moxi-20"
+  },
+  {
+    "id": "vecna-afl",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "vecna-robotics",
+    "name": {
+      "en": "Vecna AFL Autonomous Forklift",
+      "zh": "Vecna AFL"
+    },
+    "maker": {
+      "en": "Vecna Robotics",
+      "zh": "Vecna Robotics"
+    },
+    "country": {
+      "en": "United States",
+      "zh": "美国"
+    },
+    "role": {
+      "en": "Pallet handling",
+      "zh": "托盘搬运"
+    },
+    "body": {
+      "en": "Forklift or pallet truck",
+      "zh": "叉式搬运车"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Maximum payload",
+          "zh": "最大负载"
+        },
+        "value": {
+          "en": "3,000 lb",
+          "zh": "3,000 磅"
+        },
+        "url": "https://www.vecnarobotics.com/afl-autonomous-forklift/"
+      },
+      {
+        "label": {
+          "en": "Maximum lift height",
+          "zh": "最高举升"
+        },
+        "value": {
+          "en": "60 in",
+          "zh": "60 英寸"
+        },
+        "url": "https://www.vecnarobotics.com/afl-autonomous-forklift/"
+      },
+      {
+        "label": {
+          "en": "Top speed",
+          "zh": "最高车速"
+        },
+        "value": {
+          "en": "6.7 mph",
+          "zh": "6.7 英里/小时"
+        },
+        "url": "https://www.vecnarobotics.com/afl-autonomous-forklift/"
+      }
+    ],
+    "url": "https://www.vecnarobotics.com/afl-autonomous-forklift/"
+  },
+  {
+    "id": "otto-100",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "rockwell-automation",
+    "name": {
+      "en": "OTTO 100",
+      "zh": "OTTO 100"
+    },
+    "maker": {
+      "en": "Rockwell Automation",
+      "zh": "罗克韦尔自动化"
+    },
+    "country": {
+      "en": "United States",
+      "zh": "美国"
+    },
+    "role": {
+      "en": "Production line delivery",
+      "zh": "产线配送"
+    },
+    "body": {
+      "en": "Wheeled transport platform",
+      "zh": "轮式搬运平台"
+    },
+    "year": 2016,
+    "serial": 10,
+    "specs": [
+      {
+        "label": {
+          "en": "Maximum payload",
+          "zh": "最大负载"
+        },
+        "value": {
+          "en": "150 kg",
+          "zh": "150 kg"
+        },
+        "url": "https://ottomotors.com/lifter/"
+      },
+      {
+        "label": {
+          "en": "Lift mechanism",
+          "zh": "升降机构"
+        },
+        "value": {
+          "en": "Built into the body",
+          "zh": "机身内置"
+        },
+        "url": "https://ottomotors.com/100/"
+      }
+    ],
+    "url": "https://ottomotors.com/100/"
+  },
+  {
+    "id": "otto-600",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "rockwell-automation",
+    "name": {
+      "en": "OTTO 600",
+      "zh": "OTTO 600"
+    },
+    "maker": {
+      "en": "Rockwell Automation",
+      "zh": "罗克韦尔自动化"
+    },
+    "country": {
+      "en": "United States",
+      "zh": "美国"
+    },
+    "role": {
+      "en": "Pallet handling",
+      "zh": "托盘搬运"
+    },
+    "body": {
+      "en": "Wheeled transport platform",
+      "zh": "轮式搬运平台"
+    },
+    "year": 2023,
+    "serial": 45,
+    "specs": [
+      {
+        "label": {
+          "en": "Payload at launch",
+          "zh": "首发版负载"
+        },
+        "value": {
+          "en": "600 kg",
+          "zh": "600 kg"
+        },
+        "url": "https://ottomotors.com/company/newsroom/press-releases/otto-motors-launches-midsize-autonomous-mobile-robot-and-makes-industry-leading-strides-in-software-development/"
+      },
+      {
+        "label": {
+          "en": "Top speed at launch",
+          "zh": "首发版最高速度"
+        },
+        "value": {
+          "en": "2 m/s",
+          "zh": "2 m/s"
+        },
+        "url": "https://ottomotors.com/company/newsroom/press-releases/otto-motors-launches-midsize-autonomous-mobile-robot-and-makes-industry-leading-strides-in-software-development/"
+      },
+      {
+        "label": {
+          "en": "Ingress protection at launch",
+          "zh": "首发版防护等级"
+        },
+        "value": {
+          "en": "IP54",
+          "zh": "IP54"
+        },
+        "url": "https://ottomotors.com/company/newsroom/press-releases/otto-motors-launches-midsize-autonomous-mobile-robot-and-makes-industry-leading-strides-in-software-development/"
+      }
+    ],
+    "url": "https://ottomotors.com/company/newsroom/press-releases/otto-motors-launches-midsize-autonomous-mobile-robot-and-makes-industry-leading-strides-in-software-development/"
+  },
+  {
+    "id": "otto-1200",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "rockwell-automation",
+    "name": {
+      "en": "OTTO 1200",
+      "zh": "OTTO 1200"
+    },
+    "maker": {
+      "en": "Rockwell Automation",
+      "zh": "罗克韦尔自动化"
+    },
+    "country": {
+      "en": "United States",
+      "zh": "美国"
+    },
+    "role": {
+      "en": "Pallet handling",
+      "zh": "托盘搬运"
+    },
+    "body": {
+      "en": "Wheeled transport platform",
+      "zh": "轮式搬运平台"
+    },
+    "year": 2023,
+    "serial": 55,
+    "specs": [
+      {
+        "label": {
+          "en": "Payload at launch",
+          "zh": "首发版负载"
+        },
+        "value": {
+          "en": "1,200 kg",
+          "zh": "1,200 kg"
+        },
+        "url": "https://ottomotors.com/company/newsroom/press-releases/otto-motors-launches-the-highest-performing-heavy-duty-autonomous-mobile-robot-for-compact-spaces/"
+      },
+      {
+        "label": {
+          "en": "Top speed at launch",
+          "zh": "首发版最高速度"
+        },
+        "value": {
+          "en": "1.5 m/s",
+          "zh": "1.5 m/s"
+        },
+        "url": "https://ottomotors.com/company/newsroom/press-releases/otto-motors-launches-the-highest-performing-heavy-duty-autonomous-mobile-robot-for-compact-spaces/"
+      }
+    ],
+    "url": "https://ottomotors.com/company/newsroom/press-releases/otto-motors-launches-the-highest-performing-heavy-duty-autonomous-mobile-robot-for-compact-spaces/"
+  },
+  {
+    "id": "otto-1500",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "rockwell-automation",
+    "name": {
+      "en": "OTTO 1500",
+      "zh": "OTTO 1500"
+    },
+    "maker": {
+      "en": "Rockwell Automation",
+      "zh": "罗克韦尔自动化"
+    },
+    "country": {
+      "en": "United States",
+      "zh": "美国"
+    },
+    "role": {
+      "en": "Heavy load handling",
+      "zh": "重载搬运"
+    },
+    "body": {
+      "en": "Wheeled transport platform",
+      "zh": "轮式搬运平台"
+    },
+    "year": 2015,
+    "serial": 6,
+    "specs": [
+      {
+        "label": {
+          "en": "Listed maximum payload",
+          "zh": "官网最大负载"
+        },
+        "value": {
+          "en": "1,900 kg",
+          "zh": "1,900 kg"
+        },
+        "url": "https://ottomotors.com/lifter/"
+      },
+      {
+        "label": {
+          "en": "Runtime (90% to 10%)",
+          "zh": "运行时间（90% 至 10%）"
+        },
+        "value": {
+          "en": "10 h",
+          "zh": "10 小时"
+        },
+        "url": "https://ottomotors.com/1500/"
+      },
+      {
+        "label": {
+          "en": "Charging time (10% to 90%)",
+          "zh": "充电时间（10% 至 90%）"
+        },
+        "value": {
+          "en": "60 min",
+          "zh": "60 分钟"
+        },
+        "url": "https://ottomotors.com/1500/"
+      }
+    ],
+    "url": "https://ottomotors.com/1500/"
+  },
+  {
+    "id": "otto-lifter",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "rockwell-automation",
+    "name": {
+      "en": "OTTO Lifter",
+      "zh": "OTTO Lifter"
+    },
+    "maker": {
+      "en": "Rockwell Automation",
+      "zh": "罗克韦尔自动化"
+    },
+    "country": {
+      "en": "United States",
+      "zh": "美国"
+    },
+    "role": {
+      "en": "Pallet handling",
+      "zh": "托盘搬运"
+    },
+    "body": {
+      "en": "Forklift or pallet truck",
+      "zh": "叉式搬运车"
+    },
+    "year": 2022,
+    "serial": 39,
+    "specs": [
+      {
+        "label": {
+          "en": "Payload at launch",
+          "zh": "首发版负载"
+        },
+        "value": {
+          "en": "1,200 kg",
+          "zh": "1,200 kg"
+        },
+        "url": "https://ottomotors.com/company/newsroom/press-releases/otto-motors-launches-worlds-smartest-autonomous-forklift/"
+      },
+      {
+        "label": {
+          "en": "Travel speed at launch",
+          "zh": "首发版行驶速度"
+        },
+        "value": {
+          "en": "1.5 m/s",
+          "zh": "1.5 m/s"
+        },
+        "url": "https://ottomotors.com/company/newsroom/press-releases/otto-motors-launches-worlds-smartest-autonomous-forklift/"
+      }
+    ],
+    "url": "https://ottomotors.com/lifter/"
+  },
+  {
+    "id": "husky-a300",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "clearpath-robotics",
+    "name": {
+      "en": "Clearpath Husky A300",
+      "zh": "Husky A300"
+    },
+    "maker": {
+      "en": "Clearpath Robotics",
+      "zh": "Clearpath Robotics"
+    },
+    "country": {
+      "en": "Canada",
+      "zh": "加拿大"
+    },
+    "role": {
+      "en": "Industrial inspection",
+      "zh": "工业巡检"
+    },
+    "body": {
+      "en": "Wheeled research platform",
+      "zh": "轮式研究平台"
+    },
+    "year": 2024,
+    "serial": 73,
+    "specs": [
+      {
+        "label": {
+          "en": "Allowable payload (40 Ah)",
+          "zh": "40 Ah 版允许负载"
+        },
+        "value": {
+          "en": "101.5 kg",
+          "zh": "101.5 kg"
+        },
+        "url": "https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky/"
+      },
+      {
+        "label": {
+          "en": "Total weight (40 Ah)",
+          "zh": "40 Ah 版整机重量"
+        },
+        "value": {
+          "en": "78.5 kg",
+          "zh": "78.5 kg"
+        },
+        "url": "https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky/"
+      },
+      {
+        "label": {
+          "en": "All-terrain payload (40 Ah)",
+          "zh": "40 Ah 版全地形允许负载"
+        },
+        "value": {
+          "en": "51.5 kg",
+          "zh": "51.5 kg"
+        },
+        "url": "https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky/"
+      }
+    ],
+    "url": "https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky/"
+  },
+  {
+    "id": "jackal",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "clearpath-robotics",
+    "name": {
+      "en": "Clearpath Jackal",
+      "zh": "Jackal"
+    },
+    "maker": {
+      "en": "Clearpath Robotics",
+      "zh": "Clearpath Robotics"
+    },
+    "country": {
+      "en": "Canada",
+      "zh": "加拿大"
+    },
+    "role": {
+      "en": "Outdoor navigation",
+      "zh": "户外导航"
+    },
+    "body": {
+      "en": "Wheeled research platform",
+      "zh": "轮式研究平台"
+    },
+    "year": 2014,
+    "serial": 5,
+    "specs": [
+      {
+        "label": {
+          "en": "Unladen weight (early version)",
+          "zh": "早期版自重"
+        },
+        "value": {
+          "en": "17 kg",
+          "zh": "17 kg"
+        },
+        "url": "https://www.clearpathrobotics.com/wp-content/uploads/2015/06/Jackal_Brochure_2014-web.pdf"
+      },
+      {
+        "label": {
+          "en": "Maximum payload (early version)",
+          "zh": "早期版最大负载"
+        },
+        "value": {
+          "en": "20 kg",
+          "zh": "20 kg"
+        },
+        "url": "https://www.clearpathrobotics.com/wp-content/uploads/2015/06/Jackal_Brochure_2014-web.pdf"
+      },
+      {
+        "label": {
+          "en": "Top speed (early version)",
+          "zh": "早期版最高速度"
+        },
+        "value": {
+          "en": "2 m/s",
+          "zh": "2 m/s"
+        },
+        "url": "https://www.clearpathrobotics.com/wp-content/uploads/2015/06/Jackal_Brochure_2014-web.pdf"
+      }
+    ],
+    "url": "https://clearpathrobotics.com/blog/2014/09/introducing-jackal/"
+  },
+  {
+    "id": "pal-stockbot",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "pal-robotics",
+    "name": {
+      "en": "PAL Robotics StockBot",
+      "zh": "StockBot"
+    },
+    "maker": {
+      "en": "PAL Robotics",
+      "zh": "PAL Robotics"
+    },
+    "country": {
+      "en": "Spain",
+      "zh": "西班牙"
+    },
+    "role": {
+      "en": "Inventory counting",
+      "zh": "库存盘点"
+    },
+    "body": {
+      "en": "Wheeled service robot",
+      "zh": "轮式服务平台"
+    },
+    "year": 2015,
+    "serial": 7,
+    "specs": [
+      {
+        "label": {
+          "en": "Height",
+          "zh": "高度"
+        },
+        "value": {
+          "en": "183 cm",
+          "zh": "183 cm"
+        },
+        "url": "https://pal-robotics.com/robot/stockbot/"
+      },
+      {
+        "label": {
+          "en": "Width",
+          "zh": "宽度"
+        },
+        "value": {
+          "en": "46 cm",
+          "zh": "46 cm"
+        },
+        "url": "https://pal-robotics.com/robot/stockbot/"
+      },
+      {
+        "label": {
+          "en": "RFID readers",
+          "zh": "RFID 读写器"
+        },
+        "value": {
+          "en": "2",
+          "zh": "2 台"
+        },
+        "url": "https://pal-robotics.com/robot/stockbot/"
+      }
+    ],
+    "url": "https://pal-robotics.com/robot/stockbot/"
+  },
+  {
+    "id": "pal-talos",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "pal-robotics",
+    "name": {
+      "en": "PAL Robotics TALOS",
+      "zh": "TALOS"
+    },
+    "maker": {
+      "en": "PAL Robotics",
+      "zh": "PAL Robotics"
+    },
+    "country": {
+      "en": "Spain",
+      "zh": "西班牙"
+    },
+    "role": {
+      "en": "Industrial manipulation",
+      "zh": "工业操作"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": 2017,
+    "serial": 18,
+    "specs": [
+      {
+        "label": {
+          "en": "Height",
+          "zh": "身高"
+        },
+        "value": {
+          "en": "175 cm",
+          "zh": "175 cm"
+        },
+        "url": "https://pal-robotics.com/robot/talos/"
+      },
+      {
+        "label": {
+          "en": "Weight",
+          "zh": "重量"
+        },
+        "value": {
+          "en": "95 kg",
+          "zh": "95 kg"
+        },
+        "url": "https://pal-robotics.com/robot/talos/"
+      },
+      {
+        "label": {
+          "en": "Payload per extended arm",
+          "zh": "单臂伸直负载"
+        },
+        "value": {
+          "en": "6 kg",
+          "zh": "6 kg"
+        },
+        "url": "https://pal-robotics.com/robot/talos/"
+      }
+    ],
+    "url": "https://pal-robotics.com/robot/talos/"
+  },
+  {
+    "id": "pal-tiago",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "pal-robotics",
+    "name": {
+      "en": "PAL Robotics TIAGo",
+      "zh": "TIAGo"
+    },
+    "maker": {
+      "en": "PAL Robotics",
+      "zh": "PAL Robotics"
+    },
+    "country": {
+      "en": "Spain",
+      "zh": "西班牙"
+    },
+    "role": {
+      "en": "Mobile manipulation",
+      "zh": "移动操作"
+    },
+    "body": {
+      "en": "Mobile manipulator",
+      "zh": "移动操作平台"
+    },
+    "year": 2015,
+    "serial": 8,
+    "specs": [
+      {
+        "label": {
+          "en": "Arm options",
+          "zh": "机械臂配置"
+        },
+        "value": {
+          "en": "No arms, one arm or two arms",
+          "zh": "无臂、单臂或双臂"
+        },
+        "url": "https://pal-robotics.com/robot/tiago/"
+      },
+      {
+        "label": {
+          "en": "Arm degrees of freedom",
+          "zh": "机械臂自由度"
+        },
+        "value": {
+          "en": "7 per arm",
+          "zh": "单臂 7 个"
+        },
+        "url": "https://pal-robotics.com/robot/tiago/"
+      }
+    ],
+    "url": "https://pal-robotics.com/robot/tiago/"
+  },
+  {
+    "id": "pal-tiago-pro",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "pal-robotics",
+    "name": {
+      "en": "PAL Robotics TIAGo Pro",
+      "zh": "TIAGo Pro"
+    },
+    "maker": {
+      "en": "PAL Robotics",
+      "zh": "PAL Robotics"
+    },
+    "country": {
+      "en": "Spain",
+      "zh": "西班牙"
+    },
+    "role": {
+      "en": "Dual-arm manipulation",
+      "zh": "双臂操作"
+    },
+    "body": {
+      "en": "Mobile manipulator",
+      "zh": "移动操作平台"
+    },
+    "year": 2023,
+    "serial": 63,
+    "specs": [
+      {
+        "label": {
+          "en": "Dual-arm degrees of freedom",
+          "zh": "双臂自由度"
+        },
+        "value": {
+          "en": "2 × 7",
+          "zh": "2 × 7"
+        },
+        "url": "https://pal-robotics.com/robot/tiago-pro/"
+      },
+      {
+        "label": {
+          "en": "Torso travel",
+          "zh": "躯干行程"
+        },
+        "value": {
+          "en": "35 cm",
+          "zh": "35 cm"
+        },
+        "url": "https://pal-robotics.com/robot/tiago-pro/"
+      }
+    ],
+    "url": "https://pal-robotics.com/robot/tiago-pro/"
+  },
+  {
+    "id": "pal-ari",
+    "type": "wheeled",
+    "forms": [
+      "humanoid",
+      "wheeled"
+    ],
+    "makerId": "pal-robotics",
+    "name": {
+      "en": "PAL Robotics ARI",
+      "zh": "ARI"
+    },
+    "maker": {
+      "en": "PAL Robotics",
+      "zh": "PAL Robotics"
+    },
+    "country": {
+      "en": "Spain",
+      "zh": "西班牙"
+    },
+    "role": {
+      "en": "Visitor reception",
+      "zh": "客户接待"
+    },
+    "body": {
+      "en": "Wheeled humanoid",
+      "zh": "轮式人形"
+    },
+    "year": 2019,
+    "serial": 25,
+    "specs": [
+      {
+        "label": {
+          "en": "Height",
+          "zh": "高度"
+        },
+        "value": {
+          "en": "165 cm",
+          "zh": "165 cm"
+        },
+        "url": "https://pal-robotics.com/robot/ari/"
+      },
+      {
+        "label": {
+          "en": "Width",
+          "zh": "宽度"
+        },
+        "value": {
+          "en": "53 cm",
+          "zh": "53 cm"
+        },
+        "url": "https://pal-robotics.com/robot/ari/"
+      },
+      {
+        "label": {
+          "en": "Rated runtime",
+          "zh": "标称续航"
+        },
+        "value": {
+          "en": "8–12 h",
+          "zh": "8–12 小时"
+        },
+        "url": "https://pal-robotics.com/robot/ari/"
+      }
+    ],
+    "url": "https://pal-robotics.com/robot/ari/"
+  },
+  {
+    "id": "pal-reem-c",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "pal-robotics",
+    "name": {
+      "en": "PAL Robotics REEM-C",
+      "zh": "REEM-C"
+    },
+    "maker": {
+      "en": "PAL Robotics",
+      "zh": "PAL Robotics"
+    },
+    "country": {
+      "en": "Spain",
+      "zh": "西班牙"
+    },
+    "role": {
+      "en": "Human–robot interaction",
+      "zh": "人机交互"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": 2013,
+    "serial": 3,
+    "specs": [
+      {
+        "label": {
+          "en": "Height",
+          "zh": "身高"
+        },
+        "value": {
+          "en": "165 cm",
+          "zh": "165 cm"
+        },
+        "url": "https://pal-robotics.com/robot/reem-c/"
+      },
+      {
+        "label": {
+          "en": "Weight",
+          "zh": "重量"
+        },
+        "value": {
+          "en": "80 kg",
+          "zh": "80 kg"
+        },
+        "url": "https://pal-robotics.com/robot/reem-c/"
+      },
+      {
+        "label": {
+          "en": "Degrees of freedom",
+          "zh": "自由度"
+        },
+        "value": {
+          "en": "68",
+          "zh": "68"
+        },
+        "url": "https://pal-robotics.com/robot/reem-c/"
+      }
+    ],
+    "url": "https://pal-robotics.com/robot/reem-c/"
+  },
+  {
+    "id": "pal-tiago-base",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "pal-robotics",
+    "name": {
+      "en": "PAL Robotics TIAGo Base",
+      "zh": "TIAGo Base"
+    },
+    "maker": {
+      "en": "PAL Robotics",
+      "zh": "PAL Robotics"
+    },
+    "country": {
+      "en": "Spain",
+      "zh": "西班牙"
+    },
+    "role": {
+      "en": "Indoor delivery",
+      "zh": "室内配送"
+    },
+    "body": {
+      "en": "Wheeled research platform",
+      "zh": "轮式研究平台"
+    },
+    "year": 2015,
+    "serial": 9,
+    "specs": [
+      {
+        "label": {
+          "en": "Load capacity",
+          "zh": "载重"
+        },
+        "value": {
+          "en": "70 kg",
+          "zh": "70 kg"
+        },
+        "url": "https://pal-robotics.com/robot/tiago-base/"
+      },
+      {
+        "label": {
+          "en": "Top speed",
+          "zh": "最高速度"
+        },
+        "value": {
+          "en": "1 m/s",
+          "zh": "1 m/s"
+        },
+        "url": "https://pal-robotics.com/robot/tiago-base/"
+      },
+      {
+        "label": {
+          "en": "Total weight",
+          "zh": "整机重量"
+        },
+        "value": {
+          "en": "47 kg",
+          "zh": "47 kg"
+        },
+        "url": "https://pal-robotics.com/robot/tiago-base/"
+      }
+    ],
+    "url": "https://pal-robotics.com/robot/tiago-base/"
+  },
+  {
+    "id": "exotec-skypod",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "exotec",
+    "name": {
+      "en": "Exotec Skypod",
+      "zh": "Skypod"
+    },
+    "maker": {
+      "en": "Exotec",
+      "zh": "Exotec"
+    },
+    "country": {
+      "en": "France",
+      "zh": "法国"
+    },
+    "role": {
+      "en": "Rack-climbing tote retrieval",
+      "zh": "攀架取箱"
+    },
+    "body": {
+      "en": "Rack-climbing robot",
+      "zh": "爬架搬运平台"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Top speed",
+          "zh": "最高速度"
+        },
+        "value": {
+          "en": "4 m/s",
+          "zh": "4 m/s"
+        },
+        "url": "https://www.exotec.com/en-gb/warehouse-automation-in-one-system/"
+      },
+      {
+        "label": {
+          "en": "Maximum load",
+          "zh": "最大载重"
+        },
+        "value": {
+          "en": "30 kg",
+          "zh": "30 kg"
+        },
+        "url": "https://www.exotec.com/en-gb/warehouse-automation-in-one-system/"
+      }
+    ],
+    "url": "https://www.exotec.com/en-gb/warehouse-automation-in-one-system/"
+  },
+  {
+    "id": "anymal",
+    "type": "quadruped",
+    "forms": [
+      "quadruped"
+    ],
+    "makerId": "anybotics",
+    "name": {
+      "en": "ANYbotics ANYmal",
+      "zh": "ANYmal"
+    },
+    "maker": {
+      "en": "ANYbotics",
+      "zh": "ANYbotics"
+    },
+    "country": {
+      "en": "Switzerland",
+      "zh": "瑞士"
+    },
+    "role": {
+      "en": "Industrial inspection",
+      "zh": "工业巡检"
+    },
+    "body": {
+      "en": "Quadruped",
+      "zh": "四足"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Rated runtime",
+          "zh": "标称续航"
+        },
+        "value": {
+          "en": "90 min",
+          "zh": "90 分钟"
+        },
+        "url": "https://www.anybotics.com/robotics/anymal/"
+      },
+      {
+        "label": {
+          "en": "Time to full charge",
+          "zh": "充满时间"
+        },
+        "value": {
+          "en": "3 h",
+          "zh": "3 小时"
+        },
+        "url": "https://www.anybotics.com/robotics/anymal/"
+      },
+      {
+        "label": {
+          "en": "Additional payload",
+          "zh": "额外负载"
+        },
+        "value": {
+          "en": "10 kg",
+          "zh": "10 kg"
+        },
+        "url": "https://www.anybotics.com/robotics/anymal/"
+      }
+    ],
+    "url": "https://www.anybotics.com/robotics/anymal/"
+  },
+  {
+    "id": "anymal-x",
+    "type": "quadruped",
+    "forms": [
+      "quadruped"
+    ],
+    "makerId": "anybotics",
+    "name": {
+      "en": "ANYbotics ANYmal X",
+      "zh": "ANYmal X"
+    },
+    "maker": {
+      "en": "ANYbotics",
+      "zh": "ANYbotics"
+    },
+    "country": {
+      "en": "Switzerland",
+      "zh": "瑞士"
+    },
+    "role": {
+      "en": "Industrial inspection",
+      "zh": "工业巡检"
+    },
+    "body": {
+      "en": "Quadruped",
+      "zh": "四足"
+    },
+    "year": 2022,
+    "serial": 38,
+    "specs": [
+      {
+        "label": {
+          "en": "Runtime per charge",
+          "zh": "单次续航"
+        },
+        "value": {
+          "en": "Over 3 h",
+          "zh": "超过 3 小时"
+        },
+        "url": "https://www.anybotics.com/robotics/anymal-x/"
+      },
+      {
+        "label": {
+          "en": "Body ingress protection",
+          "zh": "机体防护"
+        },
+        "value": {
+          "en": "IP65",
+          "zh": "IP65"
+        },
+        "url": "https://www.anybotics.com/robotics/anymal-x/"
+      },
+      {
+        "label": {
+          "en": "Inspection payload protection",
+          "zh": "巡检载荷防护"
+        },
+        "value": {
+          "en": "IP67",
+          "zh": "IP67"
+        },
+        "url": "https://www.anybotics.com/robotics/anymal-x/"
+      }
+    ],
+    "url": "https://www.anybotics.com/robotics/anymal-x/"
+  },
+  {
+    "id": "ameca",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "engineered-arts",
+    "name": {
+      "en": "Engineered Arts Ameca",
+      "zh": "Ameca"
+    },
+    "maker": {
+      "en": "Engineered Arts",
+      "zh": "Engineered Arts"
+    },
+    "country": {
+      "en": "United Kingdom",
+      "zh": "英国"
+    },
+    "role": {
+      "en": "Facial expression interaction",
+      "zh": "表情互动"
+    },
+    "body": {
+      "en": "Humanoid",
+      "zh": "人形"
+    },
+    "year": 2021,
+    "serial": 34,
+    "specs": [
+      {
+        "label": {
+          "en": "Gen 2 height",
+          "zh": "第二代高度"
+        },
+        "value": {
+          "en": "187 cm",
+          "zh": "187 cm"
+        },
+        "url": "https://media.engineeredarts.com/wp-content/uploads/2025/09/Ameca-Gen-2-Overview-Engineered-Arts.pdf"
+      },
+      {
+        "label": {
+          "en": "Gen 2 weight",
+          "zh": "第二代重量"
+        },
+        "value": {
+          "en": "62 kg",
+          "zh": "62 kg"
+        },
+        "url": "https://media.engineeredarts.com/wp-content/uploads/2025/09/Ameca-Gen-2-Overview-Engineered-Arts.pdf"
+      },
+      {
+        "label": {
+          "en": "Gen 2 actuated movements",
+          "zh": "第二代驱动动作"
+        },
+        "value": {
+          "en": "61",
+          "zh": "61 项"
+        },
+        "url": "https://media.engineeredarts.com/wp-content/uploads/2025/09/Ameca-Gen-2-Overview-Engineered-Arts.pdf"
+      }
+    ],
+    "url": "https://media.engineeredarts.com/wp-content/uploads/2025/09/Ameca-Gen-2-Overview-Engineered-Arts.pdf"
+  },
+  {
+    "id": "iit-ergocub",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "iit",
+    "name": {
+      "en": "IIT ergoCub",
+      "zh": "ergoCub"
+    },
+    "maker": {
+      "en": "Istituto Italiano di Tecnologia",
+      "zh": "意大利技术研究院"
+    },
+    "country": {
+      "en": "Italy",
+      "zh": "意大利"
+    },
+    "role": {
+      "en": "Human–robot collaboration",
+      "zh": "人机协作"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": 2023,
+    "serial": 56,
+    "specs": [
+      {
+        "label": {
+          "en": "Demo unit height",
+          "zh": "展示机身高"
+        },
+        "value": {
+          "en": "150 cm",
+          "zh": "150 cm"
+        },
+        "url": "https://opentalk.iit.it/en/a-new-robot-for-the-first-20-years-of-iit/"
+      },
+      {
+        "label": {
+          "en": "Demo unit weight",
+          "zh": "展示机重量"
+        },
+        "value": {
+          "en": "55.7 kg",
+          "zh": "55.7 kg"
+        },
+        "url": "https://opentalk.iit.it/en/a-new-robot-for-the-first-20-years-of-iit/"
+      }
+    ],
+    "url": "https://opentalk.iit.it/en/a-new-robot-for-the-first-20-years-of-iit/"
+  },
+  {
+    "id": "iit-icub3",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "iit",
+    "name": {
+      "en": "IIT iCub3",
+      "zh": "iCub3"
+    },
+    "maker": {
+      "en": "Istituto Italiano di Tecnologia",
+      "zh": "意大利技术研究院"
+    },
+    "country": {
+      "en": "Italy",
+      "zh": "意大利"
+    },
+    "role": {
+      "en": "Teleoperation",
+      "zh": "远程操控"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Height",
+          "zh": "身高"
+        },
+        "value": {
+          "en": "125 cm",
+          "zh": "125 cm"
+        },
+        "url": "https://opentalk.iit.it/en/from-remote-tourism-to-metaverse-the-new-robotic-avatar-is-made-in-italy/"
+      },
+      {
+        "label": {
+          "en": "Weight",
+          "zh": "重量"
+        },
+        "value": {
+          "en": "52 kg",
+          "zh": "52 kg"
+        },
+        "url": "https://opentalk.iit.it/en/from-remote-tourism-to-metaverse-the-new-robotic-avatar-is-made-in-italy/"
+      }
+    ],
+    "url": "https://opentalk.iit.it/en/from-remote-tourism-to-metaverse-the-new-robotic-avatar-is-made-in-italy/"
+  },
+  {
+    "id": "iit-r1",
+    "type": "wheeled",
+    "forms": [
+      "humanoid",
+      "wheeled"
+    ],
+    "makerId": "iit",
+    "name": {
+      "en": "IIT R1",
+      "zh": "R1"
+    },
+    "maker": {
+      "en": "Istituto Italiano di Tecnologia",
+      "zh": "意大利技术研究院"
+    },
+    "country": {
+      "en": "Italy",
+      "zh": "意大利"
+    },
+    "role": {
+      "en": "Home assistance",
+      "zh": "家庭服务"
+    },
+    "body": {
+      "en": "Wheeled humanoid",
+      "zh": "轮式人形"
+    },
+    "year": 2016,
+    "serial": 13,
+    "specs": [
+      {
+        "label": {
+          "en": "Average runtime",
+          "zh": "平均续航"
+        },
+        "value": {
+          "en": "3 h",
+          "zh": "3 小时"
+        },
+        "url": "https://opentalk.iit.it/en/r1-is-born-the-first-robot-by-iit-specifically-designed-for-applications-in-domestic-and-professional-environments/"
+      }
+    ],
+    "url": "https://opentalk.iit.it/en/r1-is-born-the-first-robot-by-iit-specifically-designed-for-applications-in-domestic-and-professional-environments/"
+  },
+  {
+    "id": "rb-kairos-plus",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "robotnik",
+    "name": {
+      "en": "Robotnik RB-KAIROS+",
+      "zh": "RB-KAIROS+"
+    },
+    "maker": {
+      "en": "Robotnik",
+      "zh": "Robotnik"
+    },
+    "country": {
+      "en": "Spain",
+      "zh": "西班牙"
+    },
+    "role": {
+      "en": "Mobile manipulation",
+      "zh": "移动操作"
+    },
+    "body": {
+      "en": "Mobile manipulator",
+      "zh": "移动操作平台"
+    },
+    "year": 2020,
+    "serial": 27,
+    "specs": [
+      {
+        "label": {
+          "en": "UR7e arm payload",
+          "zh": "UR7e 臂负载"
+        },
+        "value": {
+          "en": "7.5 kg",
+          "zh": "7.5 kg"
+        },
+        "url": "https://robotnik.eu/products/mobile-manipulators/rb-kairos/"
+      },
+      {
+        "label": {
+          "en": "UR7e arm reach",
+          "zh": "UR7e 臂展"
+        },
+        "value": {
+          "en": "850 mm",
+          "zh": "850 mm"
+        },
+        "url": "https://robotnik.eu/products/mobile-manipulators/rb-kairos/"
+      }
+    ],
+    "url": "https://robotnik.eu/products/mobile-manipulators/rb-kairos/"
+  },
+  {
+    "id": "nao6",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "aldebaran",
+    "name": {
+      "en": "Aldebaran NAO6",
+      "zh": "NAO6"
+    },
+    "maker": {
+      "en": "Aldebaran",
+      "zh": "Aldebaran"
+    },
+    "country": {
+      "en": "France",
+      "zh": "法国"
+    },
+    "role": {
+      "en": "Programming education",
+      "zh": "编程教学"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": 2018,
+    "serial": 21,
+    "specs": [
+      {
+        "label": {
+          "en": "Height",
+          "zh": "身高"
+        },
+        "value": {
+          "en": "574 mm",
+          "zh": "574 mm"
+        },
+        "url": "https://maxtronics.com/wp-content/uploads/nao-v6-datasheet-en-20260605-maxtronics_v5.pdf#page=2"
+      },
+      {
+        "label": {
+          "en": "Weight",
+          "zh": "重量"
+        },
+        "value": {
+          "en": "5.48 kg",
+          "zh": "5.48 kg"
+        },
+        "url": "https://maxtronics.com/wp-content/uploads/nao-v6-datasheet-en-20260605-maxtronics_v5.pdf#page=2"
+      },
+      {
+        "label": {
+          "en": "Degrees of freedom",
+          "zh": "自由度"
+        },
+        "value": {
+          "en": "25",
+          "zh": "25"
+        },
+        "url": "https://maxtronics.com/en/nao6/"
+      }
+    ],
+    "url": "https://maxtronics.com/en/nao6/"
+  },
+  {
+    "id": "pepper",
+    "type": "wheeled",
+    "forms": [
+      "humanoid",
+      "wheeled"
+    ],
+    "makerId": "aldebaran",
+    "name": {
+      "en": "Aldebaran Pepper",
+      "zh": "Pepper"
+    },
+    "maker": {
+      "en": "Aldebaran",
+      "zh": "Aldebaran"
+    },
+    "country": {
+      "en": "France",
+      "zh": "法国"
+    },
+    "role": {
+      "en": "Visitor reception",
+      "zh": "客户接待"
+    },
+    "body": {
+      "en": "Wheeled humanoid",
+      "zh": "轮式人形"
+    },
+    "year": 2014,
+    "serial": 4,
+    "specs": [
+      {
+        "label": {
+          "en": "Height at launch",
+          "zh": "发布版高度"
+        },
+        "value": {
+          "en": "121 cm",
+          "zh": "121 cm"
+        },
+        "url": "https://www.softbank.jp/en/corp/group/sbm/news/press/2014/20140605_01/"
+      },
+      {
+        "label": {
+          "en": "Weight at launch",
+          "zh": "发布版重量"
+        },
+        "value": {
+          "en": "28 kg",
+          "zh": "28 kg"
+        },
+        "url": "https://www.softbank.jp/en/corp/group/sbm/news/press/2014/20140605_01/"
+      },
+      {
+        "label": {
+          "en": "Touchscreen",
+          "zh": "触摸屏"
+        },
+        "value": {
+          "en": "10.1 in",
+          "zh": "10.1 英寸"
+        },
+        "url": "https://www.softbank.jp/en/corp/group/sbm/news/press/2014/20140605_01/"
+      }
+    ],
+    "url": "https://www.softbank.jp/en/corp/group/sbm/news/press/2014/20140605_01/"
+  },
+  {
+    "id": "eirabot-v4",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "eiratech",
+    "name": {
+      "en": "Eiratech Robotics EiraBot v4",
+      "zh": "EiraBot v4"
+    },
+    "maker": {
+      "en": "Eiratech Robotics",
+      "zh": "Eiratech Robotics"
+    },
+    "country": {
+      "en": "Ireland",
+      "zh": "爱尔兰"
+    },
+    "role": {
+      "en": "E-commerce picking",
+      "zh": "电商拣选"
+    },
+    "body": {
+      "en": "Wheeled transport platform",
+      "zh": "轮式搬运平台"
+    },
+    "year": 2016,
+    "serial": 12,
+    "specs": [
+      {
+        "label": {
+          "en": "Height vs. previous generation",
+          "zh": "相对前代高度"
+        },
+        "value": {
+          "en": "30% lower",
+          "zh": "降低 30%"
+        },
+        "url": "https://www.dcvelocity.com/articles/40717-irish-robotics-firm-eiratech-launches-new-warehouse-robot-eirabot-v4"
+      },
+      {
+        "label": {
+          "en": "Acceleration vs. previous generation",
+          "zh": "相对前代加速度"
+        },
+        "value": {
+          "en": "2 times the previous acceleration",
+          "zh": "达到前代的 2 倍"
+        },
+        "url": "https://www.dcvelocity.com/articles/40717-irish-robotics-firm-eiratech-launches-new-warehouse-robot-eirabot-v4"
+      }
+    ],
+    "url": "https://www.dcvelocity.com/articles/40717-irish-robotics-firm-eiratech-launches-new-warehouse-robot-eirabot-v4"
+  },
+  {
+    "id": "wiigo",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "follow-inspiration",
+    "name": {
+      "en": "Follow Inspiration WiiGO",
+      "zh": "WiiGO"
+    },
+    "maker": {
+      "en": "Follow Inspiration",
+      "zh": "Follow Inspiration"
+    },
+    "country": {
+      "en": "Portugal",
+      "zh": "葡萄牙"
+    },
+    "role": {
+      "en": "Shopping assistance",
+      "zh": "购物辅助"
+    },
+    "body": {
+      "en": "Wheeled service robot",
+      "zh": "轮式服务平台"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Travel modes",
+          "zh": "移动模式"
+        },
+        "value": {
+          "en": "User following or autonomous cruising",
+          "zh": "跟随使用者或自主巡航"
+        },
+        "url": "https://cordis.europa.eu/project/id/808826/reporting"
+      },
+      {
+        "label": {
+          "en": "Perception",
+          "zh": "感知方式"
+        },
+        "value": {
+          "en": "Image recognition and user tracking",
+          "zh": "图像识别与用户跟踪"
+        },
+        "url": "https://cordis.europa.eu/project/id/808826/reporting"
+      }
+    ],
+    "url": "https://cordis.europa.eu/project/id/808826/reporting"
+  },
+  {
+    "id": "neura-4ne1-gen4",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "neura",
+    "name": {
+      "en": "NEURA Robotics 4NE1 Gen 4",
+      "zh": "4NE1 Gen 4"
+    },
+    "maker": {
+      "en": "NEURA Robotics",
+      "zh": "NEURA Robotics"
+    },
+    "country": {
+      "en": "Germany",
+      "zh": "德国"
+    },
+    "role": {
+      "en": "Industrial manipulation",
+      "zh": "工业操作"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": 2026,
+    "serial": 97,
+    "specs": [
+      {
+        "label": {
+          "en": "Body change",
+          "zh": "机身变化"
+        },
+        "value": {
+          "en": "20% lighter than the previous generation",
+          "zh": "较上一代减重 20%"
+        },
+        "url": "https://neura-robotics.com/tum-robogym-munich-4ne1-gen4-launch/"
+      },
+      {
+        "label": {
+          "en": "Perception and action model",
+          "zh": "感知与动作模型"
+        },
+        "value": {
+          "en": "Neuron AI",
+          "zh": "Neuron AI"
+        },
+        "url": "https://neura-robotics.com/tum-robogym-munich-4ne1-gen4-launch/"
+      }
+    ],
+    "url": "https://neura-robotics.com/tum-robogym-munich-4ne1-gen4-launch/"
+  },
+  {
+    "id": "neura-4ne1-mini",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "neura",
+    "name": {
+      "en": "NEURA Robotics 4NE1 Mini",
+      "zh": "4NE1 Mini"
+    },
+    "maker": {
+      "en": "NEURA Robotics",
+      "zh": "NEURA Robotics"
+    },
+    "country": {
+      "en": "Germany",
+      "zh": "德国"
+    },
+    "role": {
+      "en": "Voice interaction",
+      "zh": "语音交互"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": 2026,
+    "serial": 92,
+    "specs": [
+      {
+        "label": {
+          "en": "Height",
+          "zh": "身高"
+        },
+        "value": {
+          "en": "52 in (approx. 132 cm)",
+          "zh": "52 英寸（约 132 cm）"
+        },
+        "url": "https://neura-robotics.com/neura-robotics-at-ces-2026/"
+      },
+      {
+        "label": {
+          "en": "Interaction",
+          "zh": "交互方式"
+        },
+        "value": {
+          "en": "Multilingual speech recognition",
+          "zh": "多语言语音识别"
+        },
+        "url": "https://neura-robotics.com/neura-robotics-at-ces-2026/"
+      }
+    ],
+    "url": "https://neura-robotics.com/neura-robotics-at-ces-2026/"
+  },
+  {
+    "id": "neura-quadruped",
+    "type": "quadruped",
+    "forms": [
+      "quadruped"
+    ],
+    "makerId": "neura",
+    "name": {
+      "en": "NEURA Quadruped Robot",
+      "zh": "NEURA Quadruped"
+    },
+    "maker": {
+      "en": "NEURA Robotics",
+      "zh": "NEURA Robotics"
+    },
+    "country": {
+      "en": "Germany",
+      "zh": "德国"
+    },
+    "role": {
+      "en": "Industrial inspection",
+      "zh": "工业巡检"
+    },
+    "body": {
+      "en": "Quadruped",
+      "zh": "四足"
+    },
+    "year": 2026,
+    "serial": 93,
+    "specs": [
+      {
+        "label": {
+          "en": "Body height",
+          "zh": "机身高度"
+        },
+        "value": {
+          "en": "Under 1 m",
+          "zh": "低于 1 m"
+        },
+        "url": "https://neura-robotics.com/neura-robotics-at-ces-2026/"
+      },
+      {
+        "label": {
+          "en": "Payload",
+          "zh": "载荷"
+        },
+        "value": {
+          "en": "48.5 lb (approx. 22 kg)",
+          "zh": "48.5 lb（约 22 kg）"
+        },
+        "url": "https://neura-robotics.com/neura-robotics-at-ces-2026/"
+      }
+    ],
+    "url": "https://neura-robotics.com/neura-robotics-at-ces-2026/"
+  },
+  {
+    "id": "kuka-kmp-1500p",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "kuka",
+    "name": {
+      "en": "KUKA KMP 1500P",
+      "zh": "KMP 1500P"
+    },
+    "maker": {
+      "en": "KUKA",
+      "zh": "库卡"
+    },
+    "country": {
+      "en": "Germany",
+      "zh": "德国"
+    },
+    "role": {
+      "en": "Production line delivery",
+      "zh": "产线配送"
+    },
+    "body": {
+      "en": "Wheeled transport platform",
+      "zh": "轮式搬运平台"
+    },
+    "year": 2023,
+    "serial": 51,
+    "specs": [
+      {
+        "label": {
+          "en": "Maximum payload",
+          "zh": "最大载荷"
+        },
+        "value": {
+          "en": "1,500 kg",
+          "zh": "1,500 kg"
+        },
+        "url": "https://www.kuka.com/en-us/kmp-1500"
+      },
+      {
+        "label": {
+          "en": "Lift height",
+          "zh": "顶升高度"
+        },
+        "value": {
+          "en": "60 mm",
+          "zh": "60 mm"
+        },
+        "url": "https://www.kuka.com/en-us/kmp-1500"
+      },
+      {
+        "label": {
+          "en": "Top speed with load",
+          "zh": "载货最高速度"
+        },
+        "value": {
+          "en": "1.5 m/s",
+          "zh": "1.5 m/s"
+        },
+        "url": "https://www.kuka.com/en-us/kmp-1500"
+      }
+    ],
+    "url": "https://www.kuka.com/en-us/kmp-1500"
+  },
+  {
+    "id": "kuka-kmr-iisy",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "kuka",
+    "name": {
+      "en": "KUKA KMR iisy",
+      "zh": "KMR iisy"
+    },
+    "maker": {
+      "en": "KUKA",
+      "zh": "库卡"
+    },
+    "country": {
+      "en": "Germany",
+      "zh": "德国"
+    },
+    "role": {
+      "en": "Industrial assembly",
+      "zh": "工业装配"
+    },
+    "body": {
+      "en": "Mobile manipulator",
+      "zh": "移动操作平台"
+    },
+    "year": 2023,
+    "serial": 52,
+    "specs": [
+      {
+        "label": {
+          "en": "Additional platform payload",
+          "zh": "平台额外载荷"
+        },
+        "value": {
+          "en": "Up to 200 kg",
+          "zh": "最高 200 kg"
+        },
+        "url": "https://www.kuka.com/en-de/company/press/news/2023/06/kmr-iisy-and-kmp-1500p"
+      },
+      {
+        "label": {
+          "en": "Controller",
+          "zh": "控制终端"
+        },
+        "value": {
+          "en": "smartPAD pro",
+          "zh": "smartPAD pro"
+        },
+        "url": "https://www.kuka.com/en-de/company/press/news/2023/06/kmr-iisy-and-kmp-1500p"
+      }
+    ],
+    "url": "https://www.kuka.com/en-de/company/press/news/2023/06/kmr-iisy-and-kmp-1500p"
+  },
+  {
+    "id": "kuka-kmp-600p",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "kuka",
+    "name": {
+      "en": "KUKA KMP 600P",
+      "zh": "KMP 600P"
+    },
+    "maker": {
+      "en": "KUKA",
+      "zh": "库卡"
+    },
+    "country": {
+      "en": "Germany",
+      "zh": "德国"
+    },
+    "role": {
+      "en": "Production line delivery",
+      "zh": "产线配送"
+    },
+    "body": {
+      "en": "Wheeled transport platform",
+      "zh": "轮式搬运平台"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Maximum payload",
+          "zh": "最大载荷"
+        },
+        "value": {
+          "en": "600 kg",
+          "zh": "600 kg"
+        },
+        "url": "https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/mobile-platforms/kmp-600p-diffdrive"
+      },
+      {
+        "label": {
+          "en": "Lift height",
+          "zh": "顶升高度"
+        },
+        "value": {
+          "en": "80 mm",
+          "zh": "80 mm"
+        },
+        "url": "https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/mobile-platforms/kmp-600p-diffdrive"
+      },
+      {
+        "label": {
+          "en": "Top speed with load",
+          "zh": "载货最高速度"
+        },
+        "value": {
+          "en": "1.5 m/s",
+          "zh": "1.5 m/s"
+        },
+        "url": "https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/mobile-platforms/kmp-600p-diffdrive"
+      }
+    ],
+    "url": "https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/mobile-platforms/kmp-600p-diffdrive"
+  },
+  {
+    "id": "mir250",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "mir",
+    "name": {
+      "en": "MiR250",
+      "zh": "MiR250"
+    },
+    "maker": {
+      "en": "Mobile Industrial Robots",
+      "zh": "MiR"
+    },
+    "country": {
+      "en": "Denmark",
+      "zh": "丹麦"
+    },
+    "role": {
+      "en": "Production line delivery",
+      "zh": "产线配送"
+    },
+    "body": {
+      "en": "Wheeled transport platform",
+      "zh": "轮式搬运平台"
+    },
+    "year": 2020,
+    "serial": 29,
+    "specs": [
+      {
+        "label": {
+          "en": "Maximum payload",
+          "zh": "最大载荷"
+        },
+        "value": {
+          "en": "250 kg",
+          "zh": "250 kg"
+        },
+        "url": "https://mobile-industrial-robots.com/products/robots/mir250/specifications"
+      },
+      {
+        "label": {
+          "en": "Top speed",
+          "zh": "最高速度"
+        },
+        "value": {
+          "en": "2.0 m/s",
+          "zh": "2.0 m/s"
+        },
+        "url": "https://mobile-industrial-robots.com/products/robots/mir250/specifications"
+      },
+      {
+        "label": {
+          "en": "Unladen weight",
+          "zh": "自重"
+        },
+        "value": {
+          "en": "94 kg",
+          "zh": "94 kg"
+        },
+        "url": "https://mobile-industrial-robots.com/products/robots/mir250/specifications"
+      }
+    ],
+    "url": "https://mobile-industrial-robots.com/products/robots/mir250/specifications"
+  },
+  {
+    "id": "mir600",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "mir",
+    "name": {
+      "en": "MiR600",
+      "zh": "MiR600"
+    },
+    "maker": {
+      "en": "Mobile Industrial Robots",
+      "zh": "MiR"
+    },
+    "country": {
+      "en": "Denmark",
+      "zh": "丹麦"
+    },
+    "role": {
+      "en": "Pallet handling",
+      "zh": "托盘搬运"
+    },
+    "body": {
+      "en": "Wheeled transport platform",
+      "zh": "轮式搬运平台"
+    },
+    "year": 2021,
+    "serial": 37,
+    "specs": [
+      {
+        "label": {
+          "en": "Maximum payload",
+          "zh": "最大载荷"
+        },
+        "value": {
+          "en": "600 kg",
+          "zh": "600 kg"
+        },
+        "url": "https://mobile-industrial-robots.com/products/robots/mir600/specifications"
+      },
+      {
+        "label": {
+          "en": "Top speed",
+          "zh": "最高速度"
+        },
+        "value": {
+          "en": "2.0 m/s",
+          "zh": "2.0 m/s"
+        },
+        "url": "https://mobile-industrial-robots.com/products/robots/mir600/specifications"
+      },
+      {
+        "label": {
+          "en": "Unladen weight",
+          "zh": "自重"
+        },
+        "value": {
+          "en": "240 kg",
+          "zh": "240 kg"
+        },
+        "url": "https://mobile-industrial-robots.com/products/robots/mir600/specifications"
+      }
+    ],
+    "url": "https://mobile-industrial-robots.com/products/robots/mir600/specifications"
+  },
+  {
+    "id": "mir1350",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "mir",
+    "name": {
+      "en": "MiR1350",
+      "zh": "MiR1350"
+    },
+    "maker": {
+      "en": "Mobile Industrial Robots",
+      "zh": "MiR"
+    },
+    "country": {
+      "en": "Denmark",
+      "zh": "丹麦"
+    },
+    "role": {
+      "en": "Pallet handling",
+      "zh": "托盘搬运"
+    },
+    "body": {
+      "en": "Wheeled transport platform",
+      "zh": "轮式搬运平台"
+    },
+    "year": 2021,
+    "serial": 36,
+    "specs": [
+      {
+        "label": {
+          "en": "Maximum payload",
+          "zh": "最大载荷"
+        },
+        "value": {
+          "en": "1350 kg",
+          "zh": "1350 kg"
+        },
+        "url": "https://mobile-industrial-robots.com/products/robots/mir1350/specifications"
+      },
+      {
+        "label": {
+          "en": "Top speed",
+          "zh": "最高速度"
+        },
+        "value": {
+          "en": "1.2 m/s",
+          "zh": "1.2 m/s"
+        },
+        "url": "https://mobile-industrial-robots.com/products/robots/mir1350/specifications"
+      },
+      {
+        "label": {
+          "en": "Unladen weight",
+          "zh": "自重"
+        },
+        "value": {
+          "en": "244 kg",
+          "zh": "244 kg"
+        },
+        "url": "https://mobile-industrial-robots.com/products/robots/mir1350/specifications"
+      }
+    ],
+    "url": "https://mobile-industrial-robots.com/products/robots/mir1350/specifications"
+  },
+  {
+    "id": "mir1200",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "mir",
+    "name": {
+      "en": "MiR1200 Pallet Jack",
+      "zh": "MiR1200 Pallet Jack"
+    },
+    "maker": {
+      "en": "Mobile Industrial Robots",
+      "zh": "MiR"
+    },
+    "country": {
+      "en": "Denmark",
+      "zh": "丹麦"
+    },
+    "role": {
+      "en": "Pallet handling",
+      "zh": "托盘搬运"
+    },
+    "body": {
+      "en": "Forklift or pallet truck",
+      "zh": "叉式搬运车"
+    },
+    "year": 2024,
+    "serial": 75,
+    "specs": [
+      {
+        "label": {
+          "en": "Maximum payload",
+          "zh": "最大载荷"
+        },
+        "value": {
+          "en": "1,200 kg",
+          "zh": "1,200 kg"
+        },
+        "url": "https://mobile-industrial-robots.com/products/robots/mir1200-pallet-jack/specifications"
+      },
+      {
+        "label": {
+          "en": "Top speed",
+          "zh": "最高速度"
+        },
+        "value": {
+          "en": "1.5 m/s",
+          "zh": "1.5 m/s"
+        },
+        "url": "https://mobile-industrial-robots.com/products/robots/mir1200-pallet-jack/specifications"
+      },
+      {
+        "label": {
+          "en": "Runtime at full load",
+          "zh": "满载作业时间"
+        },
+        "value": {
+          "en": "Up to 10 h",
+          "zh": "最长 10 小时"
+        },
+        "url": "https://mobile-industrial-robots.com/products/robots/mir1200-pallet-jack/specifications"
+      }
+    ],
+    "url": "https://mobile-industrial-robots.com/products/robots/mir1200-pallet-jack/specifications"
+  },
+  {
+    "id": "versabot-500",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "versabox",
+    "name": {
+      "en": "VersaBox VersaBot 500",
+      "zh": "VersaBot 500"
+    },
+    "maker": {
+      "en": "VersaBox",
+      "zh": "VersaBox"
+    },
+    "country": {
+      "en": "Poland",
+      "zh": "波兰"
+    },
+    "role": {
+      "en": "Material handling",
+      "zh": "物料搬运"
+    },
+    "body": {
+      "en": "Wheeled transport platform",
+      "zh": "轮式搬运平台"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Listed rated payload",
+          "zh": "产品页标称载荷"
+        },
+        "value": {
+          "en": "750 kg",
+          "zh": "750 kg"
+        },
+        "url": "https://versabox.eu/products/versabot-500/"
+      },
+      {
+        "label": {
+          "en": "Top speed",
+          "zh": "最高速度"
+        },
+        "value": {
+          "en": "2.0 m/s",
+          "zh": "2.0 m/s"
+        },
+        "url": "https://versabox.eu/products/versabot-500/"
+      },
+      {
+        "label": {
+          "en": "Unladen weight",
+          "zh": "自重"
+        },
+        "value": {
+          "en": "267 kg",
+          "zh": "267 kg"
+        },
+        "url": "https://versabox.eu/products/versabot-500/"
+      }
+    ],
+    "url": "https://versabox.eu/products/versabot-500/"
+  },
+  {
+    "id": "versabot-1500",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "versabox",
+    "name": {
+      "en": "VersaBox VersaBot 1500",
+      "zh": "VersaBot 1500"
+    },
+    "maker": {
+      "en": "VersaBox",
+      "zh": "VersaBox"
+    },
+    "country": {
+      "en": "Poland",
+      "zh": "波兰"
+    },
+    "role": {
+      "en": "Material handling",
+      "zh": "物料搬运"
+    },
+    "body": {
+      "en": "Wheeled transport platform",
+      "zh": "轮式搬运平台"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Listed rated payload",
+          "zh": "产品页标称载荷"
+        },
+        "value": {
+          "en": "1500 kg",
+          "zh": "1500 kg"
+        },
+        "url": "https://versabox.eu/products/versabot-1500/"
+      },
+      {
+        "label": {
+          "en": "Top speed",
+          "zh": "最高速度"
+        },
+        "value": {
+          "en": "1.8 m/s",
+          "zh": "1.8 m/s"
+        },
+        "url": "https://versabox.eu/products/versabot-1500/"
+      },
+      {
+        "label": {
+          "en": "Unladen weight",
+          "zh": "自重"
+        },
+        "value": {
+          "en": "420 kg",
+          "zh": "420 kg"
+        },
+        "url": "https://versabox.eu/products/versabot-1500/"
+      }
+    ],
+    "url": "https://versabox.eu/products/versabot-1500/"
+  },
+  {
+    "id": "ds-sally",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "ds-automotion",
+    "name": {
+      "en": "DS Automotion SALLY",
+      "zh": "SALLY"
+    },
+    "maker": {
+      "en": "DS Automotion",
+      "zh": "DS Automotion"
+    },
+    "country": {
+      "en": "Austria",
+      "zh": "奥地利"
+    },
+    "role": {
+      "en": "Sample transport",
+      "zh": "试样运输"
+    },
+    "body": {
+      "en": "Wheeled transport platform",
+      "zh": "轮式搬运平台"
+    },
+    "year": 2016,
+    "serial": 11,
+    "specs": [
+      {
+        "label": {
+          "en": "Maximum robot payload",
+          "zh": "机体最大载荷"
+        },
+        "value": {
+          "en": "100 kg",
+          "zh": "100 kg"
+        },
+        "url": "https://www.ds-automotion.com/en/company/news-and-media/autonomous-transport-systems-accelerate-materials-testing-at-voestalpine-stahl-gmbh/"
+      },
+      {
+        "label": {
+          "en": "Test center load limit per trip",
+          "zh": "检测中心单次载荷上限"
+        },
+        "value": {
+          "en": "15 kg",
+          "zh": "15 kg"
+        },
+        "url": "https://www.ds-automotion.com/en/company/news-and-media/autonomous-transport-systems-accelerate-materials-testing-at-voestalpine-stahl-gmbh/"
+      }
+    ],
+    "url": "https://www.ds-automotion.com/en/company/news-and-media/autonomous-transport-systems-accelerate-materials-testing-at-voestalpine-stahl-gmbh/"
+  },
+  {
+    "id": "ds-amy",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "ds-automotion",
+    "name": {
+      "en": "DS Automotion AMY",
+      "zh": "AMY"
+    },
+    "maker": {
+      "en": "DS Automotion",
+      "zh": "DS Automotion"
+    },
+    "country": {
+      "en": "Austria",
+      "zh": "奥地利"
+    },
+    "role": {
+      "en": "Production line delivery",
+      "zh": "产线配送"
+    },
+    "body": {
+      "en": "Wheeled transport platform",
+      "zh": "轮式搬运平台"
+    },
+    "year": 2024,
+    "serial": 65,
+    "specs": [
+      {
+        "label": {
+          "en": "Maximum payload",
+          "zh": "最大载荷"
+        },
+        "value": {
+          "en": "25 kg",
+          "zh": "25 kg"
+        },
+        "url": "https://www.ds-automotion.com/en-us/company/news-and-media/news-article/compact-mobile-robot-amy-from-ds-automotion-with-smart-load-transfer-efficiency-through-agility/"
+      },
+      {
+        "label": {
+          "en": "Top speed in either direction",
+          "zh": "双向最高速度"
+        },
+        "value": {
+          "en": "1.8 m/s",
+          "zh": "1.8 m/s"
+        },
+        "url": "https://www.ds-automotion.com/en-us/company/news-and-media/news-article/compact-mobile-robot-amy-from-ds-automotion-with-smart-load-transfer-efficiency-through-agility/"
+      },
+      {
+        "label": {
+          "en": "Drive system",
+          "zh": "驱动方式"
+        },
+        "value": {
+          "en": "Differential drive",
+          "zh": "差速驱动"
+        },
+        "url": "https://www.ds-automotion.com/en-us/company/news-and-media/news-article/compact-mobile-robot-amy-from-ds-automotion-with-smart-load-transfer-efficiency-through-agility/"
+      }
+    ],
+    "url": "https://www.ds-automotion.com/en-us/company/news-and-media/news-article/compact-mobile-robot-amy-from-ds-automotion-with-smart-load-transfer-efficiency-through-agility/"
+  },
+  {
+    "id": "lely-juno",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "lely",
+    "name": {
+      "en": "Lely Juno",
+      "zh": "Juno"
+    },
+    "maker": {
+      "en": "Lely",
+      "zh": "Lely"
+    },
+    "country": {
+      "en": "Netherlands",
+      "zh": "荷兰"
+    },
+    "role": {
+      "en": "Feed pushing",
+      "zh": "自动推料"
+    },
+    "body": {
+      "en": "Wheeled agricultural robot",
+      "zh": "轮式农业机械"
+    },
+    "year": 2022,
+    "serial": 44,
+    "specs": [
+      {
+        "label": {
+          "en": "Diameter",
+          "zh": "直径"
+        },
+        "value": {
+          "en": "110 cm",
+          "zh": "110 cm"
+        },
+        "url": "https://www.lely.com/media/lely-centers-files/brochures/published/Lely_Juno_New_Lit.pdf#page=17"
+      },
+      {
+        "label": {
+          "en": "Operating speed",
+          "zh": "运行速度"
+        },
+        "value": {
+          "en": "12 m/min",
+          "zh": "12 m/min"
+        },
+        "url": "https://www.lely.com/media/lely-centers-files/brochures/published/Lely_Juno_New_Lit.pdf#page=17"
+      },
+      {
+        "label": {
+          "en": "Maximum grade",
+          "zh": "最大坡度"
+        },
+        "value": {
+          "en": "15%",
+          "zh": "15%"
+        },
+        "url": "https://www.lely.com/media/lely-centers-files/brochures/published/Lely_Juno_New_Lit.pdf#page=17"
+      }
+    ],
+    "url": "https://www.lely.com/solutions/feeding/juno/"
+  },
+  {
+    "id": "lely-discovery-c2",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "lely",
+    "name": {
+      "en": "Lely Discovery Collector C2",
+      "zh": "Discovery Collector C2"
+    },
+    "maker": {
+      "en": "Lely",
+      "zh": "Lely"
+    },
+    "country": {
+      "en": "Netherlands",
+      "zh": "荷兰"
+    },
+    "role": {
+      "en": "Barn cleaning",
+      "zh": "牛舍清洁"
+    },
+    "body": {
+      "en": "Wheeled cleaning robot",
+      "zh": "轮式清洁机"
+    },
+    "year": 2023,
+    "serial": 62,
+    "specs": [
+      {
+        "label": {
+          "en": "Cleaning method",
+          "zh": "清理方式"
+        },
+        "value": {
+          "en": "Vacuum suction",
+          "zh": "真空吸取"
+        },
+        "url": "https://www.lely.com/solutions/manure/discovery-collector/"
+      },
+      {
+        "label": {
+          "en": "Charging method",
+          "zh": "补能方式"
+        },
+        "value": {
+          "en": "Wireless charging",
+          "zh": "无线充电"
+        },
+        "url": "https://www.lely.com/solutions/manure/discovery-collector/"
+      }
+    ],
+    "url": "https://www.lely.com/solutions/manure/discovery-collector/"
+  },
+  {
+    "id": "lely-juno-max",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "lely",
+    "name": {
+      "en": "Lely Juno Max",
+      "zh": "Juno Max"
+    },
+    "maker": {
+      "en": "Lely",
+      "zh": "Lely"
+    },
+    "country": {
+      "en": "Netherlands",
+      "zh": "荷兰"
+    },
+    "role": {
+      "en": "Feed pushing",
+      "zh": "自动推料"
+    },
+    "body": {
+      "en": "Wheeled agricultural robot",
+      "zh": "轮式农业机械"
+    },
+    "year": 2024,
+    "serial": 71,
+    "specs": [
+      {
+        "label": {
+          "en": "Drive wheels",
+          "zh": "驱动轮数量"
+        },
+        "value": {
+          "en": "3",
+          "zh": "3 个"
+        },
+        "url": "https://www.lely.com/gb/solutions/latest-innovations/juno-max/"
+      },
+      {
+        "label": {
+          "en": "Maximum grade",
+          "zh": "最大坡度"
+        },
+        "value": {
+          "en": "20%",
+          "zh": "20%"
+        },
+        "url": "https://www.lely.com/gb/solutions/latest-innovations/juno-max/"
+      },
+      {
+        "label": {
+          "en": "Steering",
+          "zh": "转向方式"
+        },
+        "value": {
+          "en": "Active front-wheel steering",
+          "zh": "前轮主动转向"
+        },
+        "url": "https://www.lely.com/gb/solutions/latest-innovations/juno-max/"
+      }
+    ],
+    "url": "https://www.lely.com/gb/solutions/latest-innovations/juno-max/"
+  },
+  {
+    "id": "honda-asimo",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "honda",
+    "name": {
+      "en": "Honda ASIMO (2011)",
+      "zh": "ASIMO"
+    },
+    "maker": {
+      "en": "Honda Motor Co., Ltd.",
+      "zh": "本田技研"
+    },
+    "country": {
+      "en": "Japan",
+      "zh": "日本"
+    },
+    "role": {
+      "en": "Human–robot interaction",
+      "zh": "人机交互"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": 2011,
+    "serial": 1,
+    "specs": [
+      {
+        "label": {
+          "en": "Height",
+          "zh": "身高"
+        },
+        "value": {
+          "en": "130 cm",
+          "zh": "130 cm"
+        },
+        "url": "https://global.honda/en/newsroom/news/2011/c111108aeng.html"
+      },
+      {
+        "label": {
+          "en": "Weight",
+          "zh": "重量"
+        },
+        "value": {
+          "en": "48 kg",
+          "zh": "48 kg"
+        },
+        "url": "https://global.honda/en/newsroom/news/2011/c111108aeng.html"
+      },
+      {
+        "label": {
+          "en": "Degrees of freedom",
+          "zh": "自由度"
+        },
+        "value": {
+          "en": "57",
+          "zh": "57"
+        },
+        "url": "https://global.honda/en/newsroom/news/2011/c111108aeng.html"
+      }
+    ],
+    "url": "https://global.honda/en/newsroom/news/2011/c111108aeng.html"
+  },
+  {
+    "id": "toyota-t-hr3",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "toyota",
+    "name": {
+      "en": "Toyota T-HR3",
+      "zh": "T-HR3"
+    },
+    "maker": {
+      "en": "Toyota Motor Corporation",
+      "zh": "丰田汽车"
+    },
+    "country": {
+      "en": "Japan",
+      "zh": "日本"
+    },
+    "role": {
+      "en": "Remote operation",
+      "zh": "远程操作"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": 2017,
+    "serial": 16,
+    "specs": [
+      {
+        "label": {
+          "en": "Robot height",
+          "zh": "机体高度"
+        },
+        "value": {
+          "en": "154 cm",
+          "zh": "154 cm"
+        },
+        "url": "https://global.toyota/en/detail/19666346"
+      },
+      {
+        "label": {
+          "en": "Robot weight",
+          "zh": "机体重量"
+        },
+        "value": {
+          "en": "75 kg",
+          "zh": "75 kg"
+        },
+        "url": "https://global.toyota/en/detail/19666346"
+      }
+    ],
+    "url": "https://global.toyota/en/detail/19666346"
+  },
+  {
+    "id": "toyota-hsr",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "toyota",
+    "name": {
+      "en": "Toyota Human Support Robot (2012 prototype)",
+      "zh": "HSR"
+    },
+    "maker": {
+      "en": "Toyota Motor Corporation",
+      "zh": "丰田汽车"
+    },
+    "country": {
+      "en": "Japan",
+      "zh": "日本"
+    },
+    "role": {
+      "en": "In-home assistance",
+      "zh": "居家辅助"
+    },
+    "body": {
+      "en": "Mobile manipulator",
+      "zh": "移动操作平台"
+    },
+    "year": 2012,
+    "serial": 2,
+    "specs": [
+      {
+        "label": {
+          "en": "Body diameter",
+          "zh": "机体直径"
+        },
+        "value": {
+          "en": "37 cm",
+          "zh": "37 cm"
+        },
+        "url": "https://global.toyota/en/detail/125275"
+      },
+      {
+        "label": {
+          "en": "Height range",
+          "zh": "高度范围"
+        },
+        "value": {
+          "en": "83–133 cm",
+          "zh": "83–133 cm"
+        },
+        "url": "https://global.toyota/en/detail/125275"
+      },
+      {
+        "label": {
+          "en": "Robot weight",
+          "zh": "机体重量"
+        },
+        "value": {
+          "en": "32 kg",
+          "zh": "32 kg"
+        },
+        "url": "https://global.toyota/en/detail/125275"
+      }
+    ],
+    "url": "https://global.toyota/en/detail/125275"
+  },
+  {
+    "id": "sony-aibo-ers1000",
+    "type": "quadruped",
+    "forms": [
+      "quadruped"
+    ],
+    "makerId": "sony",
+    "name": {
+      "en": "Sony aibo ERS-1000",
+      "zh": "aibo ERS-1000"
+    },
+    "maker": {
+      "en": "Sony Corporation",
+      "zh": "索尼"
+    },
+    "country": {
+      "en": "Japan",
+      "zh": "日本"
+    },
+    "role": {
+      "en": "Home companionship",
+      "zh": "家庭陪伴"
+    },
+    "body": {
+      "en": "Robotic dog",
+      "zh": "仿生犬"
+    },
+    "year": 2017,
+    "serial": 15,
+    "specs": [
+      {
+        "label": {
+          "en": "Weight",
+          "zh": "重量"
+        },
+        "value": {
+          "en": "Approx. 2.2 kg",
+          "zh": "约 2.2 kg"
+        },
+        "url": "https://www.sony.com/en/SonyInfo/News/Press/201711/17-105E/"
+      },
+      {
+        "label": {
+          "en": "Moving axes",
+          "zh": "活动轴数"
+        },
+        "value": {
+          "en": "22",
+          "zh": "22"
+        },
+        "url": "https://www.sony.com/en/SonyInfo/News/Press/201711/17-105E/"
+      },
+      {
+        "label": {
+          "en": "Rated runtime",
+          "zh": "标称续航"
+        },
+        "value": {
+          "en": "Approx. 2 h",
+          "zh": "约 2 小时"
+        },
+        "url": "https://www.sony.com/en/SonyInfo/News/Press/201711/17-105E/"
+      }
+    ],
+    "url": "https://www.sony.com/en/SonyInfo/News/Press/201711/17-105E/"
+  },
+  {
+    "id": "kawasaki-kaleido",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "kawasaki",
+    "name": {
+      "en": "Kawasaki Kaleido",
+      "zh": "Kaleido"
+    },
+    "maker": {
+      "en": "Kawasaki Heavy Industries",
+      "zh": "川崎重工"
+    },
+    "country": {
+      "en": "Japan",
+      "zh": "日本"
+    },
+    "role": {
+      "en": "Emergency response",
+      "zh": "应急救援"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": 2017,
+    "serial": 17,
+    "specs": [
+      {
+        "label": {
+          "en": "Height",
+          "zh": "身高"
+        },
+        "value": {
+          "en": "Approx. 180 cm",
+          "zh": "约 180 cm"
+        },
+        "url": "https://kawasakirobotics.com/tw/news/20200603-02/"
+      },
+      {
+        "label": {
+          "en": "Weight",
+          "zh": "重量"
+        },
+        "value": {
+          "en": "Approx. 85 kg",
+          "zh": "约 85 kg"
+        },
+        "url": "https://kawasakirobotics.com/tw/news/20200603-02/"
+      }
+    ],
+    "url": "https://kawasakirobotics.com/in/news/20200603-02/"
+  },
+  {
+    "id": "rainbow-rb-y1",
+    "type": "wheeled",
+    "forms": [
+      "humanoid",
+      "wheeled"
+    ],
+    "makerId": "rainbow",
+    "name": {
+      "en": "Rainbow Robotics RB-Y1",
+      "zh": "RB-Y1"
+    },
+    "maker": {
+      "en": "Rainbow Robotics",
+      "zh": "Rainbow Robotics"
+    },
+    "country": {
+      "en": "South Korea",
+      "zh": "韩国"
+    },
+    "role": {
+      "en": "Coordinated dual-arm tasks",
+      "zh": "双臂协作"
+    },
+    "body": {
+      "en": "Wheeled humanoid",
+      "zh": "轮式人形"
+    },
+    "year": 2024,
+    "serial": 66,
+    "specs": [
+      {
+        "label": {
+          "en": "Payload per arm",
+          "zh": "单臂负载"
+        },
+        "value": {
+          "en": "3 kg",
+          "zh": "3 kg"
+        },
+        "url": "https://www.rainbow-robotics.com/en/products/rb-y1"
+      },
+      {
+        "label": {
+          "en": "Degrees of freedom per arm",
+          "zh": "单臂自由度"
+        },
+        "value": {
+          "en": "7",
+          "zh": "7"
+        },
+        "url": "https://www.rainbow-robotics.com/en/products/rb-y1"
+      },
+      {
+        "label": {
+          "en": "Reach to wrist",
+          "zh": "臂展至腕部"
+        },
+        "value": {
+          "en": "600 mm",
+          "zh": "600 mm"
+        },
+        "url": "https://www.rainbow-robotics.com/en/products/rb-y1"
+      }
+    ],
+    "url": "https://www.rainbow-robotics.com/en/products/rb-y1"
+  },
+  {
+    "id": "rainbow-rbq-10",
+    "type": "quadruped",
+    "forms": [
+      "quadruped"
+    ],
+    "makerId": "rainbow",
+    "name": {
+      "en": "Rainbow Robotics RBQ-10",
+      "zh": "RBQ-10"
+    },
+    "maker": {
+      "en": "Rainbow Robotics",
+      "zh": "Rainbow Robotics"
+    },
+    "country": {
+      "en": "South Korea",
+      "zh": "韩国"
+    },
+    "role": {
+      "en": "Industrial inspection",
+      "zh": "工业巡检"
+    },
+    "body": {
+      "en": "Quadruped",
+      "zh": "四足"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Payload",
+          "zh": "负载"
+        },
+        "value": {
+          "en": "15 kg",
+          "zh": "15 kg"
+        },
+        "url": "https://rainbow-robotics.com/en/products/rbq-10/"
+      },
+      {
+        "label": {
+          "en": "Top running speed",
+          "zh": "最大跑步速度"
+        },
+        "value": {
+          "en": "14 km/h",
+          "zh": "14 km/h"
+        },
+        "url": "https://rainbow-robotics.com/en/products/rbq-10/"
+      }
+    ],
+    "url": "https://rainbow-robotics.com/en/products/rbq-10/"
+  },
+  {
+    "id": "robotis-op3",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "robotis",
+    "name": {
+      "en": "ROBOTIS OP3",
+      "zh": "OP3"
+    },
+    "maker": {
+      "en": "ROBOTIS",
+      "zh": "ROBOTIS"
+    },
+    "country": {
+      "en": "South Korea",
+      "zh": "韩国"
+    },
+    "role": {
+      "en": "Research and education",
+      "zh": "科研教育"
+    },
+    "body": {
+      "en": "Bipedal humanoid",
+      "zh": "双足人形"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Height",
+          "zh": "身高"
+        },
+        "value": {
+          "en": "Approx. 51 cm",
+          "zh": "约 51 cm"
+        },
+        "url": "https://docs.robotis.com/docs/systems/op3/introduction/"
+      },
+      {
+        "label": {
+          "en": "Degrees of freedom",
+          "zh": "自由度"
+        },
+        "value": {
+          "en": "20",
+          "zh": "20"
+        },
+        "url": "https://docs.robotis.com/docs/systems/op3/introduction/"
+      },
+      {
+        "label": {
+          "en": "Main controller",
+          "zh": "主控"
+        },
+        "value": {
+          "en": "Intel NUC i3",
+          "zh": "Intel NUC i3"
+        },
+        "url": "https://docs.robotis.com/docs/systems/op3/introduction/"
+      }
+    ],
+    "url": "https://docs.robotis.com/docs/systems/op3/introduction/"
+  },
+  {
+    "id": "robotis-tb3-burger",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "robotis",
+    "name": {
+      "en": "ROBOTIS TurtleBot3 Burger",
+      "zh": "TurtleBot3 Burger"
+    },
+    "maker": {
+      "en": "ROBOTIS",
+      "zh": "ROBOTIS"
+    },
+    "country": {
+      "en": "South Korea",
+      "zh": "韩国"
+    },
+    "role": {
+      "en": "Navigation research",
+      "zh": "导航研究"
+    },
+    "body": {
+      "en": "Wheeled research platform",
+      "zh": "轮式研究平台"
+    },
+    "year": 2017,
+    "serial": 14,
+    "specs": [
+      {
+        "label": {
+          "en": "Maximum payload",
+          "zh": "最大载荷"
+        },
+        "value": {
+          "en": "15 kg",
+          "zh": "15 kg"
+        },
+        "url": "https://emanual.robotis.com/docs/en/platform/turtlebot3/features/"
+      },
+      {
+        "label": {
+          "en": "Total weight with battery",
+          "zh": "整机重量（含电池）"
+        },
+        "value": {
+          "en": "1 kg",
+          "zh": "1 kg"
+        },
+        "url": "https://emanual.robotis.com/docs/en/platform/turtlebot3/features/"
+      },
+      {
+        "label": {
+          "en": "Maximum linear speed",
+          "zh": "最大直线速度"
+        },
+        "value": {
+          "en": "0.22 m/s",
+          "zh": "0.22 m/s"
+        },
+        "url": "https://emanual.robotis.com/docs/en/platform/turtlebot3/features/"
+      }
+    ],
+    "url": "https://emanual.robotis.com/docs/en/platform/turtlebot3/features/"
+  },
+  {
+    "id": "robotis-tb3-waffle-pi",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "robotis",
+    "name": {
+      "en": "ROBOTIS TurtleBot3 Waffle Pi",
+      "zh": "TurtleBot3 Waffle Pi"
+    },
+    "maker": {
+      "en": "ROBOTIS",
+      "zh": "ROBOTIS"
+    },
+    "country": {
+      "en": "South Korea",
+      "zh": "韩国"
+    },
+    "role": {
+      "en": "Visual navigation",
+      "zh": "视觉导航"
+    },
+    "body": {
+      "en": "Wheeled research platform",
+      "zh": "轮式研究平台"
+    },
+    "year": 2018,
+    "serial": 19,
+    "specs": [
+      {
+        "label": {
+          "en": "Maximum payload",
+          "zh": "最大载荷"
+        },
+        "value": {
+          "en": "30 kg",
+          "zh": "30 kg"
+        },
+        "url": "https://emanual.robotis.com/docs/en/platform/turtlebot3/features/"
+      },
+      {
+        "label": {
+          "en": "Total weight with battery",
+          "zh": "整机重量（含电池）"
+        },
+        "value": {
+          "en": "1.8 kg",
+          "zh": "1.8 kg"
+        },
+        "url": "https://emanual.robotis.com/docs/en/platform/turtlebot3/features/"
+      },
+      {
+        "label": {
+          "en": "Maximum linear speed",
+          "zh": "最大直线速度"
+        },
+        "value": {
+          "en": "0.26 m/s",
+          "zh": "0.26 m/s"
+        },
+        "url": "https://emanual.robotis.com/docs/en/platform/turtlebot3/features/"
+      }
+    ],
+    "url": "https://emanual.robotis.com/docs/en/platform/turtlebot3/features/"
+  },
+  {
+    "id": "kawasaki-forro",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "kawasaki",
+    "name": {
+      "en": "Kawasaki FORRO",
+      "zh": "FORRO"
+    },
+    "maker": {
+      "en": "Kawasaki Heavy Industries",
+      "zh": "川崎重工"
+    },
+    "country": {
+      "en": "Japan",
+      "zh": "日本"
+    },
+    "role": {
+      "en": "Hospital delivery",
+      "zh": "医院配送"
+    },
+    "body": {
+      "en": "Wheeled delivery robot",
+      "zh": "轮式配送机"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Charging method",
+          "zh": "补能方式"
+        },
+        "value": {
+          "en": "Automatic charging between tasks",
+          "zh": "任务间自动充电"
+        },
+        "url": "https://www.khi.co.jp/news/detail/20240710_1.html"
+      },
+      {
+        "label": {
+          "en": "Access",
+          "zh": "通行方式"
+        },
+        "value": {
+          "en": "Can share an elevator with people",
+          "zh": "可与人同乘电梯"
+        },
+        "url": "https://www.khi.co.jp/news/detail/20240710_1.html"
+      }
+    ],
+    "url": "https://www.khi.co.jp/news/detail/20240710_1.html"
+  },
+  {
+    "id": "rapyuta-pa-amr",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "rapyuta",
+    "name": {
+      "en": "Rapyuta PA-AMR",
+      "zh": "PA-AMR"
+    },
+    "maker": {
+      "en": "Rapyuta Robotics",
+      "zh": "Rapyuta Robotics"
+    },
+    "country": {
+      "en": "Japan",
+      "zh": "日本"
+    },
+    "role": {
+      "en": "Order picking",
+      "zh": "订单拣选"
+    },
+    "body": {
+      "en": "Wheeled transport platform",
+      "zh": "轮式搬运平台"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Vehicle weight",
+          "zh": "车体重量"
+        },
+        "value": {
+          "en": "Approx. 45 kg",
+          "zh": "约 45 kg"
+        },
+        "url": "https://www.rapyuta-robotics.com/ja/solutions-pa-amr/functionality/"
+      },
+      {
+        "label": {
+          "en": "Maximum load",
+          "zh": "最大载重"
+        },
+        "value": {
+          "en": "45 kg (including tote, speed limited and load evenly distributed)",
+          "zh": "45 kg（含料箱，限速且均匀配重）"
+        },
+        "url": "https://www.rapyuta-robotics.com/ja/solutions-pa-amr/functionality/"
+      }
+    ],
+    "url": "https://www.rapyuta-robotics.com/ja/solutions-pa-amr/functionality/"
+  },
+  {
+    "id": "yujin-gocart180",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "yujin",
+    "name": {
+      "en": "Yujin Robot GoCart180",
+      "zh": "GoCart180"
+    },
+    "maker": {
+      "en": "Yujin Robot",
+      "zh": "Yujin Robot"
+    },
+    "country": {
+      "en": "South Korea",
+      "zh": "韩国"
+    },
+    "role": {
+      "en": "Hospital delivery",
+      "zh": "医院配送"
+    },
+    "body": {
+      "en": "Wheeled transport platform",
+      "zh": "轮式搬运平台"
+    },
+    "year": 2021,
+    "serial": 30,
+    "specs": [
+      {
+        "label": {
+          "en": "Maximum load on level ground",
+          "zh": "平地最大载重"
+        },
+        "value": {
+          "en": "180 kg",
+          "zh": "180 kg"
+        },
+        "url": "https://yujinrobot.com/products/standard-amr/gocart180"
+      },
+      {
+        "label": {
+          "en": "Maximum load on slopes or thresholds",
+          "zh": "斜坡或门槛最大载重"
+        },
+        "value": {
+          "en": "120 kg",
+          "zh": "120 kg"
+        },
+        "url": "https://yujinrobot.com/products/standard-amr/gocart180"
+      },
+      {
+        "label": {
+          "en": "Top operating speed",
+          "zh": "最高运行速度"
+        },
+        "value": {
+          "en": "1 m/s",
+          "zh": "1 m/s"
+        },
+        "url": "https://yujinrobot.com/products/standard-amr/gocart180"
+      }
+    ],
+    "url": "https://yujinrobot.com/products/standard-amr/gocart180"
+  },
+  {
+    "id": "yujin-gocart250",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "yujin",
+    "name": {
+      "en": "Yujin Robot GoCart250",
+      "zh": "GoCart250"
+    },
+    "maker": {
+      "en": "Yujin Robot",
+      "zh": "Yujin Robot"
+    },
+    "country": {
+      "en": "South Korea",
+      "zh": "韩国"
+    },
+    "role": {
+      "en": "Hospital delivery",
+      "zh": "医院配送"
+    },
+    "body": {
+      "en": "Wheeled transport platform",
+      "zh": "轮式搬运平台"
+    },
+    "year": 2021,
+    "serial": 33,
+    "specs": [
+      {
+        "label": {
+          "en": "Maximum load on level ground",
+          "zh": "平地最大载重"
+        },
+        "value": {
+          "en": "250 kg",
+          "zh": "250 kg"
+        },
+        "url": "https://yujinrobot.com/en/products/standard-amr/gocart250"
+      },
+      {
+        "label": {
+          "en": "Maximum load on slopes or thresholds",
+          "zh": "斜坡或门槛最大载重"
+        },
+        "value": {
+          "en": "200 kg",
+          "zh": "200 kg"
+        },
+        "url": "https://yujinrobot.com/en/products/standard-amr/gocart250"
+      },
+      {
+        "label": {
+          "en": "Top operating speed",
+          "zh": "最高运行速度"
+        },
+        "value": {
+          "en": "1 m/s",
+          "zh": "1 m/s"
+        },
+        "url": "https://yujinrobot.com/en/products/standard-amr/gocart250"
+      }
+    ],
+    "url": "https://yujinrobot.com/en/products/standard-amr/gocart250"
+  },
+  {
+    "id": "mirle-baymax",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "mirle",
+    "name": {
+      "en": "Mirle Baymax AMR",
+      "zh": "Baymax AMR"
+    },
+    "maker": {
+      "en": "Mirle Automation Corporation",
+      "zh": "盟立自动化"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Industrial inspection",
+      "zh": "工业巡检"
+    },
+    "body": {
+      "en": "Mobile manipulator",
+      "zh": "移动操作平台"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Maximum load",
+          "zh": "最大载重"
+        },
+        "value": {
+          "en": "25 kg",
+          "zh": "25 kg"
+        },
+        "url": "https://www.mirle.com.tw/solution-detail/AMR_Baymax/"
+      },
+      {
+        "label": {
+          "en": "Vision system",
+          "zh": "视觉设备"
+        },
+        "value": {
+          "en": "Cupola360 panoramic camera",
+          "zh": "Cupola360 全景相机"
+        },
+        "url": "https://www.mirle.com.tw/solution-detail/AMR_Baymax/"
+      },
+      {
+        "label": {
+          "en": "Charging method",
+          "zh": "补能方式"
+        },
+        "value": {
+          "en": "Wireless charging",
+          "zh": "无线充电"
+        },
+        "url": "https://www.mirle.com.tw/solution-detail/AMR_Baymax/"
+      }
+    ],
+    "url": "https://www.mirle.com.tw/solution-detail/AMR_Baymax/"
+  },
+  {
+    "id": "itri-cubot-one",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "itri",
+    "name": {
+      "en": "ITRI Cubot ONE",
+      "zh": "Cubot ONE"
+    },
+    "maker": {
+      "en": "Industrial Technology Research Institute",
+      "zh": "工业技术研究院"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Retail delivery",
+      "zh": "零售配送"
+    },
+    "body": {
+      "en": "Wheeled delivery robot",
+      "zh": "轮式配送机"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Campus trial speed",
+          "zh": "园区试运速度"
+        },
+        "value": {
+          "en": "5 km/h",
+          "zh": "5 km/h"
+        },
+        "url": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=18_content&MGID=1216703436340424334&MmmID=1036452026061075714&SiteID=1"
+      },
+      {
+        "label": {
+          "en": "Localization and navigation",
+          "zh": "定位与导航"
+        },
+        "value": {
+          "en": "3D localization and navigation",
+          "zh": "三维定位与导航"
+        },
+        "url": "https://www.itri.org.tw/english/ListStyle.aspx?DisplayStyle=01_content&MGID=1255027440121346253&MmmID=1220671646006765416&SiteID=1"
+      }
+    ],
+    "url": "https://www.itri.org.tw/english/ListStyle.aspx?DisplayStyle=01_content&MGID=1255027440121346253&MmmID=1220671646006765416&SiteID=1"
+  },
+  {
+    "id": "lionsbot-r3-vac",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "lionsbot",
+    "name": {
+      "en": "LionsBot R3 Vac",
+      "zh": "R3 Vac"
+    },
+    "maker": {
+      "en": "LionsBot",
+      "zh": "LionsBot"
+    },
+    "country": {
+      "en": "Singapore",
+      "zh": "新加坡"
+    },
+    "role": {
+      "en": "Carpet vacuuming",
+      "zh": "地毯吸尘"
+    },
+    "body": {
+      "en": "Wheeled cleaning robot",
+      "zh": "轮式清洁机"
+    },
+    "year": 2023,
+    "serial": 49,
+    "specs": [
+      {
+        "label": {
+          "en": "Rated cleaning rate",
+          "zh": "标称清洁效率"
+        },
+        "value": {
+          "en": "500–1,000 m²/h",
+          "zh": "500–1,000 m²/h"
+        },
+        "url": "https://www.lionsbot.com/robots"
+      },
+      {
+        "label": {
+          "en": "Maximum runtime",
+          "zh": "最长运行时间"
+        },
+        "value": {
+          "en": "3 h",
+          "zh": "3 小时"
+        },
+        "url": "https://www.lionsbot.com/robots"
+      },
+      {
+        "label": {
+          "en": "Robot weight",
+          "zh": "机重"
+        },
+        "value": {
+          "en": "53 kg",
+          "zh": "53 kg"
+        },
+        "url": "https://www.lionsbot.com/robots"
+      }
+    ],
+    "url": "https://www.lionsbot.com/robots"
+  },
+  {
+    "id": "lionsbot-r3-scrub-pro",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "lionsbot",
+    "name": {
+      "en": "LionsBot R3 Scrub Pro",
+      "zh": "R3 Scrub Pro"
+    },
+    "maker": {
+      "en": "LionsBot",
+      "zh": "LionsBot"
+    },
+    "country": {
+      "en": "Singapore",
+      "zh": "新加坡"
+    },
+    "role": {
+      "en": "Aisle scrubbing",
+      "zh": "通道洗地"
+    },
+    "body": {
+      "en": "Wheeled cleaning robot",
+      "zh": "轮式清洁机"
+    },
+    "year": 2023,
+    "serial": 48,
+    "specs": [
+      {
+        "label": {
+          "en": "Rated cleaning rate",
+          "zh": "标称清洁效率"
+        },
+        "value": {
+          "en": "800–1,200 m²/h",
+          "zh": "800–1,200 m²/h"
+        },
+        "url": "https://www.lionsbot.com/robots"
+      },
+      {
+        "label": {
+          "en": "Maximum runtime",
+          "zh": "最长运行时间"
+        },
+        "value": {
+          "en": "3 h",
+          "zh": "3 小时"
+        },
+        "url": "https://www.lionsbot.com/robots"
+      },
+      {
+        "label": {
+          "en": "Robot weight",
+          "zh": "机重"
+        },
+        "value": {
+          "en": "85.5 kg",
+          "zh": "85.5 kg"
+        },
+        "url": "https://www.lionsbot.com/robots"
+      }
+    ],
+    "url": "https://www.lionsbot.com/robots"
+  },
+  {
+    "id": "lionsbot-r5",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "lionsbot",
+    "name": {
+      "en": "LionsBot R5",
+      "zh": "R5"
+    },
+    "maker": {
+      "en": "LionsBot",
+      "zh": "LionsBot"
+    },
+    "country": {
+      "en": "Singapore",
+      "zh": "新加坡"
+    },
+    "role": {
+      "en": "Automated floor scrubbing",
+      "zh": "自动洗地"
+    },
+    "body": {
+      "en": "Wheeled cleaning robot",
+      "zh": "轮式清洁机"
+    },
+    "year": 2026,
+    "serial": 94,
+    "specs": [
+      {
+        "label": {
+          "en": "Rated cleaning rate",
+          "zh": "标称清洁效率"
+        },
+        "value": {
+          "en": "1,300 m²/h",
+          "zh": "1,300 m²/h"
+        },
+        "url": "https://www.lionsbot.com/robots"
+      },
+      {
+        "label": {
+          "en": "Cleaning width",
+          "zh": "清洁宽度"
+        },
+        "value": {
+          "en": "520 mm",
+          "zh": "520 mm"
+        },
+        "url": "https://www.lionsbot.com/robots"
+      },
+      {
+        "label": {
+          "en": "Robot weight",
+          "zh": "机重"
+        },
+        "value": {
+          "en": "200 kg",
+          "zh": "200 kg"
+        },
+        "url": "https://www.lionsbot.com/robots"
+      }
+    ],
+    "url": "https://www.lionsbot.com/robots"
+  },
+  {
+    "id": "lionsbot-s3",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "lionsbot",
+    "name": {
+      "en": "LionsBot S3",
+      "zh": "S3"
+    },
+    "maker": {
+      "en": "LionsBot",
+      "zh": "LionsBot"
+    },
+    "country": {
+      "en": "Singapore",
+      "zh": "新加坡"
+    },
+    "role": {
+      "en": "Floor sweeping",
+      "zh": "地面清扫"
+    },
+    "body": {
+      "en": "Wheeled cleaning robot",
+      "zh": "轮式清洁机"
+    },
+    "year": 2026,
+    "serial": 98,
+    "specs": [
+      {
+        "label": {
+          "en": "Rated cleaning rate",
+          "zh": "标称清洁效率"
+        },
+        "value": {
+          "en": "Up to 2,300 m²/h",
+          "zh": "最高 2,300 m²/h"
+        },
+        "url": "https://www.lionsbot.com/robots"
+      },
+      {
+        "label": {
+          "en": "Cleaning width",
+          "zh": "清洁宽度"
+        },
+        "value": {
+          "en": "780 mm",
+          "zh": "780 mm"
+        },
+        "url": "https://www.lionsbot.com/robots"
+      },
+      {
+        "label": {
+          "en": "Robot weight",
+          "zh": "机重"
+        },
+        "value": {
+          "en": "80 kg",
+          "zh": "80 kg"
+        },
+        "url": "https://www.lionsbot.com/robots"
+      }
+    ],
+    "url": "https://www.lionsbot.com/robots"
+  },
+  {
+    "id": "addverb-dynamo-100",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "addverb",
+    "name": {
+      "en": "Addverb Dynamo 100",
+      "zh": "Dynamo 100"
+    },
+    "maker": {
+      "en": "Addverb",
+      "zh": "Addverb"
+    },
+    "country": {
+      "en": "India",
+      "zh": "印度"
+    },
+    "role": {
+      "en": "Material handling",
+      "zh": "物料搬运"
+    },
+    "body": {
+      "en": "Wheeled transport platform",
+      "zh": "轮式搬运平台"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Rated payload",
+          "zh": "额定载荷"
+        },
+        "value": {
+          "en": "100 kg",
+          "zh": "100 kg"
+        },
+        "url": "https://addverb.com/wp-content/uploads/2023/10/Dynamo-100-Datasheet.pdf"
+      },
+      {
+        "label": {
+          "en": "Robot weight",
+          "zh": "机重"
+        },
+        "value": {
+          "en": "70 kg",
+          "zh": "70 kg"
+        },
+        "url": "https://addverb.com/wp-content/uploads/2023/10/Dynamo-100-Datasheet.pdf"
+      },
+      {
+        "label": {
+          "en": "Top speed",
+          "zh": "最高速度"
+        },
+        "value": {
+          "en": "2 m/s unloaded, 1.5 m/s loaded",
+          "zh": "空载 2 m/s，载货 1.5 m/s"
+        },
+        "url": "https://addverb.com/wp-content/uploads/2023/10/Dynamo-100-Datasheet.pdf"
+      }
+    ],
+    "url": "https://addverb.com/wp-content/uploads/2023/10/Dynamo-100-Datasheet.pdf"
+  },
+  {
+    "id": "addverb-zippy-6",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "addverb",
+    "name": {
+      "en": "Addverb Zippy 6",
+      "zh": "Zippy 6"
+    },
+    "maker": {
+      "en": "Addverb",
+      "zh": "Addverb"
+    },
+    "country": {
+      "en": "India",
+      "zh": "印度"
+    },
+    "role": {
+      "en": "Parcel sorting",
+      "zh": "包裹分拣"
+    },
+    "body": {
+      "en": "Wheeled sorting robot",
+      "zh": "轮式分拣机"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Payload",
+          "zh": "载荷"
+        },
+        "value": {
+          "en": "6 kg",
+          "zh": "6 kg"
+        },
+        "url": "https://addverb.com/automated-warehouse-robots/sorting-robots/robotic-sorter/"
+      },
+      {
+        "label": {
+          "en": "Top speed",
+          "zh": "最高速度"
+        },
+        "value": {
+          "en": "2 m/s",
+          "zh": "2 m/s"
+        },
+        "url": "https://addverb.com/automated-warehouse-robots/sorting-robots/robotic-sorter/"
+      },
+      {
+        "label": {
+          "en": "Maximum runtime",
+          "zh": "最长运行时间"
+        },
+        "value": {
+          "en": "4 h",
+          "zh": "4 小时"
+        },
+        "url": "https://addverb.com/automated-warehouse-robots/sorting-robots/robotic-sorter/"
+      }
+    ],
+    "url": "https://addverb.com/automated-warehouse-robots/sorting-robots/robotic-sorter/"
+  },
+  {
+    "id": "addverb-zippy-10",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "addverb",
+    "name": {
+      "en": "Addverb Zippy 10",
+      "zh": "Zippy 10"
+    },
+    "maker": {
+      "en": "Addverb",
+      "zh": "Addverb"
+    },
+    "country": {
+      "en": "India",
+      "zh": "印度"
+    },
+    "role": {
+      "en": "Parcel sorting",
+      "zh": "包裹分拣"
+    },
+    "body": {
+      "en": "Wheeled sorting robot",
+      "zh": "轮式分拣机"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Initial fleet in France",
+          "zh": "法国项目首批机队"
+        },
+        "value": {
+          "en": "62",
+          "zh": "62 台"
+        },
+        "url": "https://addverb.com/us/blog/3pl-warehouse-management-peak-season-fulfillment/"
+      },
+      {
+        "label": {
+          "en": "Induction stations in France",
+          "zh": "法国项目上件站"
+        },
+        "value": {
+          "en": "4",
+          "zh": "4 处"
+        },
+        "url": "https://addverb.com/press-release/addverb-partnerships-mondial-relay/"
+      }
+    ],
+    "url": "https://addverb.com/press-release/addverb-partnerships-mondial-relay/"
+  },
+  {
+    "id": "milvus-robotics-seit1500s",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "milvus-robotics",
+    "name": {
+      "en": "Milvus Robotics SEIT1500S",
+      "zh": "SEIT1500S"
+    },
+    "maker": {
+      "en": "Milvus Robotics",
+      "zh": "Milvus Robotics"
+    },
+    "country": {
+      "en": "Türkiye",
+      "zh": "土耳其"
+    },
+    "role": {
+      "en": "Material handling",
+      "zh": "物料搬运"
+    },
+    "body": {
+      "en": "Wheeled transport platform",
+      "zh": "轮式搬运平台"
+    },
+    "year": 2021,
+    "serial": 32,
+    "specs": [
+      {
+        "label": {
+          "en": "Top speed",
+          "zh": "最高速度"
+        },
+        "value": {
+          "en": "1.5 m/s",
+          "zh": "1.5 m/s"
+        },
+        "url": "https://milvusrobotics.com/amrs/seit1500s"
+      },
+      {
+        "label": {
+          "en": "Rated runtime",
+          "zh": "标称运行时间"
+        },
+        "value": {
+          "en": "14 h",
+          "zh": "14 小时"
+        },
+        "url": "https://milvusrobotics.com/amrs/seit1500s"
+      }
+    ],
+    "url": "https://milvusrobotics.com/amrs/seit1500s"
+  },
+  {
+    "id": "milvus-robotics-seit-f1500s",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "milvus-robotics",
+    "name": {
+      "en": "Milvus Robotics SEIT F1500S",
+      "zh": "SEIT F1500S"
+    },
+    "maker": {
+      "en": "Milvus Robotics",
+      "zh": "Milvus Robotics"
+    },
+    "country": {
+      "en": "Türkiye",
+      "zh": "土耳其"
+    },
+    "role": {
+      "en": "Pallet stacking",
+      "zh": "托盘堆垛"
+    },
+    "body": {
+      "en": "Forklift or pallet truck",
+      "zh": "叉式搬运车"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Rated payload",
+          "zh": "额定载荷"
+        },
+        "value": {
+          "en": "1,500 kg",
+          "zh": "1,500 kg"
+        },
+        "url": "https://milvusrobotics.com/amrs/seit-f1500s"
+      },
+      {
+        "label": {
+          "en": "Top speed",
+          "zh": "最高速度"
+        },
+        "value": {
+          "en": "2 m/s",
+          "zh": "2 m/s"
+        },
+        "url": "https://milvusrobotics.com/amrs/seit-f1500s"
+      }
+    ],
+    "url": "https://milvusrobotics.com/amrs/seit-f1500s"
+  },
+  {
+    "id": "milvus-robotics-seit-f2000r",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "milvus-robotics",
+    "name": {
+      "en": "Milvus Robotics SEIT F2000R",
+      "zh": "SEIT F2000R"
+    },
+    "maker": {
+      "en": "Milvus Robotics",
+      "zh": "Milvus Robotics"
+    },
+    "country": {
+      "en": "Türkiye",
+      "zh": "土耳其"
+    },
+    "role": {
+      "en": "Truck loading and unloading",
+      "zh": "货车装卸"
+    },
+    "body": {
+      "en": "Forklift or pallet truck",
+      "zh": "叉式搬运车"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Rated payload",
+          "zh": "额定载荷"
+        },
+        "value": {
+          "en": "2,000 kg",
+          "zh": "2,000 kg"
+        },
+        "url": "https://milvusrobotics.com/amrs/seit-f2000r"
+      },
+      {
+        "label": {
+          "en": "Maximum lift height",
+          "zh": "最大举升高度"
+        },
+        "value": {
+          "en": "2,500 mm",
+          "zh": "2,500 mm"
+        },
+        "url": "https://milvusrobotics.com/amrs/seit-f2000r"
+      },
+      {
+        "label": {
+          "en": "Top speed",
+          "zh": "最高速度"
+        },
+        "value": {
+          "en": "2 m/s",
+          "zh": "2 m/s"
+        },
+        "url": "https://milvusrobotics.com/amrs/seit-f2000r"
+      }
+    ],
+    "url": "https://milvusrobotics.com/amrs/seit-f2000r"
+  },
+  {
+    "id": "milvus-robotics-seit300s",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "milvus-robotics",
+    "name": {
+      "en": "Milvus Robotics SEIT300S",
+      "zh": "SEIT300S"
+    },
+    "maker": {
+      "en": "Milvus Robotics",
+      "zh": "Milvus Robotics"
+    },
+    "country": {
+      "en": "Türkiye",
+      "zh": "土耳其"
+    },
+    "role": {
+      "en": "Material handling",
+      "zh": "物料搬运"
+    },
+    "body": {
+      "en": "Wheeled transport platform",
+      "zh": "轮式搬运平台"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Rated runtime",
+          "zh": "标称运行时间"
+        },
+        "value": {
+          "en": "9 h",
+          "zh": "9 小时"
+        },
+        "url": "https://milvusrobotics.com/amrs/seit300s"
+      },
+      {
+        "label": {
+          "en": "Top speed",
+          "zh": "最高速度"
+        },
+        "value": {
+          "en": "2 m/s",
+          "zh": "2 m/s"
+        },
+        "url": "https://milvusrobotics.com/amrs/seit300s"
+      }
+    ],
+    "url": "https://milvusrobotics.com/amrs/seit300s"
+  },
+  {
+    "id": "phenikaa-x-amr-pallet-mover",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "phenikaa-x",
+    "name": {
+      "en": "Phenikaa-X AMR Pallet Mover",
+      "zh": "AMR Pallet Mover"
+    },
+    "maker": {
+      "en": "Phenikaa-X",
+      "zh": "Phenikaa-X"
+    },
+    "country": {
+      "en": "Vietnam",
+      "zh": "越南"
+    },
+    "role": {
+      "en": "Pallet handling",
+      "zh": "托盘搬运"
+    },
+    "body": {
+      "en": "Forklift or pallet truck",
+      "zh": "叉式搬运车"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Maximum payload",
+          "zh": "最大载荷"
+        },
+        "value": {
+          "en": "1,000 kg",
+          "zh": "1,000 kg"
+        },
+        "url": "https://portal.phenikaa-x.com/first-samsung-electronics-factory-in-the-world-to-implement-pheikaa-xs-amr-pallet-mover-robot-solution/"
+      },
+      {
+        "label": {
+          "en": "Fleet interface",
+          "zh": "调度接口"
+        },
+        "value": {
+          "en": "VDA 5050",
+          "zh": "VDA 5050"
+        },
+        "url": "https://portal.phenikaa-x.com/first-samsung-electronics-factory-in-the-world-to-implement-pheikaa-xs-amr-pallet-mover-robot-solution/"
+      }
+    ],
+    "url": "https://portal.phenikaa-x.com/first-samsung-electronics-factory-in-the-world-to-implement-pheikaa-xs-amr-pallet-mover-robot-solution/"
+  },
+  {
+    "id": "otsaw-camello",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "otsaw",
+    "name": {
+      "en": "OTSAW Camello",
+      "zh": "Camello"
+    },
+    "maker": {
+      "en": "OTSAW",
+      "zh": "OTSAW"
+    },
+    "country": {
+      "en": "Singapore",
+      "zh": "新加坡"
+    },
+    "role": {
+      "en": "Last-mile delivery",
+      "zh": "末端配送"
+    },
+    "body": {
+      "en": "Wheeled delivery robot",
+      "zh": "轮式配送机"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Storage volume",
+          "zh": "储物舱容积"
+        },
+        "value": {
+          "en": "100 L",
+          "zh": "100 L"
+        },
+        "url": "https://otsaw.com/shaping-tomorrow-the-rise-of-service-robots/"
+      },
+      {
+        "label": {
+          "en": "Maximum payload",
+          "zh": "最大载荷"
+        },
+        "value": {
+          "en": "20 kg",
+          "zh": "20 kg"
+        },
+        "url": "https://otsaw.com/shaping-tomorrow-the-rise-of-service-robots/"
+      },
+      {
+        "label": {
+          "en": "Rated travel speed",
+          "zh": "标称行驶速度"
+        },
+        "value": {
+          "en": "5 km/h",
+          "zh": "5 km/h"
+        },
+        "url": "https://otsaw.com/shaping-tomorrow-the-rise-of-service-robots/"
+      }
+    ],
+    "url": "https://otsaw.com/shaping-tomorrow-the-rise-of-service-robots/"
+  },
+  {
+    "id": "temi-v3",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "temi",
+    "name": {
+      "en": "temi V3",
+      "zh": "temi V3"
+    },
+    "maker": {
+      "en": "temi",
+      "zh": "temi"
+    },
+    "country": {
+      "en": "Israel",
+      "zh": "以色列"
+    },
+    "role": {
+      "en": "Telepresence",
+      "zh": "远程交流"
+    },
+    "body": {
+      "en": "Wheeled service robot",
+      "zh": "轮式服务平台"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Height",
+          "zh": "高度"
+        },
+        "value": {
+          "en": "100 cm",
+          "zh": "100 cm"
+        },
+        "url": "https://www.robotemi.com/product/temi-sales-contact/"
+      },
+      {
+        "label": {
+          "en": "Robot weight",
+          "zh": "机重"
+        },
+        "value": {
+          "en": "12 kg",
+          "zh": "12 kg"
+        },
+        "url": "https://www.robotemi.com/product/temi-sales-contact/"
+      },
+      {
+        "label": {
+          "en": "Maximum runtime",
+          "zh": "最长运行时间"
+        },
+        "value": {
+          "en": "8 h",
+          "zh": "8 小时"
+        },
+        "url": "https://www.robotemi.com/product/temi-sales-contact/"
+      }
+    ],
+    "url": "https://www.robotemi.com/product/temi-sales-contact/"
+  },
+  {
+    "id": "automni-retratil",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "automni",
+    "name": {
+      "en": "Automni Empilhadeira Retrátil",
+      "zh": "AMR 前移式叉车"
+    },
+    "maker": {
+      "en": "Automni",
+      "zh": "Automni"
+    },
+    "country": {
+      "en": "Brazil",
+      "zh": "巴西"
+    },
+    "role": {
+      "en": "High-bay storage and retrieval",
+      "zh": "高位存取"
+    },
+    "body": {
+      "en": "Forklift or pallet truck",
+      "zh": "叉式搬运车"
+    },
+    "year": 2024,
+    "serial": 74,
+    "specs": [
+      {
+        "label": {
+          "en": "Maximum lift height",
+          "zh": "最大起升高度"
+        },
+        "value": {
+          "en": "10 m",
+          "zh": "10 m"
+        },
+        "url": "https://www.automni.com.br/produto/empilhadeira-retratil/"
+      },
+      {
+        "label": {
+          "en": "Top speed",
+          "zh": "最高速度"
+        },
+        "value": {
+          "en": "8 km/h",
+          "zh": "8 km/h"
+        },
+        "url": "https://www.automni.com.br/produto/empilhadeira-retratil/"
+      }
+    ],
+    "url": "https://www.automni.com.br/produto/empilhadeira-retratil/"
+  },
+  {
+    "id": "automni-simples",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "automni",
+    "name": {
+      "en": "Automni Transpaleteira Simples",
+      "zh": "AMR 托盘搬运车"
+    },
+    "maker": {
+      "en": "Automni",
+      "zh": "Automni"
+    },
+    "country": {
+      "en": "Brazil",
+      "zh": "巴西"
+    },
+    "role": {
+      "en": "Pallet handling",
+      "zh": "托盘搬运"
+    },
+    "body": {
+      "en": "Forklift or pallet truck",
+      "zh": "叉式搬运车"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Lifting capacity",
+          "zh": "起升能力"
+        },
+        "value": {
+          "en": "2 t",
+          "zh": "2 t"
+        },
+        "url": "https://www.automni.com.br/produto/transpaleteira-simples/"
+      },
+      {
+        "label": {
+          "en": "Maximum lift height",
+          "zh": "最大起升高度"
+        },
+        "value": {
+          "en": "125 mm",
+          "zh": "125 mm"
+        },
+        "url": "https://www.automni.com.br/produto/transpaleteira-simples/"
+      },
+      {
+        "label": {
+          "en": "Top speed",
+          "zh": "最高速度"
+        },
+        "value": {
+          "en": "8 km/h",
+          "zh": "8 km/h"
+        },
+        "url": "https://www.automni.com.br/produto/transpaleteira-simples/"
+      }
+    ],
+    "url": "https://www.automni.com.br/produto/transpaleteira-simples/"
+  },
+  {
+    "id": "automni-patolada",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "automni",
+    "name": {
+      "en": "Automni Empilhadeira Patolada",
+      "zh": "AMR 堆高叉车"
+    },
+    "maker": {
+      "en": "Automni",
+      "zh": "Automni"
+    },
+    "country": {
+      "en": "Brazil",
+      "zh": "巴西"
+    },
+    "role": {
+      "en": "Pallet handling",
+      "zh": "托盘搬运"
+    },
+    "body": {
+      "en": "Forklift or pallet truck",
+      "zh": "叉式搬运车"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Lifting capacity",
+          "zh": "起升能力"
+        },
+        "value": {
+          "en": "1.2–1.6 t",
+          "zh": "1.2–1.6 t"
+        },
+        "url": "https://www.automni.com.br/produto/empilhadeira-patolada/"
+      },
+      {
+        "label": {
+          "en": "Maximum lift height",
+          "zh": "最大起升高度"
+        },
+        "value": {
+          "en": "5,500 mm",
+          "zh": "5,500 mm"
+        },
+        "url": "https://www.automni.com.br/produto/empilhadeira-patolada/"
+      },
+      {
+        "label": {
+          "en": "Top speed",
+          "zh": "最高速度"
+        },
+        "value": {
+          "en": "8 km/h",
+          "zh": "8 km/h"
+        },
+        "url": "https://www.automni.com.br/produto/empilhadeira-patolada/"
+      }
+    ],
+    "url": "https://www.automni.com.br/produto/empilhadeira-patolada/"
+  },
+  {
+    "id": "prospr",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "robotics-plus",
+    "name": {
+      "en": "Robotics Plus Prospr",
+      "zh": "Prospr"
+    },
+    "maker": {
+      "en": "Robotics Plus",
+      "zh": "Robotics Plus"
+    },
+    "country": {
+      "en": "New Zealand",
+      "zh": "新西兰"
+    },
+    "role": {
+      "en": "Orchard spraying",
+      "zh": "果园喷洒"
+    },
+    "body": {
+      "en": "Wheeled agricultural robot",
+      "zh": "轮式农业机械"
+    },
+    "year": 2023,
+    "serial": 57,
+    "specs": [
+      {
+        "label": {
+          "en": "Drive power",
+          "zh": "驱动输出"
+        },
+        "value": {
+          "en": "Approx. 50 kW",
+          "zh": "约 50 kW"
+        },
+        "url": "https://yamaha-agriculture.com/products/prospr/"
+      },
+      {
+        "label": {
+          "en": "Unladen weight",
+          "zh": "无载荷重量"
+        },
+        "value": {
+          "en": "2,000 kg",
+          "zh": "2,000 kg"
+        },
+        "url": "https://yamaha-agriculture.com/products/prospr/"
+      }
+    ],
+    "url": "https://yamaha-agriculture.com/products/prospr/"
+  },
+  {
+    "id": "swarmbot",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "swarmfarm",
+    "name": {
+      "en": "SwarmFarm SwarmBot",
+      "zh": "SwarmBot"
+    },
+    "maker": {
+      "en": "SwarmFarm Robotics",
+      "zh": "SwarmFarm"
+    },
+    "country": {
+      "en": "Australia",
+      "zh": "澳大利亚"
+    },
+    "role": {
+      "en": "Field work",
+      "zh": "农业作业"
+    },
+    "body": {
+      "en": "Wheeled agricultural robot",
+      "zh": "轮式农业机械"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Curb weight",
+          "zh": "整备质量"
+        },
+        "value": {
+          "en": "2,500 kg",
+          "zh": "2,500 kg"
+        },
+        "url": "https://www.swarmfarm.com/solutions/swarmbot"
+      },
+      {
+        "label": {
+          "en": "Track width",
+          "zh": "轮距"
+        },
+        "value": {
+          "en": "1.7–4 m",
+          "zh": "1.7–4 m"
+        },
+        "url": "https://www.swarmfarm.com/solutions/swarmbot"
+      },
+      {
+        "label": {
+          "en": "Ground clearance",
+          "zh": "离地间隙"
+        },
+        "value": {
+          "en": "0.7–1.4 m",
+          "zh": "0.7–1.4 m"
+        },
+        "url": "https://www.swarmfarm.com/solutions/swarmbot"
+      }
+    ],
+    "url": "https://www.swarmfarm.com/solutions/swarmbot"
+  },
+  {
+    "id": "csir-voyager",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "csir",
+    "name": {
+      "en": "CSIR Voyager",
+      "zh": "Voyager"
+    },
+    "maker": {
+      "en": "Council for Scientific and Industrial Research",
+      "zh": "南非科学与工业研究理事会"
+    },
+    "country": {
+      "en": "South Africa",
+      "zh": "南非"
+    },
+    "role": {
+      "en": "Navigation research",
+      "zh": "导航研究"
+    },
+    "body": {
+      "en": "Wheeled research platform",
+      "zh": "轮式研究平台"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Main sensors",
+          "zh": "主要传感器"
+        },
+        "value": {
+          "en": "3D lidar",
+          "zh": "三维激光雷达"
+        },
+        "url": "https://www.csir.co.za/what-we-do/manufacturing/robotics-and-smart-manufacturing"
+      },
+      {
+        "label": {
+          "en": "Unladen weight",
+          "zh": "无载荷重量"
+        },
+        "value": {
+          "en": "33 kg",
+          "zh": "33 kg"
+        },
+        "url": "https://researchspace.csir.co.za/server/api/core/bitstreams/29c00a13-9772-41c4-b780-bd1a5a0ea56f/content"
+      },
+      {
+        "label": {
+          "en": "Tested payload",
+          "zh": "实测负载"
+        },
+        "value": {
+          "en": "At least 18 kg",
+          "zh": "至少 18 kg"
+        },
+        "url": "https://researchspace.csir.co.za/server/api/core/bitstreams/29c00a13-9772-41c4-b780-bd1a5a0ea56f/content"
+      }
+    ],
+    "url": "https://www.csir.co.za/what-we-do/manufacturing/robotics-and-smart-manufacturing"
+  },
+  {
+    "id": "uniccon-omeife",
+    "type": "humanoid",
+    "forms": [
+      "humanoid"
+    ],
+    "makerId": "uniccon",
+    "name": {
+      "en": "UNICCON Omeife",
+      "zh": "Omeife"
+    },
+    "maker": {
+      "en": "UNICCON Group",
+      "zh": "UNICCON Group"
+    },
+    "country": {
+      "en": "Nigeria",
+      "zh": "尼日利亚"
+    },
+    "role": {
+      "en": "Multilingual conversation",
+      "zh": "多语对话"
+    },
+    "body": {
+      "en": "Humanoid",
+      "zh": "人形"
+    },
+    "year": 2022,
+    "serial": 42,
+    "specs": [
+      {
+        "label": {
+          "en": "Interaction",
+          "zh": "交互方式"
+        },
+        "value": {
+          "en": "Voice conversation",
+          "zh": "语音对话"
+        },
+        "url": "https://uniccongroup.com/"
+      },
+      {
+        "label": {
+          "en": "Example languages",
+          "zh": "披露的语言示例"
+        },
+        "value": {
+          "en": "English, Yoruba, Hausa, Igbo and others",
+          "zh": "英语、约鲁巴语、豪萨语、伊博语等"
+        },
+        "url": "https://fulokoja.edu.ng/news-page.php?a=ful-alumnus-among-the-team-that-developed-omeife-africas-first-humanoid-robot&i=659"
+      }
+    ],
+    "url": "https://uniccongroup.com/"
+  },
+  {
+    "id": "pucp-qhali",
+    "type": "humanoid",
+    "forms": [
+      "humanoid",
+      "wheeled"
+    ],
+    "makerId": "pucp",
+    "name": {
+      "en": "PUCP Qhali",
+      "zh": "Qhali"
+    },
+    "maker": {
+      "en": "Pontifical Catholic University of Peru",
+      "zh": "秘鲁天主教大学"
+    },
+    "country": {
+      "en": "Peru",
+      "zh": "秘鲁"
+    },
+    "role": {
+      "en": "Remote communication",
+      "zh": "远程沟通"
+    },
+    "body": {
+      "en": "Wheeled humanoid",
+      "zh": "轮式人形"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Perception",
+          "zh": "感知"
+        },
+        "value": {
+          "en": "Lidar, depth camera and ultrasound",
+          "zh": "激光雷达、深度相机、超声波"
+        },
+        "url": "https://investigacion.pucp.edu.pe/noticias-y-eventos/a-traves-de-qhali-una-robot-para-atender-pacientes-en-aislamiento/"
+      },
+      {
+        "label": {
+          "en": "Communication",
+          "zh": "沟通方式"
+        },
+        "value": {
+          "en": "Voice and video calls",
+          "zh": "语音、视频通话"
+        },
+        "url": "https://investigacion.pucp.edu.pe/noticias-y-eventos/a-traves-de-qhali-una-robot-para-atender-pacientes-en-aislamiento/"
+      }
+    ],
+    "url": "https://fabricum.pucp.edu.pe/vinculate/innovaciones/qhali-robot-para-atender-pacientes-en-aislamiento/"
+  },
+  {
+    "id": "geekplus-p800r",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "geekplus",
+    "name": {
+      "en": "Geek+ P800R",
+      "zh": "P800R"
+    },
+    "maker": {
+      "en": "Geek+",
+      "zh": "极智嘉"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Shelf transport",
+      "zh": "货架搬运"
+    },
+    "body": {
+      "en": "Wheeled transport platform",
+      "zh": "轮式搬运平台"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Maximum payload in manual",
+          "zh": "手册最大载荷"
+        },
+        "value": {
+          "en": "1,000 kg",
+          "zh": "1,000 kg"
+        },
+        "url": "https://www.geekplus.com/hubfs/Picking%20Flyer_Jul22.pdf"
+      },
+      {
+        "label": {
+          "en": "Robot weight",
+          "zh": "机重"
+        },
+        "value": {
+          "en": "162 kg",
+          "zh": "162 kg"
+        },
+        "url": "https://www.geekplus.com/hubfs/Picking%20Flyer_Jul22.pdf"
+      },
+      {
+        "label": {
+          "en": "Maximum lift height",
+          "zh": "最大举升高度"
+        },
+        "value": {
+          "en": "60 mm",
+          "zh": "60 mm"
+        },
+        "url": "https://www.geekplus.com/hubfs/Picking%20Flyer_Jul22.pdf"
+      }
+    ],
+    "url": "https://www.geekplus.com/hubfs/Picking%20Flyer_Jul22.pdf"
+  },
+  {
+    "id": "geekplus-p1200r",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "geekplus",
+    "name": {
+      "en": "Geek+ P1200R",
+      "zh": "P1200R"
+    },
+    "maker": {
+      "en": "Geek+",
+      "zh": "极智嘉"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Shelf transport",
+      "zh": "货架搬运"
+    },
+    "body": {
+      "en": "Wheeled transport platform",
+      "zh": "轮式搬运平台"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Maximum payload in manual",
+          "zh": "手册最大载荷"
+        },
+        "value": {
+          "en": "1,200 kg",
+          "zh": "1,200 kg"
+        },
+        "url": "https://www.geekplus.com/hubfs/Picking%20Flyer_Jul22.pdf"
+      },
+      {
+        "label": {
+          "en": "Maximum lift height",
+          "zh": "最大举升高度"
+        },
+        "value": {
+          "en": "60 mm",
+          "zh": "60 mm"
+        },
+        "url": "https://www.geekplus.com/hubfs/Picking%20Flyer_Jul22.pdf"
+      }
+    ],
+    "url": "https://www.geekplus.com/hubfs/Picking%20Flyer_Jul22.pdf"
+  },
+  {
+    "id": "hai-robotics-a42t",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "hai-robotics",
+    "name": {
+      "en": "Hai Robotics HaiPick A42T",
+      "zh": "HaiPick A42T"
+    },
+    "maker": {
+      "en": "Hai Robotics",
+      "zh": "海柔创新"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "High-bay tote retrieval",
+      "zh": "高位取箱"
+    },
+    "body": {
+      "en": "Tote retrieval robot with lift",
+      "zh": "升降取箱平台"
+    },
+    "year": 2020,
+    "serial": 26,
+    "specs": [
+      {
+        "label": {
+          "en": "Maximum tote retrieval height",
+          "zh": "最高取箱高度"
+        },
+        "value": {
+          "en": "12 m",
+          "zh": "12 m"
+        },
+        "url": "https://www.hairobotics.com/robots/haipick-a42t"
+      },
+      {
+        "label": {
+          "en": "Payload per tote at height",
+          "zh": "高位单箱载荷"
+        },
+        "value": {
+          "en": "30 kg",
+          "zh": "30 kg"
+        },
+        "url": "https://www.hairobotics.com/robots/haipick-a42t"
+      },
+      {
+        "label": {
+          "en": "Maximum simultaneous capacity",
+          "zh": "最多同时携带"
+        },
+        "value": {
+          "en": "9 totes",
+          "zh": "9 箱"
+        },
+        "url": "https://www.hairobotics.com/robots/haipick-a42t"
+      }
+    ],
+    "url": "https://www.hairobotics.com/robots/haipick-a42t"
+  },
+  {
+    "id": "hai-robotics-a42d",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "hai-robotics",
+    "name": {
+      "en": "Hai Robotics HaiPick A42D",
+      "zh": "HaiPick A42D"
+    },
+    "maker": {
+      "en": "Hai Robotics",
+      "zh": "海柔创新"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Bin storage and retrieval",
+      "zh": "货箱存取"
+    },
+    "body": {
+      "en": "Tote retrieval robot with lift",
+      "zh": "升降取箱平台"
+    },
+    "year": 2020,
+    "serial": 28,
+    "specs": [
+      {
+        "label": {
+          "en": "Rack layout",
+          "zh": "货架布置"
+        },
+        "value": {
+          "en": "Double-deep",
+          "zh": "双深位"
+        },
+        "url": "https://www.hairobotics.com/news/double-deep-acr"
+      },
+      {
+        "label": {
+          "en": "Software",
+          "zh": "配套软件"
+        },
+        "value": {
+          "en": "HaiQ",
+          "zh": "HaiQ"
+        },
+        "url": "https://www.hairobotics.com/news/double-deep-acr"
+      }
+    ],
+    "url": "https://www.hairobotics.com/news/double-deep-acr"
+  },
+  {
+    "id": "hikrobot-q7-1000e",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "hikrobot",
+    "name": {
+      "en": "Hikrobot Q7-1000E",
+      "zh": "Q7-1000E"
+    },
+    "maker": {
+      "en": "Hikrobot",
+      "zh": "海康机器人"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Under-rack lifting",
+      "zh": "潜伏举升"
+    },
+    "body": {
+      "en": "Wheeled transport platform",
+      "zh": "轮式搬运平台"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Rated payload",
+          "zh": "额定负载"
+        },
+        "value": {
+          "en": "1,000 kg",
+          "zh": "1,000 kg"
+        },
+        "url": "https://wiki-lmr.rms.hikrobotics.com/AMR/LMR/Q7/Q7-1000E/Quick-Start/Q7-1000E-parameters"
+      },
+      {
+        "label": {
+          "en": "Unladen weight",
+          "zh": "自重"
+        },
+        "value": {
+          "en": "167 kg",
+          "zh": "167 kg"
+        },
+        "url": "https://wiki-lmr.rms.hikrobotics.com/AMR/LMR/Q7/Q7-1000E/Quick-Start/Q7-1000E-parameters"
+      },
+      {
+        "label": {
+          "en": "Lift height",
+          "zh": "举升高度"
+        },
+        "value": {
+          "en": "60 mm",
+          "zh": "60 mm"
+        },
+        "url": "https://wiki-lmr.rms.hikrobotics.com/AMR/LMR/Q7/Q7-1000E/Quick-Start/Q7-1000E-parameters"
+      }
+    ],
+    "url": "https://wiki-lmr.rms.hikrobotics.com/AMR/LMR/Q7/Q7-1000E/Quick-Start/Q7-1000E-parameters"
+  },
+  {
+    "id": "youibot-l300",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "youibot",
+    "name": {
+      "en": "Youibot L300",
+      "zh": "L300"
+    },
+    "maker": {
+      "en": "Youibot",
+      "zh": "优艾智合"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Material handling",
+      "zh": "物料搬运"
+    },
+    "body": {
+      "en": "Wheeled transport platform",
+      "zh": "轮式搬运平台"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Maximum payload",
+          "zh": "最大载荷"
+        },
+        "value": {
+          "en": "300 kg",
+          "zh": "300 kg"
+        },
+        "url": "https://en.youibot.com/uploads/file/L300.pdf"
+      },
+      {
+        "label": {
+          "en": "Robot weight",
+          "zh": "机重"
+        },
+        "value": {
+          "en": "180 kg",
+          "zh": "180 kg"
+        },
+        "url": "https://en.youibot.com/uploads/file/L300.pdf"
+      },
+      {
+        "label": {
+          "en": "Maximum lift height",
+          "zh": "最大举升高度"
+        },
+        "value": {
+          "en": "60 mm",
+          "zh": "60 mm"
+        },
+        "url": "https://en.youibot.com/uploads/file/L300.pdf"
+      }
+    ],
+    "url": "https://en.youibot.com/uploads/file/L300.pdf"
+  },
+  {
+    "id": "quicktron-m100",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "quicktron",
+    "name": {
+      "en": "Quicktron Robotics M100",
+      "zh": "M100"
+    },
+    "maker": {
+      "en": "Quicktron Robotics",
+      "zh": "快仓"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Under-rack lifting",
+      "zh": "潜伏举升"
+    },
+    "body": {
+      "en": "Wheeled transport platform",
+      "zh": "轮式搬运平台"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Rated payload",
+          "zh": "额定载荷"
+        },
+        "value": {
+          "en": "1,000 kg",
+          "zh": "1,000 kg"
+        },
+        "url": "https://www.quicktron.com/products/m-series"
+      },
+      {
+        "label": {
+          "en": "Lift height",
+          "zh": "举升高度"
+        },
+        "value": {
+          "en": "60 mm",
+          "zh": "60 mm"
+        },
+        "url": "https://www.quicktron.com/products/m-series"
+      },
+      {
+        "label": {
+          "en": "Rated runtime",
+          "zh": "标称续航"
+        },
+        "value": {
+          "en": "7.5 h",
+          "zh": "7.5 小时"
+        },
+        "url": "https://www.quicktron.com/products/m-series"
+      }
+    ],
+    "url": "https://www.quicktron.com/products/m-series"
+  },
+  {
+    "id": "quicktron-m150",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "quicktron",
+    "name": {
+      "en": "Quicktron Robotics M150",
+      "zh": "M150"
+    },
+    "maker": {
+      "en": "Quicktron Robotics",
+      "zh": "快仓"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Under-rack lifting",
+      "zh": "潜伏举升"
+    },
+    "body": {
+      "en": "Wheeled transport platform",
+      "zh": "轮式搬运平台"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Rated payload",
+          "zh": "额定载荷"
+        },
+        "value": {
+          "en": "1,500 kg",
+          "zh": "1,500 kg"
+        },
+        "url": "https://www.quicktron.com/products/m-series"
+      },
+      {
+        "label": {
+          "en": "Lift height",
+          "zh": "举升高度"
+        },
+        "value": {
+          "en": "60 mm",
+          "zh": "60 mm"
+        },
+        "url": "https://www.quicktron.com/products/m-series"
+      },
+      {
+        "label": {
+          "en": "Rated runtime",
+          "zh": "标称续航"
+        },
+        "value": {
+          "en": "7.5 h",
+          "zh": "7.5 小时"
+        },
+        "url": "https://www.quicktron.com/products/m-series"
+      }
+    ],
+    "url": "https://www.quicktron.com/products/m-series"
+  },
+  {
+    "id": "pudu-bellabot-pro",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "pudu",
+    "name": {
+      "en": "Pudu Robotics BellaBot Pro",
+      "zh": "BellaBot Pro"
+    },
+    "maker": {
+      "en": "Pudu Robotics",
+      "zh": "普渡科技"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Food delivery",
+      "zh": "餐饮配送"
+    },
+    "body": {
+      "en": "Wheeled delivery robot",
+      "zh": "轮式配送机"
+    },
+    "year": 2024,
+    "serial": 67,
+    "specs": [
+      {
+        "label": {
+          "en": "Maximum payload",
+          "zh": "最大载荷"
+        },
+        "value": {
+          "en": "40 kg",
+          "zh": "40 kg"
+        },
+        "url": "https://www.pudurobotics.com/en/products/bellabotpro"
+      },
+      {
+        "label": {
+          "en": "Payload per shelf",
+          "zh": "单层载荷"
+        },
+        "value": {
+          "en": "10 kg",
+          "zh": "10 kg"
+        },
+        "url": "https://www.pudurobotics.com/en/products/bellabotpro"
+      },
+      {
+        "label": {
+          "en": "Unloaded runtime",
+          "zh": "空载续航"
+        },
+        "value": {
+          "en": "11 h",
+          "zh": "11 小时"
+        },
+        "url": "https://www.pudurobotics.com/en/products/bellabotpro"
+      }
+    ],
+    "url": "https://www.pudurobotics.com/en/products/bellabotpro"
+  },
+  {
+    "id": "pudu-bellabot",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "pudu",
+    "name": {
+      "en": "Pudu Robotics BellaBot",
+      "zh": "BellaBot"
+    },
+    "maker": {
+      "en": "Pudu Robotics",
+      "zh": "普渡科技"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Food delivery",
+      "zh": "餐饮配送"
+    },
+    "body": {
+      "en": "Wheeled delivery robot",
+      "zh": "轮式配送机"
+    },
+    "year": 2019,
+    "serial": 24,
+    "specs": [
+      {
+        "label": {
+          "en": "Maximum payload",
+          "zh": "最大载荷"
+        },
+        "value": {
+          "en": "40 kg",
+          "zh": "40 kg"
+        },
+        "url": "https://www.pudurobotics.com/en/products/bellabotpro"
+      },
+      {
+        "label": {
+          "en": "Payload per shelf",
+          "zh": "单层载荷"
+        },
+        "value": {
+          "en": "10 kg",
+          "zh": "10 kg"
+        },
+        "url": "https://www.pudurobotics.com/en/products/bellabotpro"
+      },
+      {
+        "label": {
+          "en": "Unloaded runtime",
+          "zh": "空载续航"
+        },
+        "value": {
+          "en": "13 h",
+          "zh": "13 小时"
+        },
+        "url": "https://www.pudurobotics.com/en/products/bellabotpro"
+      }
+    ],
+    "url": "https://www.pudurobotics.com/en/products/bellabot"
+  },
+  {
+    "id": "keenon-t9",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "keenon",
+    "name": {
+      "en": "KEENON Robotics DINERBOT T9",
+      "zh": "DINERBOT T9"
+    },
+    "maker": {
+      "en": "KEENON Robotics",
+      "zh": "擎朗智能"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Food delivery",
+      "zh": "餐饮配送"
+    },
+    "body": {
+      "en": "Wheeled delivery robot",
+      "zh": "轮式配送机"
+    },
+    "year": 2023,
+    "serial": 61,
+    "specs": [
+      {
+        "label": {
+          "en": "Body weight",
+          "zh": "机身重量"
+        },
+        "value": {
+          "en": "63 kg",
+          "zh": "63 kg"
+        },
+        "url": "https://www.keenon.com/en/product/T9"
+      },
+      {
+        "label": {
+          "en": "Maximum payload",
+          "zh": "最大载荷"
+        },
+        "value": {
+          "en": "40 kg",
+          "zh": "40 kg"
+        },
+        "url": "https://www.keenon.com/en/product/T9"
+      },
+      {
+        "label": {
+          "en": "Payload per shelf",
+          "zh": "单层载荷"
+        },
+        "value": {
+          "en": "10 kg",
+          "zh": "10 kg"
+        },
+        "url": "https://www.keenon.com/en/product/T9"
+      }
+    ],
+    "url": "https://www.keenon.com/en/product/T9"
+  },
+  {
+    "id": "keenon-t10",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "keenon",
+    "name": {
+      "en": "KEENON Robotics DINERBOT T10",
+      "zh": "DINERBOT T10"
+    },
+    "maker": {
+      "en": "KEENON Robotics",
+      "zh": "擎朗智能"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Food delivery",
+      "zh": "餐饮配送"
+    },
+    "body": {
+      "en": "Wheeled delivery robot",
+      "zh": "轮式配送机"
+    },
+    "year": 2023,
+    "serial": 60,
+    "specs": [
+      {
+        "label": {
+          "en": "Body weight",
+          "zh": "机身重量"
+        },
+        "value": {
+          "en": "58 kg",
+          "zh": "58 kg"
+        },
+        "url": "https://www.keenon.com/en/product/T10"
+      },
+      {
+        "label": {
+          "en": "Maximum payload",
+          "zh": "最大载荷"
+        },
+        "value": {
+          "en": "40 kg",
+          "zh": "40 kg"
+        },
+        "url": "https://www.keenon.com/en/product/T10"
+      },
+      {
+        "label": {
+          "en": "Minimum passage width",
+          "zh": "最小通行宽度"
+        },
+        "value": {
+          "en": "59 cm",
+          "zh": "59 cm"
+        },
+        "url": "https://www.keenon.com/en/product/T10"
+      }
+    ],
+    "url": "https://www.keenon.com/en/product/T10"
+  },
+  {
+    "id": "keenon-w3",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "keenon",
+    "name": {
+      "en": "KEENON Robotics BUTLERBOT W3",
+      "zh": "BUTLERBOT W3"
+    },
+    "maker": {
+      "en": "KEENON Robotics",
+      "zh": "擎朗智能"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Hotel delivery",
+      "zh": "酒店配送"
+    },
+    "body": {
+      "en": "Wheeled delivery robot",
+      "zh": "轮式配送机"
+    },
+    "year": 2021,
+    "serial": 35,
+    "specs": [
+      {
+        "label": {
+          "en": "Body weight",
+          "zh": "机身重量"
+        },
+        "value": {
+          "en": "48 kg",
+          "zh": "48 kg"
+        },
+        "url": "https://www.keenon.com/en/product/W3"
+      },
+      {
+        "label": {
+          "en": "Maximum payload",
+          "zh": "最大载荷"
+        },
+        "value": {
+          "en": "20 kg",
+          "zh": "20 kg"
+        },
+        "url": "https://www.keenon.com/en/product/W3"
+      },
+      {
+        "label": {
+          "en": "Separate compartments",
+          "zh": "独立舱位"
+        },
+        "value": {
+          "en": "Up to 4",
+          "zh": "最多 4 个"
+        },
+        "url": "https://www.keenon.com/en/product/W3"
+      }
+    ],
+    "url": "https://www.keenon.com/en/product/W3"
+  },
+  {
+    "id": "gausium-phantas",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "gausium",
+    "name": {
+      "en": "Gausium Phantas",
+      "zh": "Phantas"
+    },
+    "maker": {
+      "en": "Gausium",
+      "zh": "高仙机器人"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Commercial cleaning",
+      "zh": "商用清洁"
+    },
+    "body": {
+      "en": "Wheeled cleaning robot",
+      "zh": "轮式清洁机"
+    },
+    "year": 2022,
+    "serial": 43,
+    "specs": [
+      {
+        "label": {
+          "en": "Cleaning modes",
+          "zh": "清洁模式"
+        },
+        "value": {
+          "en": "4",
+          "zh": "4 种"
+        },
+        "url": "https://gausium.com/products/phantas/"
+      },
+      {
+        "label": {
+          "en": "Operation",
+          "zh": "操作方式"
+        },
+        "value": {
+          "en": "Manual and automatic",
+          "zh": "手动与自动"
+        },
+        "url": "https://gausium.com/products/phantas/"
+      }
+    ],
+    "url": "https://gausium.com/products/phantas/"
+  },
+  {
+    "id": "gausium-scrubber-50",
+    "type": "wheeled",
+    "forms": [
+      "wheeled"
+    ],
+    "makerId": "gausium",
+    "name": {
+      "en": "Gausium Scrubber 50",
+      "zh": "Scrubber 50"
+    },
+    "maker": {
+      "en": "Gausium",
+      "zh": "高仙机器人"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Automated floor scrubbing",
+      "zh": "自动洗地"
+    },
+    "body": {
+      "en": "Wheeled cleaning robot",
+      "zh": "轮式清洁机"
+    },
+    "year": null,
+    "serial": null,
+    "specs": [
+      {
+        "label": {
+          "en": "Peak cleaning rate",
+          "zh": "最高清洁效率"
+        },
+        "value": {
+          "en": "1,490 m²/h",
+          "zh": "1,490 m²/h"
+        },
+        "url": "https://gausium.com/products/scrubber50/"
+      },
+      {
+        "label": {
+          "en": "Battery chemistry",
+          "zh": "电池类型"
+        },
+        "value": {
+          "en": "Lithium iron phosphate",
+          "zh": "磷酸铁锂"
+        },
+        "url": "https://gausium.com/products/scrubber50/"
+      },
+      {
+        "label": {
+          "en": "Rated cycle life",
+          "zh": "标称循环寿命"
+        },
+        "value": {
+          "en": "2,000 cycles",
+          "zh": "2,000 次"
+        },
+        "url": "https://gausium.com/products/scrubber50/"
+      }
+    ],
+    "url": "https://gausium.com/products/scrubber50/"
+  },
+  {
+    "id": "x-square-quanta-x2",
+    "type": "wheeled",
+    "forms": [
+      "humanoid",
+      "wheeled"
+    ],
+    "makerId": "x-square",
+    "name": {
+      "en": "Quanta X2",
+      "zh": "量子 2 号"
+    },
+    "maker": {
+      "en": "X Square Robot",
+      "zh": "自变量机器人"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "role": {
+      "en": "Dual-arm manipulation",
+      "zh": "双臂操作"
+    },
+    "body": {
+      "en": "Wheeled humanoid",
+      "zh": "轮式人形"
+    },
+    "year": 2025,
+    "serial": 84,
+    "specs": [
+      {
+        "label": {
+          "en": "Robot height",
+          "zh": "机体高度"
+        },
+        "value": {
+          "en": "164 cm",
+          "zh": "164 cm"
+        },
+        "url": "https://x2robot.com/en/product/quantum2"
+      },
+      {
+        "label": {
+          "en": "Combined arm payload",
+          "zh": "双臂负载"
+        },
+        "value": {
+          "en": "Up to 12 kg",
+          "zh": "最大 12 kg"
+        },
+        "url": "https://x2robot.com/en/product/quantum2"
+      },
+      {
+        "label": {
+          "en": "Arm reach",
+          "zh": "手臂可达距离"
+        },
+        "value": {
+          "en": "765 mm",
+          "zh": "765 mm"
+        },
+        "url": "https://x2robot.com/en/product/quantum2"
+      }
+    ],
+    "url": "https://x2robot.com/en/product/quantum2"
+  }
+]

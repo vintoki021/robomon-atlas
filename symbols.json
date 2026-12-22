@@ -1,0 +1,351 @@
+{
+  "makers": {
+    "unitree": {
+      "color": "#75e4ff",
+      "ink": "#005ec4",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M2 6H10L14 23 20 27 26 23 30 6H38L33 28 20 36 7 28Z M16 3H24V17L20 22 16 17Z\"/></svg>"
+    },
+    "boston-dynamics": {
+      "color": "#ffb44f",
+      "ink": "#bb400f",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M10 5H29L38 13 31 20 35 26 26 35H2L8 28H23L26 25 24 23H15L20 17H24L28 13 25 11H15L7 24H1Z\"/></svg>"
+    },
+    "figure": {
+      "color": "#d8bcff",
+      "ink": "#7047bc",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M5 4H21V11H13V17H25L20 24H13V32L5 37Z M25 9A6 6 0 1 0 37 9A6 6 0 1 0 25 9Z\"/></svg>"
+    },
+    "agility": {
+      "color": "#86e9b5",
+      "ink": "#257452",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M2 33 17 4H24L38 33H29L20 14 11 33ZM16 33 20 23 25 33Z\"/></svg>"
+    },
+    "hello-robot": {
+      "color": "#ffdd79",
+      "ink": "#925211",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M4 7H11V17H29V7H36V33H29V24H11V33H4Z M17 5H23V13H17Z\"/></svg>"
+    },
+    "agibot": {
+      "color": "#ff8c85",
+      "ink": "#ae3245",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M1 33 16 4H24L9 33Z M23 15 27 7 39 33H31Z M14 28 20 19 26 28 20 36Z\"/></svg>"
+    },
+    "ubtech": {
+      "color": "#74cbff",
+      "ink": "#1869b3",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M4 5H11V24L15 28H25L29 24V5H36V27L28 35H12L4 27Z M16 4H24V11H16Z M16 15H24V23H16Z\"/></svg>"
+    },
+    "fourier": {
+      "color": "#ffb8af",
+      "ink": "#ad465d",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M2 21H8L13 6H19L23 24 26 14H32L35 21H39V27H31L29 22 25 35H19L15 17 12 27H2Z\"/></svg>"
+    },
+    "limx": {
+      "color": "#cbadfb",
+      "ink": "#6335a5",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M4 5H12V27H23L18 34H4Z M15 7H23L26 13 30 7H38L30 20 38 34H30L23 21H15L20 15Z\"/></svg>"
+    },
+    "galbot": {
+      "color": "#91f2e8",
+      "ink": "#0a6e7e",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M3 18 15 5H34L28 12H18L10 21 17 28H25L28 23H18L23 17H38L29 35H13L3 25Z\"/></svg>"
+    },
+    "deep-robotics": {
+      "color": "#97dd8f",
+      "ink": "#3d7130",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M3 9 12 5H22L24 14 17 25 15 14 7 19Z M27 7 37 15 30 32 20 35 27 24 31 16Z M5 23 12 18 16 34 8 31Z\"/></svg>"
+    },
+    "dobot": {
+      "color": "#ffe585",
+      "ink": "#806918",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M4 5H23L37 16V24L23 35H4L12 28H21L29 22V18L21 12H12Z M4 16H19V24H4Z\"/></svg>"
+    },
+    "robotera": {
+      "color": "#ffac86",
+      "ink": "#ae4127",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M4 6H24L35 15V23L26 27 34 34H24L16 25 28 19 22 13H4Z M4 17H19L4 34Z M12 31 15 29 19 34H9Z\"/></svg>"
+    },
+    "apptronik": {
+      "color": "#ff937e",
+      "ink": "#a33734",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M3 25 15 5H24L12 25H21L28 12 38 35H30L27 27 23 33H3Z\"/></svg>"
+    },
+    "1x": {
+      "color": "#aed9fa",
+      "ink": "#335d96",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M5 10 17 4V35H10V15L5 17Z M21 10H27L30 16 34 10H40L33 22 40 34H33L30 28 27 34H20L27 22Z\"/></svg>"
+    },
+    "sanctuary-ai": {
+      "color": "#bfa9ff",
+      "ink": "#6648bd",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M5 10 20 3 35 10V18L29 15V14L20 10 10 14 35 24 34 29 20 37 5 29V21L11 24V25L20 30 29 26 5 17Z\"/></svg>"
+    },
+    "tesla": {
+      "color": "#ff878c",
+      "ink": "#a82434",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M3 11 11 5H29L37 11H24L20 36 16 11Z M4 15H12L13 23Z M36 15H28L27 23Z\"/></svg>"
+    },
+    "locus-robotics": {
+      "color": "#b9b9ff",
+      "ink": "#4c4fa8",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M20 3A16 16 0 0 1 23 35V28A9 9 0 1 0 12 23L7 28A16 16 0 0 1 20 3Z M3 37 18 15 24 19 12 37Z\"/></svg>"
+    },
+    "diligent-robotics": {
+      "color": "#9cebec",
+      "ink": "#08747b",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M15 3H25V11H34V22H24V31L20 37 15 31V22H5V11H15Z M17 13V20H22L25 17 22 13Z\"/></svg>"
+    },
+    "vecna-robotics": {
+      "color": "#89bcff",
+      "ink": "#264e93",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M2 5H10L20 24 30 5H38L24 35H16Z M15 5H25L20 16Z\"/></svg>"
+    },
+    "rockwell-automation": {
+      "color": "#ff8c6e",
+      "ink": "#ab3628",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M5 10 14 4H28L35 11V19L28 24 36 35H27L14 18H25L28 15 25 11H15L12 14V29L5 35Z\"/></svg>"
+    },
+    "clearpath-robotics": {
+      "color": "#f8da76",
+      "ink": "#7c610f",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M3 14 20 3 37 14 35 23 20 12 5 23Z M5 28 20 17 35 28 31 35 20 27 9 35Z\"/></svg>"
+    },
+    "pal-robotics": {
+      "color": "#83e7f4",
+      "ink": "#067091",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M5 34V13L13 5H29L36 12V20L28 28H16V21H25L29 17V15L26 12H16L12 16V34Z\"/></svg>"
+    },
+    "exotec": {
+      "color": "#c594ff",
+      "ink": "#6934aa",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M5 4H35V12H13V20L5 28Z M17 16H35L27 24H17Z M5 35 13 28H35V35Z\"/></svg>"
+    },
+    "anybotics": {
+      "color": "#ffc671",
+      "ink": "#9e5804",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M2 32 11 8 20 4 29 8 38 32H30L25 15 20 12 15 15 10 32Z M20 18 25 27 20 35 15 27Z\"/></svg>"
+    },
+    "engineered-arts": {
+      "color": "#efbfed",
+      "ink": "#904e95",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M3 9 20 3 37 9 34 26 24 36V28L29 23 30 14 20 10 10 14 11 23 16 28V36L6 26Z M13 17 20 19 27 17 25 23H15Z\"/></svg>"
+    },
+    "iit": {
+      "color": "#ffcba0",
+      "ink": "#94523a",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M4 6H12V14H4Z M4 18H12V34H4Z M16 6H36V13H16Z M16 17H23V34H16Z M27 17H34V34H27Z\"/></svg>"
+    },
+    "robotnik": {
+      "color": "#ffb367",
+      "ink": "#a55211",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M5 5H18L12 21H24L20 28H10L7 35H0Z M22 5H31L38 12 31 24 37 35H28L23 26 30 14 28 12H20Z\"/></svg>"
+    },
+    "aldebaran": {
+      "color": "#93bcff",
+      "ink": "#3d60b1",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M19 1 25 14 39 19 25 24 19 39 14 25 1 19 14 14Z M19 13 14 19 19 25 25 19Z M29 3H36V10H29Z\"/></svg>"
+    },
+    "eiratech": {
+      "color": "#8bedce",
+      "ink": "#177660",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M3 13 19 4 36 13 29 17 19 12 10 17Z M3 19 10 23V28L19 33 29 28 36 31 19 40 3 31Z M14 22 33 15 37 21 18 29Z\"/></svg>"
+    },
+    "follow-inspiration": {
+      "color": "#ffdb8e",
+      "ink": "#886017",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M4 5H21L30 14H13L8 23H4Z M10 35 17 18H35V25H21L17 35Z M27 5H36V14Z\"/></svg>"
+    },
+    "neura": {
+      "color": "#bba6fe",
+      "ink": "#6556c1",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M4 13 11 6 29 25V7L36 4V28L29 35 11 16V34L4 37Z M18 4H25V12Z M22 36H15V28Z\"/></svg>"
+    },
+    "kuka": {
+      "color": "#ff9955",
+      "ink": "#b74907",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M4 5H12V35H4Z M15 17 26 5H36L22 19 36 35H26L15 22Z\"/></svg>"
+    },
+    "mir": {
+      "color": "#8cdff7",
+      "ink": "#006d9f",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M3 6H10L20 19 30 6H37V34H30V17L20 30 10 17V34H3Z\"/></svg>"
+    },
+    "versabox": {
+      "color": "#ffbc7c",
+      "ink": "#935019",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M3 12 20 3 37 12 30 16 20 11 10 16Z M3 17 10 21V25L17 29V22L10 18 17 14 24 18V35L20 37 3 29Z M28 22 37 17V28L28 33Z\"/></svg>"
+    },
+    "ds-automotion": {
+      "color": "#acbbff",
+      "ink": "#4a49ae",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M5 5H22L34 14H24L20 11H5Z M5 15H12V28H23L30 21H16V16H37V24L25 35H5Z\"/></svg>"
+    },
+    "lely": {
+      "color": "#a7ea84",
+      "ink": "#41752a",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M3 3 16 10 20 18 24 10 37 3 34 18 28 23 21 22 26 29 20 37 14 29 19 22 12 23 6 18Z\"/></svg>"
+    },
+    "honda": {
+      "color": "#ff8a88",
+      "ink": "#a33142",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M3 5 11 8 14 19H26L29 8 37 5 32 34H25V25H15V34H8Z\"/></svg>"
+    },
+    "toyota": {
+      "color": "#ff9d91",
+      "ink": "#9b4442",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M3 6H37L32 13H8Z M9 17H31L24 24V34H16V24Z M2 21 11 27V34L2 28Z M38 21 29 27V34L38 28Z\"/></svg>"
+    },
+    "sony": {
+      "color": "#ffb7d3",
+      "ink": "#923b6a",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M4 11 12 4H36L29 11H14L12 14 32 20 36 27 28 35H4L11 28H26L28 25 8 19Z\"/></svg>"
+    },
+    "kawasaki": {
+      "color": "#b5ea76",
+      "ink": "#4e6f19",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M4 6H11V34H4Z M15 15 29 5H39L20 20 39 35H29L15 25Z M26 20 35 13V27Z\"/></svg>"
+    },
+    "rainbow": {
+      "color": "#efacfc",
+      "ink": "#91469b",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M2 26A18 18 0 0 1 38 26V32H32V26A12 12 0 0 0 8 26V32H2Z M12 32V25A8 8 0 1 1 28 25V32H22V25A2 2 0 0 0 18 25V32Z\"/></svg>"
+    },
+    "robotis": {
+      "color": "#8ed4ff",
+      "ink": "#27569a",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M5 9H16V3H23V9H34L37 16V25L31 32H26V36H14V32H9L3 25V16Z M10 17V24H17V17Z M23 17V24H30V17Z\"/></svg>"
+    },
+    "rapyuta": {
+      "color": "#b1a7ff",
+      "ink": "#5d43b5",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M2 15 20 3 38 15H27L20 11 13 15Z M4 19H35L31 26H22L28 37 16 31 13 26H9Z\"/></svg>"
+    },
+    "yujin": {
+      "color": "#f3d475",
+      "ink": "#8a620e",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M2 5H11L19 18 15 24Z M29 5H38L23 27V36H15V27Z M16 5H24L20 13Z\"/></svg>"
+    },
+    "mirle": {
+      "color": "#acdcff",
+      "ink": "#3e69a3",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M3 32V6H11V32Z M16 28V6H24V28Z M29 23V6H37V23Z M16 36 37 27V34L31 37H16Z\"/></svg>"
+    },
+    "itri": {
+      "color": "#87e7c5",
+      "ink": "#167558",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M2 5H38L30 12H23V30L16 36V12H9Z M4 16H11V30L4 35Z M28 16H35V35L28 30Z\"/></svg>"
+    },
+    "lionsbot": {
+      "color": "#83d4fe",
+      "ink": "#12639e",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M3 8 13 12 20 4 27 12 37 8 34 24 20 37 6 24Z M10 17 11 22 18 26 16 20Z M30 17 24 20 22 26 29 22Z\"/></svg>"
+    },
+    "addverb": {
+      "color": "#ffc660",
+      "ink": "#935904",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M2 21 10 7H20L12 21 20 34H10Z M19 21 27 7H37L29 21 37 34H27Z\"/></svg>"
+    },
+    "milvus-robotics": {
+      "color": "#ffb088",
+      "ink": "#964321",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M3 7 20 14 37 7 32 20 23 23 20 36 17 23 8 20Z M14 4H26L20 10Z\"/></svg>"
+    },
+    "phenikaa-x": {
+      "color": "#b9a8ff",
+      "ink": "#5d4bac",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M2 6H14L20 14 27 6H38L25 20 38 34H27L20 26 14 34H2L15 20Z M1 14 9 20 1 26Z\"/></svg>"
+    },
+    "otsaw": {
+      "color": "#90efdc",
+      "ink": "#197369",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M20 3 35 11V29L20 37 5 29V11Z M20 11 12 15V25L20 29 28 25V15Z M16 17H24V23H16Z\"/></svg>"
+    },
+    "temi": {
+      "color": "#fff0a2",
+      "ink": "#85612d",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M2 6H38V14H23V33L17 37V14H2Z M25 18H34V26L25 31Z M6 18H13V31L6 26Z\"/></svg>"
+    },
+    "automni": {
+      "color": "#ffbe69",
+      "ink": "#8d551a",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M2 25 14 5H23L8 32H2Z M24 11 37 32H28L20 19Z M13 33 19 24 24 33Z\"/></svg>"
+    },
+    "robotics-plus": {
+      "color": "#b0f284",
+      "ink": "#45721e",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M4 9 17 13 18 21 11 20 5 16Z M32 3 32 11H39V18H32V25H25V18H18V11H25V3Z M5 23 17 25 23 31 29 28 35 32 24 38 12 34Z\"/></svg>"
+    },
+    "swarmfarm": {
+      "color": "#e1ec74",
+      "ink": "#69691b",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M20 2 28 7V16L20 20 12 16V7Z M10 18 18 22V32L10 37 2 32V22Z M30 18 38 22V32L30 37 22 32V22Z\"/></svg>"
+    },
+    "csir": {
+      "color": "#8bdfff",
+      "ink": "#19598c",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M20 3 24 15 37 20 24 24 20 37 16 24 3 20 16 15Z M4 4H14L4 14Z M36 36H26L36 26Z M26 4H36V14Z M14 36H4V26Z\"/></svg>"
+    },
+    "uniccon": {
+      "color": "#f6c580",
+      "ink": "#996019",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M4 6H11V21A9 9 0 0 0 29 21V6H36V21A16 16 0 0 1 4 21Z M16 16 24 2V20L20 25 16 20Z\"/></svg>"
+    },
+    "pucp": {
+      "color": "#c2afff",
+      "ink": "#6954ac",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M3 6H37V29H19L8 37V29H3Z M10 13V22H30V13Z M17 15H23V20H17Z\"/></svg>"
+    },
+    "geekplus": {
+      "color": "#ff9658",
+      "ink": "#a74419",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M5 12 17 5V13L12 16V26L20 30 28 26V21H35V30L20 38 5 30Z M24 3H30V8H36V14H30V19H24V14H18V8H24Z\"/></svg>"
+    },
+    "hai-robotics": {
+      "color": "#ffcc7c",
+      "ink": "#925619",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M3 8 11 4V28L3 33Z M15 15H25V24H15Z M29 12 37 7V32L29 36Z M15 5H25V11H15Z M15 28H25V35H15Z\"/></svg>"
+    },
+    "hikrobot": {
+      "color": "#ff9eab",
+      "ink": "#98415a",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M3 6H11V16H16L12 23H11V34H3Z M23 6H29L17 34H11Z M37 6H30V17L27 23H30V34H37Z\"/></svg>"
+    },
+    "youibot": {
+      "color": "#a8ecc5",
+      "ink": "#356f40",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M3 6H10V16L20 24 30 16V6H37V20L24 30V36H16V30L3 20Z M15 4H25V14L20 18 15 14Z\"/></svg>"
+    },
+    "quicktron": {
+      "color": "#ffb461",
+      "ink": "#9c5614",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M20 3A17 17 0 1 0 24 36L20 29A9 9 0 1 1 28 23L35 27A17 17 0 0 0 20 3Z M17 18H25L37 36H28Z\"/></svg>"
+    },
+    "pudu": {
+      "color": "#86dfed",
+      "ink": "#176b8a",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M4 3 14 10H26L36 3V25L29 33 20 37 11 33 4 25Z M11 17V24H17V17Z M23 17V24H29V17Z\"/></svg>"
+    },
+    "keenon": {
+      "color": "#8dece3",
+      "ink": "#0c7873",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M4 5H11V19L26 5H37L18 23 33 35H22L11 27V35H4Z M26 23 32 17 38 23 32 29Z\"/></svg>"
+    },
+    "gausium": {
+      "color": "#b9d2ff",
+      "ink": "#39619f",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M20 3A17 17 0 1 0 37 20V17H21L16 24H28A10 10 0 1 1 27 13H36A17 17 0 0 0 20 3Z\"/></svg>"
+    },
+    "x-square": {
+      "color": "#67f5d9",
+      "ink": "#08787e",
+      "crest": "<svg viewBox=\"0 0 40 40\" fill=\"currentColor\" class=\"maker-emblem\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M3 4H12L20 13 28 4H37L24 20 37 36H28L20 27 12 36H3L16 20Z M2 13 8 20 2 27Z M38 13 32 20 38 27Z\"/></svg>"
+    }
+  },
+  "spot": {
+    "clip": "M378.5 176.5 L425 188 L427 186.5 C455 191 485 204 510 217 Q522 217 530 223 Q553 222 568 242 L574 252 L695 312 L712 313 L734 286 Q737 282 742 284 L771 291 L788 299 L878 347 Q885 351 882 377 L904 389 L928 397 L941 403 L946 406 L950 405 L1006 424 L1004 433 L973 425 L947 416 L943 415 L915 403 L935 420 L975 449 Q980 455 972 459 L944 439 L903 405 L884 386 L878 386 L876 397 L895 406 L895 411 L912 422 Q933 424 950 445 L971 470 L985 479 L988 492 L1000 495 L1003 485 Q1005 483 1009 485 L1090 508 Q1102 512 1118 529 L1136 547 Q1155 533 1163 548 Q1168 564 1158 570 Q1163 585 1150 591 Q1143 595 1135 593 L1110 607 L1058 635 Q1026 650 985 691 Q970 706 968 724 L964 747 Q960 772 938 772 Q908 772 910 747 Q911 736 918 727 L1008 636 C1031 611 1073 593 1103 576 L1104 571 L1009 557 Q941 577 924 589 L863 629 Q852 636 847 656 L843 671 Q838 699 814 697 Q788 694 792 672 Q792 663 802 653 L895 584 Q916 568 943 551 L937 556 L883 540 L878 549 L818 524 L819 514 L772 489 L769 487 L624 433 L638 473 C643 492 640 530 638 544 Q633 554 622 555 L573 621 Q551 644 539 675 L517 730 C511 748 519 757 528 788 C532 811 522 825 501 826 C482 826 467 815 472 791 L489 744 L520 657 Q535 617 560 586 L581 560 L588 544 Q580 535 583 517 Q584 492 572 478 L568 489 Q565 503 555 507 L479 574 C463 593 447 620 431 645 Q423 652 427 677 L431 698 Q433 732 405 733 Q373 732 379 701 L422 623 Q443 583 466 559 L518 513 L524 496 Q518 493 519 467 Q519 457 515 449 L457 361 L433 351 L436 340 L393 317 Q370 314 365 304 L368 201 Q368 189 378.5 176.5 Z M393 696 L407.5 672 Q414 664 416.5 679 L420 699 Q410 693 393 696 Z M485 792 L494 768 Q501 750 508 765 L515 785 Q500 779 485 792 Z M812 665 L834 645 Q839 640 837 651 L832 672 L812 665 Z M932 736 L952 715 Q958 710 956 723 L954 743 L932 736 Z",
+    "url": "https://commons.wikimedia.org/wiki/File:Spot_by_Boston_Dynamics.jpg",
+    "credit": "Jonte / Wikimedia Commons",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "900708fc43ca979d26b385c6b5c3bd98d7bb742334d75d84ba0410b0877b44a2"
+  }
+}

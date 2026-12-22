@@ -1,0 +1,206 @@
+[
+  {
+    "id": "truck-unloading",
+    "title": {
+      "en": "Truck unloading, from trailer to staging",
+      "zh": "从车厢到暂存区，卸货该用哪类机器人？"
+    },
+    "intro": {
+      "en": "Follow one inbound load. Loose cartons need a gripper, pallets need a pickup point, and both need a clear path away from the dock. Time each step to see where a queue forms.",
+      "zh": "跟踪一车货从开门到入库的全过程。散装纸箱需要抓取，整托货物需要叉取，两者都要及时运离月台。分段计时，看看货物在哪里排队。"
+    },
+    "models": [
+      {
+        "id": "stretch",
+        "point": {
+          "en": "DHL used Stretch to lift individual cartons out of trailers and place them on a flexible conveyor. Include conveyor stops when timing a full trailer.",
+          "zh": "DHL 用 Stretch 逐箱抓取车厢里的纸箱，放上柔性输送线。测整车卸货时间时，要计入输送线停顿。"
+        },
+        "url": "https://www.dhl.com/us-en/home/press/press-archive/2023/dhl-supply-chain-achieves-first-commercial-deployment-of-boston-dynamics-stretch-robot.html"
+      },
+      {
+        "id": "vecna-afl",
+        "point": {
+          "en": "Vecna AFL moves pallets between floors, conveyors and lift stations. For inbound staging, check where the forks can first engage the pallet.",
+          "zh": "Vecna AFL 在地面、输送线与升降工位间转运托盘。规划收货暂存时，要先确认货叉从哪一站开始取托。"
+        },
+        "url": "https://www.vecnarobotics.com/afl-autonomous-forklift/"
+      },
+      {
+        "id": "otto-1500",
+        "point": {
+          "en": "OTTO 1500 carries heavy loads across the facility. Specify the top attachment and how workers or equipment will load and unload it at each end.",
+          "zh": "OTTO 1500 负责厂内重载转运。先选定上装，再确认起点和终点分别由谁、用什么设备装卸。"
+        },
+        "url": "https://ottomotors.com/1500/"
+      }
+    ],
+    "checks": [
+      {
+        "en": "What share of arrivals are loose cartons, full pallets or mixed loads?",
+        "zh": "散箱、整托和混装车各占多少？"
+      },
+      {
+        "en": "How many cartons need manual handling per trailer, and why?",
+        "zh": "每车有多少箱需要人工处理？原因是什么？"
+      },
+      {
+        "en": "At peak volume, how long does it take to clear both the trailer and the dock?",
+        "zh": "高峰期从开始卸车到清空月台，整车共需多久？"
+      }
+    ]
+  },
+  {
+    "id": "warehouse-tote-picking",
+    "title": {
+      "en": "Who picks the item when a robot moves the tote?",
+      "zh": "机器人把料箱送来了，谁来拣商品？"
+    },
+    "intro": {
+      "en": "Trace a single order line from storage to the shipping carton. A robot can retrieve a whole tote, take it to a workstation or pick an individual item. Each changes the staffing and equipment you need.",
+      "zh": "选一条订单明细，跟踪商品从货位到发货箱的路径。整箱取出、送到工位、逐件抓取是三个环节，分别需要不同的人员和设备。"
+    },
+    "models": [
+      {
+        "id": "hai-robotics-a42t",
+        "point": {
+          "en": "At New Wave Textiles in Utrecht, A42T robots retrieved cartons and totes from deep racks. Separate K50 robots delivered totes to workstations. Allow space for the handoff.",
+          "zh": "在乌得勒支的 New Wave Textiles 仓，A42T 从多深位货架取出纸箱和料箱，另由 K50 把料箱送到工位。布局时要为交接留出空间。"
+        },
+        "url": "https://www.hairobotics.com/cases/new-wave-textiles"
+      },
+      {
+        "id": "exotec-skypod",
+        "point": {
+          "en": "Skypod climbs racks and travels across the floor to deliver bins to a workstation. Measure how often a picker waits for the next bin during a rush.",
+          "zh": "Skypod 能攀爬货架并在地面行驶，把料箱送到工作站。高峰期要记录拣货员有多少时间在等下一只料箱。"
+        },
+        "url": "https://www.exotec.com/en-gb/warehouse-automation-in-one-system/"
+      },
+      {
+        "id": "locus-array",
+        "point": {
+          "en": "Locus Array picks individual goods in the aisle. Test the gripper with your hardest items, including flexible bags and irregular packaging.",
+          "zh": "Locus Array 在货架通道内直接抓取单件商品。试点时带上最难抓的商品，包括软袋和异形包装。"
+        },
+        "url": "https://locusrobotics.com/platform/locus-array/"
+      }
+    ],
+    "checks": [
+      {
+        "en": "Which tote sizes, weights and rack depths occur on a typical shift?",
+        "zh": "一个常规班次会遇到哪些料箱尺寸、重量和货架深位？"
+      },
+      {
+        "en": "Who handles a missing item, a failed grasp or a damaged tote?",
+        "zh": "缺货、抓取失败或料箱破损时，谁接手？"
+      },
+      {
+        "en": "How many correct order lines reach packing per labor hour, including rework?",
+        "zh": "把返工算在内，每个人工小时能向包装台交付多少条正确的订单明细？"
+      }
+    ]
+  },
+  {
+    "id": "industrial-inspection",
+    "title": {
+      "en": "Choosing a robot for industrial inspection rounds",
+      "zh": "工业巡检机器人怎么选？"
+    },
+    "intro": {
+      "en": "Start with the fault a technician needs to catch. For each inspection point, list the reading, the sensor and the action that follows an alert. A completed route can still leave gaps in the data.",
+      "zh": "先列出维修人员要发现的故障，再为每个点位写明采集内容、所需传感器和报警后的处理动作。机器人走完全程，仍可能漏掉关键读数。"
+    },
+    "models": [
+      {
+        "id": "spot",
+        "point": {
+          "en": "Hermes Fulfilment reports using Spot to check pipes for leaks and unusual sounds at Haldensleben. Use a specific fault like this to define what a useful alert looks like.",
+          "zh": "Hermes Fulfilment 披露，德国 Haldensleben 配送中心用 Spot 排查管路泄漏和异响。可以用这类具体故障来定义什么样的报警值得派人复查。"
+        },
+        "url": "https://www.hermes-fulfilment.de/news/30-jahre-versandzentrum-in-haldensleben/"
+      },
+      {
+        "id": "anymal-x",
+        "point": {
+          "en": "ANYmal X combines visual, thermal and acoustic sensing for oil, gas and chemical sites. Gas detection is optional, and the manufacturer labels the specifications preliminary.",
+          "zh": "ANYmal X 面向油气和化工场所，支持可见光、热成像和声学采集。气体检测为选配，厂商将规格标为初步数据。"
+        },
+        "url": "https://www.anybotics.com/robotics/anymal-x/"
+      },
+      {
+        "id": "deep-x30",
+        "point": {
+          "en": "DEEP Robotics demonstrated X30 with a digital twin and multi-robot scheduling at Hannover Messe. Ask for an on-site test of how the system assigns and records missed stops.",
+          "zh": "云深处在汉诺威工博会展示了结合数字孪生和多机调度的 X30 巡检方案。可要求厂商在现场演示如何记录漏检点位并分配补检任务。"
+        },
+        "url": "https://www.deeprobotics.cn/news/detail/15.html"
+      }
+    ],
+    "checks": [
+      {
+        "en": "Which areas has your site team cleared for the exact robot and sensor package?",
+        "zh": "现场团队确认这套机体和传感器组合可以进入哪些区域？"
+      },
+      {
+        "en": "How many required readings can technicians use on the first pass?",
+        "zh": "第一轮巡检后，多少项必采数据可直接供维修人员使用？"
+      },
+      {
+        "en": "Against a technician’s inspection, how many faults did the robot miss or flag incorrectly?",
+        "zh": "和人工复检对照，机器人漏报和误报各有多少次？"
+      }
+    ]
+  },
+  {
+    "id": "humanoid-robot-pilot",
+    "title": {
+      "en": "How to scope a humanoid robot pilot",
+      "zh": "人形机器人试点，从哪一道工序开始？"
+    },
+    "intro": {
+      "en": "Pick one repeatable handoff. Define the starting position, the acceptable end position and the time available. A customer trial, an operating workflow and a vendor feature each answer a different question.",
+      "zh": "先选一个可重复的交接动作，写明起始位置、允许的落点偏差和可用时间。客户试验、实际作业流程和厂商公布的功能，各自能回答不同的问题。"
+    },
+    "models": [
+      {
+        "id": "figure02",
+        "point": {
+          "en": "BMW tested Figure 02 placing sheet metal parts into fixtures at Spartanburg. Use this as a reference for part placement and define how to detect a poorly seated part.",
+          "zh": "宝马在斯帕坦堡工厂测试了 Figure 02 把钣金件放入夹具的动作。借鉴这项试验时，要明确如何识别零件未完全就位。"
+        },
+        "url": "https://newsroom.bmwgroup.com/americas/successful-test-of-humanoid-robots-at-bmw-group-plant-spartanburg/"
+      },
+      {
+        "id": "digit",
+        "point": {
+          "en": "At a SPANX warehouse operated by GXO, Digit moved totes from a mobile robot to a conveyor. Check how variations in the arriving robot’s position affect pickup.",
+          "zh": "在 GXO 运营的 SPANX 仓，Digit 从移动机器人上取下料箱并放到输送线上。试点时要测来车停靠偏差对取箱的影响。"
+        },
+        "url": "https://gxo.com/news_article/gxo-signs-industry-first-multi-year-agreement-with-agility-robotics/"
+      },
+      {
+        "id": "ubtech-walker-s2",
+        "point": {
+          "en": "UBTECH describes Walker S2 changing its own batteries at a swap station. Count travel, queueing and restart time when estimating how many cycles fit in a shift.",
+          "zh": "优必选介绍了 Walker S2 在换电站自主更换电池的功能。估算每班能完成多少次作业时，要计入往返、排队和恢复作业的时间。"
+        },
+        "url": "https://www.ubtrobot.com/en/humanoid/products/walker-s2"
+      }
+    ],
+    "checks": [
+      {
+        "en": "What counts as a successful handoff on the first attempt?",
+        "zh": "第一次交接成功需要满足哪些条件？"
+      },
+      {
+        "en": "How many of 100 cycles need a person to intervene, locally or remotely?",
+        "zh": "每 100 次作业中，多少次需要现场或远程人工介入？"
+      },
+      {
+        "en": "Across a full shift, how many accepted units does each approach deliver per hour?",
+        "zh": "按完整班次统计，现有流程和机器人方案每小时各交付多少件合格品？"
+      }
+    ]
+  }
+]
