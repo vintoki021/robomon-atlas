@@ -27,7 +27,12 @@
       "zh": "双足人形"
     },
     "year": 2024,
-    "serial": 68,
+    "serial": 71,
+    "debut": {
+      "date": "2024-05-13",
+      "url": "https://www.unitree.com/about/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -93,7 +98,15 @@
       "zh": "四足"
     },
     "year": 2019,
-    "serial": 23,
+    "serial": 24,
+    "debut": {
+      "date": "2019-09-24",
+      "url": "https://www.youtube.com/watch?v=wlkCQXHEgjA",
+      "scope": {
+        "en": "Commercial Spot launch, excluding SpotMini.",
+        "zh": "商用 Spot 公开推出，排除 SpotMini"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -159,7 +172,12 @@
       "zh": "双足人形"
     },
     "year": 2024,
-    "serial": 70,
+    "serial": 73,
+    "debut": {
+      "date": "2024-08-06",
+      "url": "https://www.youtube.com/watch?v=0SRVJaOg9Co",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -214,7 +232,12 @@
       "zh": "双足人形"
     },
     "year": 2023,
-    "serial": 53,
+    "serial": 56,
+    "debut": {
+      "date": "2023-08-15",
+      "url": "https://www.unitree.com/about/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -280,7 +303,12 @@
       "zh": "移动操作平台"
     },
     "year": 2021,
-    "serial": 31,
+    "serial": 32,
+    "debut": {
+      "date": "2021-03-29",
+      "url": "https://bostondynamics.com/news/boston-dynamics-unveils-new-robot-for-warehouse-automation/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -335,7 +363,12 @@
       "zh": "四足"
     },
     "year": 2023,
-    "serial": 50,
+    "serial": 53,
+    "debut": {
+      "date": "2023-07-12",
+      "url": "https://www.unitree.com/about/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -390,7 +423,15 @@
       "zh": "双足人形"
     },
     "year": 2019,
-    "serial": 22,
+    "serial": 23,
+    "debut": {
+      "date": "2019-02",
+      "url": "https://www.agilityrobotics.com/content/agility-robotics-and-ford-motor-company-announce-partnership",
+      "scope": {
+        "en": "Announcement month for the original Digit.",
+        "zh": "初代 Digit 公布月份"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -456,7 +497,12 @@
       "zh": "移动操作平台"
     },
     "year": 2024,
-    "serial": 64,
+    "serial": 67,
+    "debut": {
+      "date": "2024-02-17",
+      "url": "https://forum.hello-robot.com/t/introducing-stretch-3/918",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -522,7 +568,12 @@
       "zh": "双足人形"
     },
     "year": 2025,
-    "serial": 87,
+    "serial": 90,
+    "debut": {
+      "date": "2025-10-20",
+      "url": "https://www.unitree.com/about/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -588,7 +639,12 @@
       "zh": "双足人形"
     },
     "year": 2025,
-    "serial": 80,
+    "serial": 83,
+    "debut": {
+      "date": "2025-07-25",
+      "url": "https://www.unitree.com/about/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -655,7 +711,15 @@
       "zh": "轮式人形"
     },
     "year": 2025,
-    "serial": 86,
+    "serial": 89,
+    "debut": {
+      "date": "2025-10-16",
+      "url": "https://www.agibot.com.cn/news/company/post-84",
+      "scope": {
+        "en": "First in-person showing of the robot, excluding the earlier computing platform preview.",
+        "zh": "机体线下首秀，不采用算力平台预告日"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -722,6 +786,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -788,6 +853,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -854,6 +920,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -920,6 +987,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -985,7 +1053,12 @@
       "zh": "双足人形"
     },
     "year": 2025,
-    "serial": 90,
+    "serial": 94,
+    "debut": {
+      "date": "2025",
+      "url": "https://www.ubtrobot.com/en/about/company-profile",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -1051,7 +1124,12 @@
       "zh": "双足人形"
     },
     "year": 2024,
-    "serial": 76,
+    "serial": 79,
+    "debut": {
+      "date": "2024",
+      "url": "https://www.ubtrobot.com/en/about/company-profile",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -1117,7 +1195,12 @@
       "zh": "双足人形"
     },
     "year": 2023,
-    "serial": 59,
+    "serial": 62,
+    "debut": {
+      "date": "2023-12-29",
+      "url": "https://www.ubtrobot.com/en/about/news/498756690395205",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -1183,7 +1266,12 @@
       "zh": "双足人形"
     },
     "year": 2026,
-    "serial": 99,
+    "serial": 104,
+    "debut": {
+      "date": "2026",
+      "url": "https://www.ubtrobot.com/en/about/company-profile",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -1238,7 +1326,12 @@
       "zh": "双足人形"
     },
     "year": 2024,
-    "serial": 72,
+    "serial": 75,
+    "debut": {
+      "date": "2024-09-26",
+      "url": "https://www.prnasia.com/story/462405-1.shtml",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -1304,7 +1397,15 @@
       "zh": "双足人形"
     },
     "year": 2025,
-    "serial": 81,
+    "serial": 84,
+    "debut": {
+      "date": "2025-07-26",
+      "url": "https://finance.people.com.cn/n1/2025/0730/c1004-40532730.html",
+      "scope": {
+        "en": "Debut at WAIC, before the August launch.",
+        "zh": "WAIC 首秀，早于 8 月正式发布"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -1370,7 +1471,12 @@
       "zh": "双足人形"
     },
     "year": 2025,
-    "serial": 82,
+    "serial": 85,
+    "debut": {
+      "date": "2025-07",
+      "url": "https://www.limxdynamics.com/zh/news/BK000043",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -1436,7 +1542,12 @@
       "zh": "双足人形"
     },
     "year": 2026,
-    "serial": 95,
+    "serial": 100,
+    "debut": {
+      "date": "2026-05",
+      "url": "https://www.limxdynamics.com/en/news/limx-dynamics-launches-all-new-full-size-humanoid-robot-luna",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -1503,7 +1614,12 @@
       "zh": "轮式人形"
     },
     "year": 2024,
-    "serial": 69,
+    "serial": 72,
+    "debut": {
+      "date": "2024-06",
+      "url": "https://kw.beijing.gov.cn/xwdt/kcyx/xwdtyqqy/202506/t20250624_4121624.html",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -1569,7 +1685,15 @@
       "zh": "四足"
     },
     "year": 2023,
-    "serial": 58,
+    "serial": 61,
+    "debut": {
+      "date": "2023-10",
+      "url": "https://deeprobotics.cn/en/wap/article/id/196.html",
+      "scope": {
+        "en": "The announcement and its header give different dates. Only the month is shown.",
+        "zh": "发布稿正文日期与页头冲突，仅记到月"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -1635,7 +1759,12 @@
       "zh": "四足"
     },
     "year": 2023,
-    "serial": 46,
+    "serial": 49,
+    "debut": {
+      "date": "2023-03",
+      "url": "https://www.bilibili.com/video/BV1Xx4y1N7HW/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -1702,7 +1831,15 @@
       "zh": "轮足式四足机器人"
     },
     "year": 2025,
-    "serial": 79,
+    "serial": 82,
+    "debut": {
+      "date": "2025-04",
+      "url": "https://www.youtube.com/watch?v=NAcanWv_2Z8",
+      "scope": {
+        "en": "Launch dates vary by region. Only the month is shown.",
+        "zh": "不同地区发布日有差异，仅记到月"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -1768,7 +1905,12 @@
       "zh": "双足人形"
     },
     "year": 2025,
-    "serial": 77,
+    "serial": 80,
+    "debut": {
+      "date": "2025-03-18",
+      "url": "https://www.dobot.cn/news/cases/1217.html",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -1823,7 +1965,12 @@
       "zh": "双足人形"
     },
     "year": 2025,
-    "serial": 83,
+    "serial": 86,
+    "debut": {
+      "date": "2025-07",
+      "url": "https://kw.beijing.gov.cn/xwdt/kcyx/xwdtyqqy/202507/t20250728_4159679.html",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -1889,7 +2036,12 @@
       "zh": "双足人形"
     },
     "year": 2025,
-    "serial": 85,
+    "serial": 88,
+    "debut": {
+      "date": "2025-10-09",
+      "url": "https://www.figure.ai/news/introducing-figure-03",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -1955,7 +2107,15 @@
       "zh": "双足人形"
     },
     "year": 2026,
-    "serial": 91,
+    "serial": 95,
+    "debut": {
+      "date": "2026-01-05",
+      "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/",
+      "scope": {
+        "en": "Electric production version.",
+        "zh": "电动产品版"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -2021,7 +2181,12 @@
       "zh": "双足人形"
     },
     "year": 2023,
-    "serial": 54,
+    "serial": 57,
+    "debut": {
+      "date": "2023-08-23",
+      "url": "https://apptronik.com/news-collection/apptronik-unveils-apollo",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -2088,7 +2253,12 @@
       "zh": "多底盘人形"
     },
     "year": 2026,
-    "serial": 96,
+    "serial": 101,
+    "debut": {
+      "date": "2026-06-30",
+      "url": "https://apptronik.com/news-collection/welcome-to-robot-park-where-apptroniks-apollo-goes-to-work",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -2143,7 +2313,15 @@
       "zh": "双足人形"
     },
     "year": 2025,
-    "serial": 89,
+    "serial": 92,
+    "debut": {
+      "date": "2025-10-28",
+      "url": "https://www.1x.tech/discover/neo-home-robot",
+      "scope": {
+        "en": "Home edition.",
+        "zh": "家用版"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -2209,7 +2387,15 @@
       "zh": "人形"
     },
     "year": 2023,
-    "serial": 47,
+    "serial": 50,
+    "debut": {
+      "date": "2023-05-16",
+      "url": "https://sanctuary.ai/news/a-retrospective-look-phoenix-and-carbon-unveiling/",
+      "scope": {
+        "en": "First appearance under the Phoenix name.",
+        "zh": "首次以 Phoenix 命名"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -2275,7 +2461,15 @@
       "zh": "双足人形"
     },
     "year": 2022,
-    "serial": 41,
+    "serial": 44,
+    "debut": {
+      "date": "2022-09-30",
+      "url": "https://www.youtube.com/watch?v=ODSJsviD_SU",
+      "scope": {
+        "en": "Working prototype, excluding the concept preview.",
+        "zh": "可运行的原型机，不含概念预告"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -2320,6 +2514,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -2385,7 +2580,12 @@
       "zh": "轮式搬运平台"
     },
     "year": 2022,
-    "serial": 40,
+    "serial": 42,
+    "debut": {
+      "date": "2022-03-28",
+      "url": "https://www.prnewswire.com/news-releases/locus-robotics-introduces-new-amrs-to-its-intelligent-warehouse-execution-platform-for-end-to-end-optimization-301511436.html",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -2451,7 +2651,15 @@
       "zh": "移动操作平台"
     },
     "year": 2025,
-    "serial": 78,
+    "serial": 81,
+    "debut": {
+      "date": "2025-03",
+      "url": "https://locusrobotics.com/resources/blog/array-warehouse-automation-fulfillment/",
+      "scope": {
+        "en": "Public preview ahead of commercial sales.",
+        "zh": "首次公开预览，非正式销售日"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -2506,7 +2714,15 @@
       "zh": "移动操作平台"
     },
     "year": 2018,
-    "serial": 20,
+    "serial": 21,
+    "debut": {
+      "date": "2018-09-18",
+      "url": "https://www.diligentrobots.com/press/venturebeat",
+      "scope": {
+        "en": "First generation shown in a hospital pilot.",
+        "zh": "首代医院试点首秀"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -2561,7 +2777,15 @@
       "zh": "移动操作平台"
     },
     "year": 2025,
-    "serial": 88,
+    "serial": 91,
+    "debut": {
+      "date": "2025-10-28",
+      "url": "https://www.diligentrobots.com/blog/moxi2-0",
+      "scope": {
+        "en": "Second-generation system announced.",
+        "zh": "第二代方案公布"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -2628,6 +2852,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -2694,6 +2919,11 @@
     },
     "year": 2016,
     "serial": 10,
+    "debut": {
+      "date": "2016-03-23",
+      "url": "https://ottomotors.com/company/newsroom/press-releases/clearpath-expands-line-of-self-driving-vehicles-for-industry/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -2748,7 +2978,12 @@
       "zh": "轮式搬运平台"
     },
     "year": 2023,
-    "serial": 45,
+    "serial": 48,
+    "debut": {
+      "date": "2023-03-20",
+      "url": "https://ottomotors.com/company/newsroom/press-releases/otto-motors-launches-midsize-autonomous-mobile-robot-and-makes-industry-leading-strides-in-software-development/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -2814,7 +3049,12 @@
       "zh": "轮式搬运平台"
     },
     "year": 2023,
-    "serial": 55,
+    "serial": 58,
+    "debut": {
+      "date": "2023-09-11",
+      "url": "https://ottomotors.com/company/newsroom/press-releases/otto-motors-launches-the-highest-performing-heavy-duty-autonomous-mobile-robot-for-compact-spaces/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -2870,6 +3110,14 @@
     },
     "year": 2015,
     "serial": 6,
+    "debut": {
+      "date": "2015",
+      "url": "https://ottomotors.com/company/newsroom/press-releases/otto-amrs-exceed-one-million-production-hours/",
+      "scope": {
+        "en": "Original OTTO 1500 launch, before the later 1,900 kg configuration.",
+        "zh": "OTTO 1500 型号初次推出，非后来 1900 kg 配置"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -2935,7 +3183,12 @@
       "zh": "叉式搬运车"
     },
     "year": 2022,
-    "serial": 39,
+    "serial": 41,
+    "debut": {
+      "date": "2022-03-24",
+      "url": "https://ottomotors.com/company/newsroom/press-releases/otto-motors-launches-worlds-smartest-autonomous-forklift/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -2990,7 +3243,12 @@
       "zh": "轮式研究平台"
     },
     "year": 2024,
-    "serial": 73,
+    "serial": 76,
+    "debut": {
+      "date": "2024-10-15",
+      "url": "https://clearpathrobotics.com/blog/2025/04/clearpath-robotics-wins-rbr50-innovation-award-for-husky-a300/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -3057,6 +3315,11 @@
     },
     "year": 2014,
     "serial": 5,
+    "debut": {
+      "date": "2014-09-15",
+      "url": "https://clearpathrobotics.com/blog/2014/09/introducing-jackal/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -3123,6 +3386,11 @@
     },
     "year": 2015,
     "serial": 7,
+    "debut": {
+      "date": "2015",
+      "url": "https://pal-robotics.com/timeline/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -3189,6 +3457,11 @@
     },
     "year": 2017,
     "serial": 18,
+    "debut": {
+      "date": "2017",
+      "url": "https://pal-robotics.com/timeline/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -3255,6 +3528,11 @@
     },
     "year": 2015,
     "serial": 8,
+    "debut": {
+      "date": "2015",
+      "url": "https://pal-robotics.com/timeline/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -3309,7 +3587,12 @@
       "zh": "移动操作平台"
     },
     "year": 2023,
-    "serial": 63,
+    "serial": 66,
+    "debut": {
+      "date": "2023",
+      "url": "https://pal-robotics.com/timeline/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -3365,7 +3648,12 @@
       "zh": "轮式人形"
     },
     "year": 2019,
-    "serial": 25,
+    "serial": 26,
+    "debut": {
+      "date": "2019",
+      "url": "https://pal-robotics.com/timeline/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -3432,6 +3720,11 @@
     },
     "year": 2013,
     "serial": 3,
+    "debut": {
+      "date": "2013",
+      "url": "https://pal-robotics.com/timeline/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -3498,6 +3791,11 @@
     },
     "year": 2015,
     "serial": 9,
+    "debut": {
+      "date": "2015",
+      "url": "https://pal-robotics.com/timeline/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -3564,6 +3862,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -3619,6 +3918,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -3684,7 +3984,12 @@
       "zh": "四足"
     },
     "year": 2022,
-    "serial": 38,
+    "serial": 40,
+    "debut": {
+      "date": "2022-03-22",
+      "url": "https://www.anybotics.com/news/anymal-x-the-worlds-first-ex-proof-legged-robot/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -3750,7 +4055,15 @@
       "zh": "人形"
     },
     "year": 2021,
-    "serial": 34,
+    "serial": 35,
+    "debut": {
+      "date": "2021-12-01",
+      "url": "https://www.youtube.com/watch?v=IPukuYb9xWw",
+      "scope": {
+        "en": "First official video, published the year before the launch.",
+        "zh": "官方首次公开视频，早于次年发布"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -3816,7 +4129,12 @@
       "zh": "双足人形"
     },
     "year": 2023,
-    "serial": 56,
+    "serial": 59,
+    "debut": {
+      "date": "2023-09-21",
+      "url": "https://opentalk.iit.it/en/a-new-robot-for-the-first-20-years-of-iit/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -3870,8 +4188,16 @@
       "en": "Bipedal humanoid",
       "zh": "双足人形"
     },
-    "year": null,
-    "serial": null,
+    "year": 2022,
+    "serial": 39,
+    "debut": {
+      "date": "2022-03-16",
+      "url": "https://opentalk.iit.it/en/from-remote-tourism-to-metaverse-the-new-robotic-avatar-is-made-in-italy/",
+      "scope": {
+        "en": "IIT released the Venice teleoperation demonstration filmed in November 2021.",
+        "zh": "IIT 公开威尼斯远程演示，拍摄于 2021 年 11 月"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -3928,6 +4254,11 @@
     },
     "year": 2016,
     "serial": 13,
+    "debut": {
+      "date": "2016-07-19",
+      "url": "https://opentalk.iit.it/en/r1-is-born-the-first-robot-by-iit-specifically-designed-for-applications-in-domestic-and-professional-environments/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -3971,7 +4302,12 @@
       "zh": "移动操作平台"
     },
     "year": 2020,
-    "serial": 27,
+    "serial": 28,
+    "debut": {
+      "date": "2020-09-21",
+      "url": "https://www.youtube.com/watch?v=bqj__XyuG5M",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -4026,7 +4362,12 @@
       "zh": "双足人形"
     },
     "year": 2018,
-    "serial": 21,
+    "serial": 22,
+    "debut": {
+      "date": "2018",
+      "url": "https://www.jtp.co.jp/news/2018-06-27-001-2/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -4094,6 +4435,11 @@
     },
     "year": 2014,
     "serial": 4,
+    "debut": {
+      "date": "2014-06-05",
+      "url": "https://www.softbank.jp/en/corp/group/sbm/news/press/2014/20140605_01/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -4160,6 +4506,11 @@
     },
     "year": 2016,
     "serial": 12,
+    "debut": {
+      "date": "2016-06",
+      "url": "https://www.dcvelocity.com/articles/40717-irish-robotics-firm-eiratech-launches-new-warehouse-robot-eirabot-v4",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -4215,6 +4566,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -4269,7 +4621,15 @@
       "zh": "双足人形"
     },
     "year": 2026,
-    "serial": 97,
+    "serial": 102,
+    "debut": {
+      "date": "2026-10",
+      "url": "https://neura-robotics.com/tum-robogym-munich-4ne1-gen4-launch/",
+      "scope": {
+        "en": "Demonstrations were reported in Berlin and Munich. Only the month is shown.",
+        "zh": "柏林和慕尼黑均有展示记录，仅记到月"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -4324,7 +4684,15 @@
       "zh": "双足人形"
     },
     "year": 2026,
-    "serial": 92,
+    "serial": 96,
+    "debut": {
+      "date": "2026-01-06",
+      "url": "https://www.youtube.com/watch?v=qJ_jgMWo-tU",
+      "scope": {
+        "en": "Shown on the opening day of CES.",
+        "zh": "CES 首日展出"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -4379,7 +4747,15 @@
       "zh": "四足"
     },
     "year": 2026,
-    "serial": 93,
+    "serial": 97,
+    "debut": {
+      "date": "2026-01-06",
+      "url": "https://www.youtube.com/watch?v=qJ_jgMWo-tU",
+      "scope": {
+        "en": "Shown on the opening day of CES.",
+        "zh": "CES 首日展出"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -4434,7 +4810,12 @@
       "zh": "轮式搬运平台"
     },
     "year": 2023,
-    "serial": 51,
+    "serial": 54,
+    "debut": {
+      "date": "2023-07-17",
+      "url": "https://www.kuka.com/en-de/company/press/news/2023/06/kmr-iisy-and-kmp-1500p",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -4500,7 +4881,12 @@
       "zh": "移动操作平台"
     },
     "year": 2023,
-    "serial": 52,
+    "serial": 55,
+    "debut": {
+      "date": "2023-07-17",
+      "url": "https://www.kuka.com/en-de/company/press/news/2023/06/kmr-iisy-and-kmp-1500p",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -4556,6 +4942,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -4621,7 +5008,12 @@
       "zh": "轮式搬运平台"
     },
     "year": 2020,
-    "serial": 29,
+    "serial": 30,
+    "debut": {
+      "date": "2020",
+      "url": "https://mobile-industrial-robots.com/about/mir-history",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -4687,7 +5079,12 @@
       "zh": "轮式搬运平台"
     },
     "year": 2021,
-    "serial": 37,
+    "serial": 38,
+    "debut": {
+      "date": "2021",
+      "url": "https://mobile-industrial-robots.com/about/mir-history",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -4753,7 +5150,12 @@
       "zh": "轮式搬运平台"
     },
     "year": 2021,
-    "serial": 36,
+    "serial": 37,
+    "debut": {
+      "date": "2021",
+      "url": "https://mobile-industrial-robots.com/about/mir-history",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -4819,7 +5221,12 @@
       "zh": "叉式搬运车"
     },
     "year": 2024,
-    "serial": 75,
+    "serial": 78,
+    "debut": {
+      "date": "2024",
+      "url": "https://mobile-industrial-robots.com/about/mir-history",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -4886,6 +5293,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -4952,6 +5360,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -5018,6 +5427,14 @@
     },
     "year": 2016,
     "serial": 11,
+    "debut": {
+      "date": "2016-03",
+      "url": "https://ars.electronica.art/solutions/en/logimat-ds-automotion/",
+      "scope": {
+        "en": "Trade show debut documented by a partner.",
+        "zh": "合作方记录的展会首秀"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -5072,7 +5489,12 @@
       "zh": "轮式搬运平台"
     },
     "year": 2024,
-    "serial": 65,
+    "serial": 68,
+    "debut": {
+      "date": "2024-03",
+      "url": "https://www.ds-automotion.com/en-us/company/news-and-media/news-article/review-of-logimat-2024-a-successful-trade-show/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -5138,7 +5560,15 @@
       "zh": "轮式农业机械"
     },
     "year": 2022,
-    "serial": 44,
+    "serial": 47,
+    "debut": {
+      "date": "2022",
+      "url": "https://www.lely.com/nz/about-lely/news/lely-releases-annual-review-2022/",
+      "scope": {
+        "en": "New-generation Juno.",
+        "zh": "新一代 Juno"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -5204,7 +5634,12 @@
       "zh": "轮式清洁机"
     },
     "year": 2023,
-    "serial": 62,
+    "serial": 65,
+    "debut": {
+      "date": "2023",
+      "url": "https://www.lely.com/campaigns/discovery20years/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -5259,7 +5694,12 @@
       "zh": "轮式农业机械"
     },
     "year": 2024,
-    "serial": 71,
+    "serial": 74,
+    "debut": {
+      "date": "2024-09-10",
+      "url": "https://www.lely.com/global/news/lely-introduces-autonomous-feed-pushing-robot-for-large-scale-farms/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -5326,6 +5766,14 @@
     },
     "year": 2011,
     "serial": 1,
+    "debut": {
+      "date": "2011-11-08",
+      "url": "https://global.honda/en/newsroom/news/2011/c111108aeng.html",
+      "scope": {
+        "en": "2011 revision.",
+        "zh": "2011 年改款"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -5392,6 +5840,11 @@
     },
     "year": 2017,
     "serial": 16,
+    "debut": {
+      "date": "2017-11-21",
+      "url": "https://global.toyota/en/detail/19666346",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -5447,6 +5900,14 @@
     },
     "year": 2012,
     "serial": 2,
+    "debut": {
+      "date": "2012-09-21",
+      "url": "https://global.toyota/en/detail/125275",
+      "scope": {
+        "en": "Prototype.",
+        "zh": "原型机"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -5513,6 +5974,11 @@
     },
     "year": 2017,
     "serial": 15,
+    "debut": {
+      "date": "2017-11-01",
+      "url": "https://www.sony.com/en/SonyInfo/News/Press/201711/17-105E/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -5579,6 +6045,11 @@
     },
     "year": 2017,
     "serial": 17,
+    "debut": {
+      "date": "2017-12",
+      "url": "https://kawasakirobotics.com/tw/news/20200603-02/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -5634,7 +6105,15 @@
       "zh": "轮式人形"
     },
     "year": 2024,
-    "serial": 66,
+    "serial": 69,
+    "debut": {
+      "date": "2024-03",
+      "url": "https://www.prnewswire.com/news-releases/rainbow-robotics-unveils-rb-y1-koreas-first-bimanual-mobile-manipulator-302108426.html",
+      "scope": {
+        "en": "Shown at SF+AW. Specifications followed in April.",
+        "zh": "SF+AW 公开展示，规格在 4 月公布"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -5701,6 +6180,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -5754,8 +6234,16 @@
       "en": "Bipedal humanoid",
       "zh": "双足人形"
     },
-    "year": null,
-    "serial": null,
+    "year": 2025,
+    "serial": 93,
+    "debut": {
+      "date": "2025",
+      "url": "https://docs.robotis.com/docs/systems/op3/introduction/",
+      "scope": {
+        "en": "Applies only to the 2025 ROS 2 edition.",
+        "zh": "仅指支持 ROS 2 的 2025 年新版"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -5822,6 +6310,14 @@
     },
     "year": 2017,
     "serial": 14,
+    "debut": {
+      "date": "2017-03-08",
+      "url": "https://discourse.openrobotics.org/t/tb3-turtlebot3-hardware-free-for-you/1444",
+      "scope": {
+        "en": "Hardware shown under the Burger name.",
+        "zh": "以 Burger 命名公开硬件"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -5888,6 +6384,14 @@
     },
     "year": 2018,
     "serial": 19,
+    "debut": {
+      "date": "2018-02-19",
+      "url": "https://discourse.openrobotics.org/t/tb3-waffle-pi-launching-event/4005",
+      "scope": {
+        "en": "Release of the physical robot, excluding simulation models.",
+        "zh": "实体机型发布，不含仿真模型"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -5954,6 +6458,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -6009,6 +6514,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -6063,7 +6569,12 @@
       "zh": "轮式搬运平台"
     },
     "year": 2021,
-    "serial": 30,
+    "serial": 31,
+    "debut": {
+      "date": "2021-01",
+      "url": "https://www.yujinrobot.com/en/%EC%9C%A0%EC%A7%84%EB%A1%9C%EB%B4%87",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -6129,7 +6640,12 @@
       "zh": "轮式搬运平台"
     },
     "year": 2021,
-    "serial": 33,
+    "serial": 34,
+    "debut": {
+      "date": "2021-07",
+      "url": "https://www.yujinrobot.com/en/%EC%9C%A0%EC%A7%84%EB%A1%9C%EB%B4%87",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -6196,6 +6712,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -6260,8 +6777,16 @@
       "en": "Wheeled delivery robot",
       "zh": "轮式配送机"
     },
-    "year": null,
-    "serial": null,
+    "year": 2022,
+    "serial": 43,
+    "debut": {
+      "date": "2022-09-05",
+      "url": "https://www.youtube.com/watch?v=J1MIORQvA_o",
+      "scope": {
+        "en": "ITRI released its indoor and outdoor delivery demonstration.",
+        "zh": "工研院公开室内外配送演示"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -6316,7 +6841,12 @@
       "zh": "轮式清洁机"
     },
     "year": 2023,
-    "serial": 49,
+    "serial": 52,
+    "debut": {
+      "date": "2023-05-31",
+      "url": "https://www.lionsbot.com/news/r3-vac-r3-scrub-pro-magictag",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -6382,7 +6912,12 @@
       "zh": "轮式清洁机"
     },
     "year": 2023,
-    "serial": 48,
+    "serial": 51,
+    "debut": {
+      "date": "2023-05-31",
+      "url": "https://www.lionsbot.com/news/r3-vac-r3-scrub-pro-magictag",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -6448,7 +6983,12 @@
       "zh": "轮式清洁机"
     },
     "year": 2026,
-    "serial": 94,
+    "serial": 99,
+    "debut": {
+      "date": "2026-04",
+      "url": "https://www.linkedin.com/posts/lionsbot_thats-a-wrap-for-interclean-amsterdam-2026-activity-7451018003263016960-9OlU",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -6514,7 +7054,12 @@
       "zh": "轮式清洁机"
     },
     "year": 2026,
-    "serial": 98,
+    "serial": 103,
+    "debut": {
+      "date": "2026-11",
+      "url": "https://www.lionsbot.com/us/news/issa-las-vegas-2026",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -6581,6 +7126,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -6647,6 +7193,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -6713,6 +7260,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -6767,7 +7315,12 @@
       "zh": "轮式搬运平台"
     },
     "year": 2021,
-    "serial": 32,
+    "serial": 33,
+    "debut": {
+      "date": "2021-05-31",
+      "url": "https://milvusrobotics.com/blog/milvus-robotics-introduces-new-series-as-the-safest-amrs-on-the-market",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -6821,8 +7374,16 @@
       "en": "Forklift or pallet truck",
       "zh": "叉式搬运车"
     },
-    "year": null,
-    "serial": null,
+    "year": 2026,
+    "serial": 98,
+    "debut": {
+      "date": "2026-03-24",
+      "url": "https://milvusrobotics.com/blog/introducing-the-seit-f1500s-stacker-type-fork-amr",
+      "scope": {
+        "en": "Milvus announcement of the F1500S stacker.",
+        "zh": "Milvus 发布堆垛式 F1500S 的公告日"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -6878,6 +7439,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -6944,6 +7506,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -6999,6 +7562,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -7054,6 +7618,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -7120,6 +7685,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -7185,7 +7751,12 @@
       "zh": "叉式搬运车"
     },
     "year": 2024,
-    "serial": 74,
+    "serial": 77,
+    "debut": {
+      "date": "2024",
+      "url": "https://www.automni.com.br/sobre/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -7241,6 +7812,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -7307,6 +7879,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -7372,7 +7945,15 @@
       "zh": "轮式农业机械"
     },
     "year": 2023,
-    "serial": 57,
+    "serial": 60,
+    "debut": {
+      "date": "2023-09-21",
+      "url": "https://www.dailyagricnews.com/robotics-plus-launches-prospr-multi-use-autonomous-vehicle-for-sustainable-orchard-and-vineyard-production/",
+      "scope": {
+        "en": "First release under the Prospr name.",
+        "zh": "首次以 Prospr 名称发布"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -7428,6 +8009,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -7494,6 +8076,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -7559,7 +8142,12 @@
       "zh": "人形"
     },
     "year": 2022,
-    "serial": 42,
+    "serial": 45,
+    "debut": {
+      "date": "2022-12",
+      "url": "https://fulokoja.edu.ng/news-page.php?a=ful-alumnus-among-the-team-that-developed-omeife-africas-first-humanoid-robot&i=659",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -7616,6 +8204,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -7671,6 +8260,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -7737,6 +8327,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -7791,7 +8382,12 @@
       "zh": "升降取箱平台"
     },
     "year": 2020,
-    "serial": 26,
+    "serial": 27,
+    "debut": {
+      "date": "2020-09-04",
+      "url": "https://www.hairobotics.com/news/worlds-first-telescopic-lift-acr",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -7857,7 +8453,12 @@
       "zh": "升降取箱平台"
     },
     "year": 2020,
-    "serial": 28,
+    "serial": 29,
+    "debut": {
+      "date": "2020",
+      "url": "https://www.hairobotics.com/company",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -7913,6 +8514,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -7979,6 +8581,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -8045,6 +8648,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -8111,6 +8715,7 @@
     },
     "year": null,
     "serial": null,
+    "debut": null,
     "specs": [
       {
         "label": {
@@ -8176,7 +8781,12 @@
       "zh": "轮式配送机"
     },
     "year": 2024,
-    "serial": 67,
+    "serial": 70,
+    "debut": {
+      "date": "2024-04-16",
+      "url": "https://www.pudurobotics.com/fr/news/902",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -8242,7 +8852,15 @@
       "zh": "轮式配送机"
     },
     "year": 2019,
-    "serial": 24,
+    "serial": 25,
+    "debut": {
+      "date": "2019-12",
+      "url": "https://www.pudurobotics.com/about/news/5e6b65db798017002eb804c4",
+      "scope": {
+        "en": "In January 2020 the maker reported a launch the previous month.",
+        "zh": "厂商在 2020 年 1 月回顾上月推出"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -8308,7 +8926,12 @@
       "zh": "轮式配送机"
     },
     "year": 2023,
-    "serial": 61,
+    "serial": 64,
+    "debut": {
+      "date": "2023",
+      "url": "https://www.keenon.com/en/About/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -8374,7 +8997,12 @@
       "zh": "轮式配送机"
     },
     "year": 2023,
-    "serial": 60,
+    "serial": 63,
+    "debut": {
+      "date": "2023",
+      "url": "https://www.keenon.com/en/About/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -8440,7 +9068,12 @@
       "zh": "轮式配送机"
     },
     "year": 2021,
-    "serial": 35,
+    "serial": 36,
+    "debut": {
+      "date": "2021",
+      "url": "https://www.keenon.com/en/About/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -8506,7 +9139,12 @@
       "zh": "轮式清洁机"
     },
     "year": 2022,
-    "serial": 43,
+    "serial": 46,
+    "debut": {
+      "date": "2022",
+      "url": "https://gausium.com/company-profile/",
+      "scope": null
+    },
     "specs": [
       {
         "label": {
@@ -8560,8 +9198,16 @@
       "en": "Wheeled cleaning robot",
       "zh": "轮式清洁机"
     },
-    "year": null,
-    "serial": null,
+    "year": 2018,
+    "serial": 20,
+    "debut": {
+      "date": "2018-05",
+      "url": "https://www1.smartlab.gov.hk/tc/highlights/filedownload.jsf?id=1803#page=4",
+      "scope": {
+        "en": "Gausium lists this launch month for the original model. Pro and M versions are excluded.",
+        "zh": "高仙目录所列原版发布月，不含 Pro 和 M 版"
+      }
+    },
     "specs": [
       {
         "label": {
@@ -8628,7 +9274,12 @@
       "zh": "轮式人形"
     },
     "year": 2025,
-    "serial": 84,
+    "serial": 87,
+    "debut": {
+      "date": "2025-08",
+      "url": "https://www.x2robot.cn/about",
+      "scope": null
+    },
     "specs": [
       {
         "label": {

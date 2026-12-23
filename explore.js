@@ -6,12 +6,21 @@ const grid=document.querySelector('.grid'),items=Array.from(grid.children);
 const filters=[...document.querySelectorAll('[data-filter]')],pager=document.querySelector('.pager');
 const empty=document.querySelector('.empty'),sort=document.querySelector('.sort'),lang=document.querySelector('.language');
 const zh=document.documentElement.lang.startsWith('zh'),sortNames=zh?['精选','名称','最新公开']:['Featured','Name','Recently unveiled'];
+if(pager&&!zh){
+  const launch=()=>{
+    if(!/^#(?:map|explore|robot|catalog|makers?|relations|gallery|story|timeline)(?:[/?]|$)/.test(location.hash))return false;
+    location.replace('zh/'+location.hash);
+    return true;
+  };
+  if(launch())return;
+  window.addEventListener('hashchange',launch);
+}
 const size=pager?48:items.length,resetLink=lang.href,score=s=>s.normalize('NFKC').toLowerCase().replace(/[\s·_.-]/g,'');
 const index=new Map(items.map(e=>[e,score(e.dataset.index)]));
 let page=1,order=0,type='';
 function update(){
   const tokens=input.value.trim().split(/\s+/).map(score).filter(Boolean);
-  const matches=items.filter(e=>(!type||e.dataset.type===type)&&tokens.every(w=>index.get(e).includes(w)));
+  const matches=items.filter(e=>(!type||e.dataset.forms.split(' ').includes(type))&&tokens.every(w=>index.get(e).includes(w)));
   if(order===1)matches.sort((a,b)=>a.dataset.name.localeCompare(b.dataset.name,zh?'zh-CN':'en'));
   if(order===2)matches.sort((a,b)=>Number(b.dataset.year)-Number(a.dataset.year));
   const pages=Math.max(1,Math.ceil(matches.length/size));
@@ -44,7 +53,7 @@ function update(){
   if(order)query.set('sort',order);
   if(page!==1)query.set('page',page);
   const suffix=query.size?'?'+query:'';
-  history.replaceState(null,'',location.pathname+suffix);
+  if(location.protocol!=='file:')history.replaceState(null,'',location.pathname+suffix);
   lang.href=resetLink+suffix;
 }
 const params=new URLSearchParams(location.search);

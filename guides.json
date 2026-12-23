@@ -2,35 +2,123 @@
   {
     "id": "truck-unloading",
     "title": {
-      "en": "Truck unloading, from trailer to staging",
-      "zh": "从车厢到暂存区，卸货该用哪类机器人？"
+      "en": "How fast can you clear a truckload?",
+      "zh": "卸完一车货，月台多久能清空？"
     },
     "intro": {
-      "en": "Follow one inbound load. Loose cartons need a gripper, pallets need a pickup point, and both need a clear path away from the dock. Time each step to see where a queue forms.",
-      "zh": "跟踪一车货从开门到入库的全过程。散装纸箱需要抓取，整托货物需要叉取，两者都要及时运离月台。分段计时，看看货物在哪里排队。"
+      "en": "An empty trailer can leave a crowded dock. Time the unload and the wait for the last carton to clear the dock.",
+      "zh": "车厢空了，月台可能还堆着货。分开记录卸车时间和最后一箱运离月台前的额外等待。"
+    },
+    "measurement": {
+      "id": "carton-throughput",
+      "scope": {
+        "en": "Count each loose carton once, including manual unloads. Measure pallets separately.",
+        "zh": "一车散箱，每箱计一次，含人工卸下的箱子。整托另计。"
+      },
+      "inputs": {
+        "cartons": {
+          "en": "Total cartons",
+          "zh": "整车总箱数"
+        },
+        "unloadMin": {
+          "en": "Unloading (min)",
+          "zh": "卸车用时（分钟）"
+        },
+        "clearMin": {
+          "en": "Extra clearing (min)",
+          "zh": "卸后清场（分钟）"
+        },
+        "manual": {
+          "en": "Cartons needing help",
+          "zh": "人工介入箱数"
+        }
+      },
+      "method": [
+        {
+          "en": "Start at the first unloading attempt. Stop when the last carton leaves the trailer. Include conveyor stops, retries and manual work.",
+          "zh": "从第一次尝试卸货计时，到最后一箱离开车厢为止。输送线停顿、重试和人工处理都算在内。"
+        },
+        {
+          "en": "Count only the extra minutes until the last carton clears the dock. Enter zero if the dock is already clear. Leave out work that overlapped unloading.",
+          "zh": "清场只填卸完后到最后一箱运离月台的时间。同步完成就填 0，卸车时并行的转运不重复计时。"
+        },
+        {
+          "en": "Count a carton once if a person had to reposition or unload it, even if it took several attempts. For multiple loads, divide total cartons by total hours.",
+          "zh": "需要人工扶正或卸下的箱子，每箱只记一次。汇总多车时，用总箱数除以总小时数。"
+        }
+      ],
+      "metrics": {
+        "dockRate": {
+          "label": {
+            "en": "Including clearance",
+            "zh": "含清场效率"
+          },
+          "unit": "cartons/h",
+          "formula": "cartons * 60 / (unloadMin + clearMin)"
+        },
+        "unloadRate": {
+          "label": {
+            "en": "Unloading only",
+            "zh": "卸车效率"
+          },
+          "unit": "cartons/h",
+          "formula": "cartons * 60 / unloadMin"
+        },
+        "manualShare": {
+          "label": {
+            "en": "Manual assistance",
+            "zh": "人工介入占比"
+          },
+          "unit": "%",
+          "formula": "manual * 100 / cartons"
+        },
+        "elapsedMin": {
+          "label": {
+            "en": "Total time",
+            "zh": "全程用时"
+          },
+          "unit": "min",
+          "formula": "unloadMin + clearMin"
+        }
+      },
+      "example": {
+        "illustrative": true,
+        "inputs": {
+          "cartons": 1200,
+          "unloadMin": 90,
+          "clearMin": 30,
+          "manual": 60
+        },
+        "results": {
+          "dockRate": 600,
+          "unloadRate": 800,
+          "manualShare": 5,
+          "elapsedMin": 120
+        }
+      }
     },
     "models": [
       {
         "id": "stretch",
         "point": {
-          "en": "DHL used Stretch to lift individual cartons out of trailers and place them on a flexible conveyor. Include conveyor stops when timing a full trailer.",
-          "zh": "DHL 用 Stretch 逐箱抓取车厢里的纸箱，放上柔性输送线。测整车卸货时间时，要计入输送线停顿。"
+          "en": "DHL used Stretch to move loose cartons from a trailer onto a flexible conveyor. Record when the line stops and when an operator needs to step in.",
+          "zh": "DHL 用 Stretch 将车厢里的散箱逐个放上柔性输送线。试点时，分别记录输送线停顿和人工介入的时间。"
         },
         "url": "https://www.dhl.com/us-en/home/press/press-archive/2023/dhl-supply-chain-achieves-first-commercial-deployment-of-boston-dynamics-stretch-robot.html"
       },
       {
         "id": "vecna-afl",
         "point": {
-          "en": "Vecna AFL moves pallets between floors, conveyors and lift stations. For inbound staging, check where the forks can first engage the pallet.",
-          "zh": "Vecna AFL 在地面、输送线与升降工位间转运托盘。规划收货暂存时，要先确认货叉从哪一站开始取托。"
+          "en": "The Vecna AFL picks up pallets at floor level and transfers them to or from conveyors and raised stands. For inbound staging, mark the first pickup point on the dock. Verify trailer entry separately.",
+          "zh": "Vecna AFL 能从地面叉取托盘，也能与输送线和高台交接。规划入库暂存时，先标出月台上的取托点。若需驶入车厢卸货，须另行确认。"
         },
         "url": "https://www.vecnarobotics.com/afl-autonomous-forklift/"
       },
       {
         "id": "otto-1500",
         "point": {
-          "en": "OTTO 1500 carries heavy loads across the facility. Specify the top attachment and how workers or equipment will load and unload it at each end.",
-          "zh": "OTTO 1500 负责厂内重载转运。先选定上装，再确认起点和终点分别由谁、用什么设备装卸。"
+          "en": "OTTO 1500 moves heavy loads within the facility. Match its conveyor or lift attachment to the transfer points at both ends, then time the wait for the next pickup.",
+          "zh": "OTTO 1500 负责厂内重载转运。根据两端交接工位选输送或举升上装，再测每次等车接货的时间。"
         },
         "url": "https://ottomotors.com/1500/"
       }

@@ -107,6 +107,42 @@ pre{white-space:pre-wrap;word-break:break-all;color:var(--accent);padding:18px;b
 .guide h2{margin:24px 0 16px;font-size:1.62rem}.logos{gap:16px}
 .point,.checklist{margin-top:18px}.point>a:first-child{display:flex;gap:14px;align-items:center;font-size:1.38rem;font-weight:700}
 .point p{margin:14px 0}.checklist{border-left:3px solid var(--accent)}.checklist li{margin:12px 0}.checklist ul{margin:12px 0 0;padding-left:18px}
+.field-guide .pagehead{padding:14px 0 26px}
+.field-guide .pagehead h1{font-size:clamp(1.85rem,3.6vw,3.3rem);text-wrap:balance}
+.dock{border:1px solid #32495e;border-radius:14px;padding:clamp(18px,3vw,32px);background:linear-gradient(122deg,#142638,#0d1928 76%);margin-bottom:42px}
+.dock-title,.dock-controls{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.dock-controls button{color:var(--sky);font-weight:600;padding:8px 4px;font-size:.9rem}
+.dock-controls button:hover{color:var(--accent)}
+.dock p{font-size:.95rem;margin-top:10px}
+.dock-inputs,.dock dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 14px;margin:22px 0 0}
+.dock label,.dock dt{font-size:.875rem;color:#c1d5e8;font-weight:600;overflow-wrap:anywhere}
+.dock label{display:flex;flex-direction:column;justify-content:flex-end;gap:8px}
+.dock label:nth-child(2),.dock label:nth-child(3){display:block;align-self:end}
+.dock label:nth-child(2)::before,.dock label:nth-child(3)::before{content:"";background:var(--sky);display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}
+.dock label:nth-child(3)::before{background:var(--accent)}
+.dock input{display:block;border:1px solid #476077;border-radius:7px;background:#07111dbb;padding:10px 12px;width:100%;font:600 1.16rem var(--mono)}
+.dock label:nth-child(2) input,.dock label:nth-child(3) input{margin-top:8px}
+.dock input[aria-invalid=true]{border-color:#ffac8a}
+.dock-feedback{font-size:.85rem;min-height:1.65em;color:var(--soft);margin:10px 0 14px}
+.dock [data-hint]{color:#ffb598}
+.dock-time{height:7px;border-radius:4px;background:linear-gradient(to right,var(--sky) var(--unloading),var(--accent) var(--unloading))}
+.dock-time.pending{background:#32465a}
+.dock dl{margin:18px 0 22px}
+.dock dl>div{display:flex;flex-direction:column;justify-content:space-between;gap:4px}
+.dock dd{margin:0;font-size:.86rem;color:#b5cada;overflow-wrap:anywhere}
+.dock strong{font:700 1.85rem var(--mono);color:var(--type);letter-spacing:-.04em}
+.dock [data-result=dockRate]{color:var(--accent)}
+.dock details{border-top:1px solid #35485b;padding-top:15px;font-size:.95rem}
+.dock summary{cursor:pointer;color:var(--sky);font-weight:600}
+.dock ul{padding-left:20px}.dock li{margin:10px 0}
+@media(max-width:850px){
+  .field-guide .pagehead{padding:3px 0 18px}.field-guide .pagehead p{font-size:.94rem;line-height:1.5}
+  .dock h2{font-size:1.12rem}.dock-controls button{font-size:.81rem}
+  .dock .dock-inputs{margin-top:16px}.dock .dock-feedback{margin-bottom:9px}
+  .dock-inputs,.dock dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .dock-title{gap:2px 10px}.dock-controls{gap:8px}.dock strong{font-size:1.5rem}
+  .dock label,.dock dt{font-size:.83rem}.dock p{font-size:.9rem}
+}
 @media(max-width:1040px){
   .bar{gap:18px}.bar nav{margin-left:10px;gap:21px}.submit{padding:7px 9px}
   .feature{grid-template-columns:52% 48%}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}

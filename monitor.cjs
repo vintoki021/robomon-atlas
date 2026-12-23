@@ -22,6 +22,24 @@ async function page(path, lang) {
   assert.equal(actual?.toLowerCase(), lang, path + ' language');
   assert.match(html, /<title>[^<]*\S[^<]*<\/title>/i, path + ' title');
   if (path.includes('robots/g1/')) assert.match(html, /\bG1\b/i, path + ' model');
+  return html;
+}
+
+function checkCalculator(method) {
+  assert.equal(method.id, 'carton-throughput');
+  const measure = require('./dock.js');
+  const input = {cartons: 500, unloadMin: 37.5, clearMin: 12.5, manual: 12};
+  assert.deepEqual(measure(input), {dockRate: 600, unloadRate: 800, manualShare: 2.4, elapsedMin: 50});
+  const parallel = measure({...input, clearMin: 0, manual: 0});
+  assert.equal(parallel.dockRate, parallel.unloadRate);
+  assert.equal(parallel.manualShare, 0);
+  assert.equal(measure({...input, manual: input.cartons}).manualShare, 100);
+  for (const [field, value] of [['cartons', 0], ['cartons', 1.1], ['manual', -1], ['manual', 0.1],
+    ['manual', 501], ['unloadMin', 0], ['clearMin', -1], ['unloadMin', Infinity], ['clearMin', NaN]]) {
+    assert.deepEqual(measure({...input, [field]: value}), {error: field});
+  }
+  assert.equal(method.example.illustrative, true);
+  assert.deepEqual(measure(method.example.inputs), method.example.results);
 }
 
 async function audit(rows) {
@@ -31,19 +49,64 @@ async function audit(rows) {
   const ids = new Set(robots.map(r => r.id));
   assert.equal(ids.size, robots.length, 'Duplicate model ID');
   assert.ok(ids.has('g1') && rows.every(r => ids.has(r.id)), 'Missing model');
+  const sourceById = new Map(rows.map(r => [r.id, r]));
   for (const r of robots) {
     assert.ok(/^[a-z0-9-]+$/.test(r.id) && Array.isArray(r.specs) && r.specs.length, 'Invalid model or specifications');
+    const src = sourceById.get(r.id);
+    for (const key of ['serial','year','debut']) assert.deepEqual(r[key], src[key], r.id+' '+key);
+    if (local) assert.deepEqual(JSON.parse(await read('data/robots/'+r.id+'.json')), r, r.id+' model file');
   }
   const xml = await read('sitemap.xml');
   assert.match(xml, /<urlset\b/);
   const urls = new Set(Array.from(xml.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g), m => m[1]));
+  const guides = JSON.parse(await read('guides.json'));
+  assert.deepEqual(guides, require('./guides.json'), 'Guide data differs from source');
+  const guide = guides.find(g => g.id === 'truck-unloading');
+  checkCalculator(guide.measurement);
+  assert.equal(await read('dock.js'), readFileSync(join(__dirname, 'dock.js'), 'utf8'), 'Stale calculator');
+  const makerIds = new Set(rows.map(r => r.makerId));
   for (const [prefix, lang] of [['', 'en'], ['zh/', 'zh']]) {
     assert.ok(urls.has(base + prefix), 'Sitemap missing ' + lang + ' home');
-    await page(prefix, lang);
+    const home = await page(prefix, lang);
+    if(lang==='zh'){
+      for(const name of ['visual.css','visual-data.js','visual-ui.js','assets/map/metro-data.js','assets/map/landmarks.js'])
+        assert(home.includes('../'+name),name);
+      assert(home.includes('id="district-assets"')&&home.includes('id="app"'));
+      const runtime=await read('visual-ui.js');
+      assert(runtime.includes('mountAtlas')&&runtime.includes("load('../assets/earth.jpg')"));
+      const data=await read('visual-data.js');
+      assert(data.includes('window.ROBOMON=')&&data.includes('window.PHOTOS='));
+      assert(!/assets\/(?:press-|real-(?!spot\.))/.test(data));
+    }else assert(home.includes('zh/#map')&&home.includes('zh/#explore'));
+    const tiles = [...home.matchAll(/data-forms="([a-z ]+)"/g)].map(m => m[1]);
+    assert.deepEqual(tiles.sort(), rows.map(r => r.forms.join(' ')).sort(), 'Missing body types');
+    const guidePath = prefix + 'guides/truck-unloading/';
+    assert(urls.has(base + guidePath));
+    const html = await page(guidePath, lang);
+    assert.match(html, /<script src="(?:\.\.\/)+dock\.js" defer>/);
+    for (const [field, value] of Object.entries(guide.measurement.example.results)) {
+      assert(html.includes(`data-result="${field}">${value}</strong>`), guidePath + ' ' + field);
+    }
+    if (local) {
+      const paths = ['data/', 'makers/', 'guides/', ...Array.from(makerIds, id => 'makers/'+id+'/'),
+        ...guides.filter(g => g !== guide).map(g => 'guides/'+g.id+'/')];
+      for (const path of paths) {
+        assert(urls.has(base + prefix + path), 'Missing page ' + path);
+        await page(prefix + path, lang);
+      }
+    }
     for (const id of ids) {
       const path = prefix + 'robots/' + id + '/';
       assert.ok(urls.has(base + path), 'Sitemap missing ' + path);
-      if (local || id === 'g1') await page(path, lang);
+      if (local || id === 'g1') {
+        const html = await page(path, lang);
+        const d = sourceById.get(id).debut;
+        assert.equal(html.includes('data-debut'), !!d, path);
+        if (d) {
+          const line = html.split('data-debut')[1].split('</span>')[0];
+          assert.ok(line.includes(d.date) && line.includes(d.url.replaceAll('&','&amp;')), path+' citation');
+        }
+      }
     }
   }
   console.log(`Verified ${robots.length} records, sitemap and ${local ? 'all' : 'sampled'} bilingual pages.`);
